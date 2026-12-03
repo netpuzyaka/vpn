@@ -3,27 +3,23 @@ allow-lan: true
 mode: rule
 log-level: warning
 proxies:
-- name: 🇲🇩 Moldova, Chisinau | [BL]
-  type: trojan
-  server: 104.21.44.113
+- name: 🇺🇸 United States, Chicago | [BL]
+  type: vmess
+  server: 104.21.7.133
   port: 443
-  password: 963A4918-A630-29DA-A873-093CDF8AD784
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
-  servername: dry-snowflake-b29f.vpnetwork3567.workers.dev
-  ws-opts:
-    path: /
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  type: vless
-  server: 172.64.155.209
-  port: 8443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  network: xhttp
   tls: true
-  servername: sinavm2.soft10.ir
-  client-fingerprint: edge
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 - name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
   type: vless
-  server: 104.18.153.10
+  server: 104.19.33.25
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -31,22 +27,155 @@ proxies:
   servername: jp3.yohototo.top
   client-fingerprint: safari
   ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  type: vless
+  server: 104.21.6.186
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 Anycast-IP | 🇨🇦 🇬🇧 | [BL]
+- name: 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
   type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  server: 141.193.213.21
+  port: 8443
+  uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
   network: ws
   tls: true
-  servername: sinavm2.soft10.ir
+  servername: free-server.techsonic.dev
+  client-fingerprint: edge
+  ws-opts:
+    path: /free-server.techsonic.dev
+    headers:
+      Host: free-server.techsonic.dev
+- name: 🌐 Anycast-IP | 🇩🇪 | [BL]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: e58384f2-76ba-400b-ae0a-8271b4c9c310
+  network: xhttp
+  tls: true
+  servername: crm.dpdns.org
+  client-fingerprint: safari
+- name: '🌀 CYBERPORTAL | White Keys #95'
+  type: vless
+  server: 45.67.215.204
+  port: 443
+  uuid: e1746ec4-3521-4f9b-b877-5417a716c2ef
+  network: xhttp
+  tls: true
+  servername: 51.baklajann.ru
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White Keys #103'
+  type: vless
+  server: 172.64.154.113
+  port: 8443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  network: ws
+  tls: true
+  servername: freeceshi6.frii.site
+  client-fingerprint: firefox
+  ws-opts:
+    path: /proxyip=ProxyIP.JP.CMLiussss.net
+    headers:
+      Host: freeceshi6.frii.site
+- name: '🌀 CYBERPORTAL | White Keys #110'
+  type: vless
+  server: 104.18.125.108
+  port: 8443
+  uuid: 63daab7f-4ae1-4d19-af87-d2f515dd8e6a
+  network: grpc
+  tls: true
+  servername: a1038.o7c4pzv.com
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: 027d3bb2e0c1cbe6d75214da2ded03f8
+- name: '🌀 CYBERPORTAL | White Keys #113'
+  type: trojan
+  server: 104.21.44.113
+  port: 443
+  password: 963A4918-A630-29DA-A873-093CDF8AD784
+  network: ws
+  servername: lingering-fire-1fe9.vpnetwork3567.workers.dev
+  ws-opts:
+    path: /
+- name: '🌀 CYBERPORTAL | White Keys #117'
+  type: vless
+  server: 104.18.21.69
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  network: ws
+  tls: true
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: freeceshi6.frii.site
+- name: '🌀 CYBERPORTAL | White Keys #118'
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: eee8ae65-bc48-438f-a606-a96f10bfb3b8
+  network: ws
+  tls: true
+  servername: x.m-90.xyz
   client-fingerprint: chrome
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: t.me/TEAMNETGRATISCOL
     headers:
-      Host: sinavm2.soft10.ir
+      Host: x.m-90.xyz
+- name: '🌀 CYBERPORTAL | White Keys #142'
+  type: vless
+  server: 172.64.155.209
+  port: 8443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  network: xhttp
+  tls: true
+  servername: sinavm2.soft10.ir
+  client-fingerprint: unsafe
+- name: '🌀 CYBERPORTAL | White Keys #143'
+  type: vless
+  server: 86.38.214.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  network: ws
+  tls: true
+  servername: speed.dulacloud.store
+  client-fingerprint: chrome
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
+- name: '🌀 CYBERPORTAL | White Keys #156'
+  type: vless
+  server: 104.17.2.173
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-31c10d21b463
+  network: ws
+  tls: true
+  servername: vnzrvgegufns.jqzq9wehu7os.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /stream/PANEL_ZEUS/31c10d21b463/loc-0
+    headers:
+      Host: vnzrvgegufns.jqzq9wehu7os.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #176'
+  type: vless
+  server: 192.200.160.42
+  port: 443
+  uuid: 654ba40a-0522-4fc3-8328-08099482c201
+  network: xhttp
+  tls: true
+  servername: mama542.baklajann.ru
+  client-fingerprint: chrome
 - name: '🌀 CYBERPORTAL | White Keys #180'
   type: vless
   server: 146.75.57.233
@@ -56,17 +185,16 @@ proxies:
   tls: true
   servername: cdn.akamai.steamstatic.com
   client-fingerprint: ios
-- name: '🌀 CYBERPORTAL | White Keys #182'
+- name: '🌀 CYBERPORTAL | White Keys #190'
   type: vless
-  server: 162.159.254.201
+  server: 104.20.6.134
   port: 443
   uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   network: ws
   tls: true
   servername: freeceshi6.frii.site
-  client-fingerprint: chrome
   ws-opts:
-    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: freeceshi6.frii.site
 - name: '🌀 CYBERPORTAL | White Keys #244'
@@ -82,6 +210,19 @@ proxies:
     path: /dula?Telegram-WangCai2
     headers:
       Host: speed.dulacloud.store
+- name: '🌀 CYBERPORTAL | White Keys #247'
+  type: vless
+  server: 104.18.153.10
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: '🌀 CYBERPORTAL | White Keys #257'
   type: vless
   server: 141.193.213.21
@@ -93,32 +234,6 @@ proxies:
   ws-opts:
     headers:
       Host: matrix.learnpodedu.com
-- name: '🌀 CYBERPORTAL | White Keys #260'
-  type: vless
-  server: 141.193.213.21
-  port: 2083
-  uuid: 36592d47-b9f5-4e8f-949e-45ac05472aab
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: '🌀 CYBERPORTAL | White Keys #274'
-  type: vless
-  server: 104.19.143.136
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-acb244465ac1
-  network: ws
-  tls: true
-  servername: 1vz2hle8uh1s.y09920213769.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /stream/PANEL_ZEUS/acb244465ac1/loc-0
-    headers:
-      Host: 1vz2hle8uh1s.y09920213769.workers.dev
 - name: '🌀 CYBERPORTAL | White Keys #281'
   type: vless
   server: 94.247.142.1
@@ -157,202 +272,6 @@ proxies:
     path: /stream/PANEL_ZEUS/acb244465ac1/loc-0
     headers:
       Host: 1vz2hle8uh1s.y09920213769.workers.dev
-- name: '🌀 CYBERPORTAL | White List · LTE #82'
-  type: vless
-  server: 194.156.26.20
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-d617da6e0a54
-  network: ws
-  tls: true
-  servername: qzzw7gegux3s.ersg587gatdd.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /stream/PANEL_ZEUS/d617da6e0a54
-- name: 🇩🇪 Germany | 🌐 | [BL]
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  network: ws
-  tls: true
-  servername: free.sahanwickramasinghe.com
-  client-fingerprint: edge
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
-- name: '🌀 CYBERPORTAL | White Keys #110'
-  type: vless
-  server: 104.18.125.108
-  port: 8443
-  uuid: 63daab7f-4ae1-4d19-af87-d2f515dd8e6a
-  network: grpc
-  tls: true
-  servername: a1038.o7c4pzv.com
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 027d3bb2e0c1cbe6d75214da2ded03f8
-- name: '🌀 CYBERPORTAL | White Keys #143'
-  type: vless
-  server: 86.38.214.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
-- name: '🌀 CYBERPORTAL | White Keys #156'
-  type: vless
-  server: 104.17.2.173
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-31c10d21b463
-  network: ws
-  tls: true
-  servername: vnzrvgegufns.jqzq9wehu7os.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /stream/PANEL_ZEUS/31c10d21b463/loc-0
-    headers:
-      Host: vnzrvgegufns.jqzq9wehu7os.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #176'
-  type: vless
-  server: 192.200.160.42
-  port: 443
-  uuid: 654ba40a-0522-4fc3-8328-08099482c201
-  network: xhttp
-  tls: true
-  servername: mama542.baklajann.ru
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #256'
-  type: vless
-  server: 104.16.10.104
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
-    headers:
-      Host: jp3.yohototo.top
-- name: '🌀 CYBERPORTAL | White Keys #270'
-  type: vless
-  server: 104.19.33.25
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🌀 CYBERPORTAL | White List #434'
-  type: vless
-  server: 104.17.28.83
-  port: 2087
-  uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
-  network: ws
-  tls: true
-  servername: whitecreeper.pages.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /proxyip=ProxyIP.SG.CMLiussss.Net
-    headers:
-      Host: whitecreeper.pages.dev
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #244'
-  type: trojan
-  server: 104.18.153.182
-  port: 443
-  password: 19877587-ed94-4033-88cd-4ac50a5e8718
-  network: ws
-  servername: dimskiee.biz.id
-  client-fingerprint: firefox
-  ws-opts:
-    path: /WangCai-8
-- name: '🌀 CYBERPORTAL | White Keys #95'
-  type: vless
-  server: 45.67.215.204
-  port: 443
-  uuid: e1746ec4-3521-4f9b-b877-5417a716c2ef
-  network: xhttp
-  tls: true
-  servername: 51.baklajann.ru
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #103'
-  type: vless
-  server: 172.64.154.113
-  port: 8443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  network: ws
-  tls: true
-  servername: freeceshi6.frii.site
-  client-fingerprint: firefox
-  ws-opts:
-    path: /proxyip=ProxyIP.JP.CMLiussss.net
-    headers:
-      Host: freeceshi6.frii.site
-- name: '🌀 CYBERPORTAL | White Keys #117'
-  type: vless
-  server: 104.18.21.69
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  network: ws
-  tls: true
-  servername: freeceshi6.frii.site
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: '🌀 CYBERPORTAL | White Keys #293'
-  type: vless
-  server: 23.144.124.76
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.21.34.106
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: ios
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🌀 CYBERPORTAL | White Keys #68'
-  type: ss
-  server: 79.110.53.169
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: '🌀 CYBERPORTAL | White Keys #118'
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: eee8ae65-bc48-438f-a606-a96f10bfb3b8
-  network: ws
-  tls: true
-  servername: x.m-90.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: t.me/TEAMNETGRATISCOL
-    headers:
-      Host: x.m-90.xyz
 - name: '🌀 CYBERPORTAL | White Keys #301'
   type: vless
   server: 74.49.214.7
@@ -366,71 +285,229 @@ proxies:
     path: /dula?Telegram-WangCai2
     headers:
       Host: speed.dulacloud.store
-- name: '🌀 CYBERPORTAL | White List Lite #94'
+- name: '🌀 CYBERPORTAL | White Keys #302'
   type: vless
-  server: 104.16.125.13
+  server: 104.18.32.47
   port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   network: ws
   tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  servername: sinavm2.soft10.ir
   client-fingerprint: chrome
   ws-opts:
-    path: /sync
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #98'
+      Host: sinavm2.soft10.ir
+- name: '🌀 CYBERPORTAL | White Keys #307'
   type: vless
-  server: 104.19.234.104
+  server: 104.26.12.31
   port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   network: ws
   tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
+  servername: freeceshi6.frii.site
   ws-opts:
-    path: /sync
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #107'
+      Host: freeceshi6.frii.site
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #279'
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
+  type: ss
+  server: 15.204.247.175
+  port: 8008
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+- name: '🌀 CYBERPORTAL | White Keys #133'
   type: vless
-  server: 104.16.219.186
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  server: 104.17.70.206
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
   network: ws
   tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
+  servername: free.sahanwickramasinghe.com
   ws-opts:
-    path: /sync
+    path: /
     headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #117'
+      Host: free.sahanwickramasinghe.com
+- name: '🌀 CYBERPORTAL | White Keys #141'
   type: vless
-  server: 104.19.175.60
+  server: 188.114.98.0
   port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
+  network: xhttp
+  tls: true
+  servername: fortuna.masynbazar.ru
+  client-fingerprint: unsafe
+- name: '🌀 CYBERPORTAL | White Keys #256'
+  type: vless
+  server: 104.16.10.104
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
   ws-opts:
-    path: /sync
+    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #121'
+      Host: jp3.yohototo.top
+- name: '🌀 CYBERPORTAL | White Keys #274'
   type: vless
-  server: 104.17.211.153
+  server: 104.19.143.136
   port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  uuid: 50414e45-4c5f-5a45-5553-acb244465ac1
   network: ws
   tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  servername: 1vz2hle8uh1s.y09920213769.workers.dev
   client-fingerprint: chrome
   ws-opts:
-    path: /sync
+    path: /stream/PANEL_ZEUS/acb244465ac1/loc-0
     headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
+      Host: 1vz2hle8uh1s.y09920213769.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #282'
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  network: ws
+  tls: true
+  servername: freeceshi6.frii.site
+  client-fingerprint: firefox
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: freeceshi6.frii.site
+- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: qq
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🌀 CYBERPORTAL | White Keys #182'
+  type: vless
+  server: 162.159.254.201
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  network: ws
+  tls: true
+  servername: freeceshi6.frii.site
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    headers:
+      Host: freeceshi6.frii.site
+- name: '🌀 CYBERPORTAL | White Keys #260'
+  type: vless
+  server: 141.193.213.21
+  port: 2083
+  uuid: 36592d47-b9f5-4e8f-949e-45ac05472aab
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: '🌀 CYBERPORTAL | White Keys #286'
+  type: vless
+  server: 188.114.99.0
+  port: 443
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  network: ws
+  tls: true
+  servername: freeceshi6.frii.site
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: freeceshi6.frii.site
+- name: '🌀 CYBERPORTAL | White Keys #154'
+  type: vless
+  server: 104.27.97.42
+  port: 8443
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  network: ws
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  client-fingerprint: edge
+  ws-opts:
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #363'
+  type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: '🌀 CYBERPORTAL | White Keys #70'
+  type: ss
+  server: 51.222.155.113
+  port: 5601
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: 🇺🇸 United States, Atlanta | [BL]
+  type: ss
+  server: 167.88.63.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List · LTE #63'
+  type: ss
+  server: 185.215.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List · LTE #62'
+  type: ss
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White Keys #62'
+  type: trojan
+  server: 66.163.114.166
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  network: tcp
+  servername: blog.findconnectwithemployersandbuildprofessionalnetwork.com
+- name: '🌀 CYBERPORTAL | White Keys #20'
+  type: trojan
+  server: 66.163.112.242
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  network: tcp
+  servername: resources.unlockyourfuturefindyourperfectcareer.com
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White Keys #68'
+  type: ss
+  server: 79.110.53.169
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: '🌀 CYBERPORTAL | White List Lite #1'
+  type: vless
+  server: 104.21.54.140
+  port: 443
+  uuid: d9f94532-c4d4-4f94-ba23-6eb6d35bfc7d
+  network: ws
+  tls: true
+  servername: small-scene-f215.amiralizarefast1.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiZW5GMjJSRmYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0%3D
+    headers:
+      Host: small-scene-f215.amiralizarefast1.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #3'
   type: vless
   server: 104.16.107.139
@@ -456,9 +533,74 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #5'
+  type: vless
+  server: 104.25.181.9
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #7'
+  type: vless
+  server: 104.24.252.141
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #8'
+  type: vless
+  server: 104.24.75.17
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #9'
+  type: vless
+  server: 172.67.114.99
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #10'
   type: vless
   server: 104.19.46.223
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #11'
+  type: vless
+  server: 104.21.45.40
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -482,9 +624,44 @@ proxies:
     path: /?ed
     headers:
       Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #16'
+  type: trojan
+  server: 172.67.160.103
+  port: 2087
+  password: 50414e45-4c5f-5a45-5553-05920b4f8f35
+  network: ws
+  servername: o5zmxbeoutis.o7zluiebuo8s.workers.dev
+  ws-opts:
+    path: /stream/PANEL_ZEUS/05920b4f8f35
 - name: '🌀 CYBERPORTAL | White List Lite #18'
   type: vless
   server: 104.27.127.250
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #20'
+  type: vless
+  server: 104.21.19.255
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #21'
+  type: vless
+  server: 172.67.92.208
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -521,6 +698,45 @@ proxies:
     path: /
     headers:
       Host: edgetunnel.kalmevebto.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #26'
+  type: vless
+  server: 104.20.40.184
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #29'
+  type: vless
+  server: 172.67.218.64
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #31'
+  type: vless
+  server: 104.24.199.107
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #32'
   type: vless
   server: 104.20.6.153
@@ -545,6 +761,19 @@ proxies:
     path: /?ed
     headers:
       Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #34'
+  type: vless
+  server: 104.25.244.60
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #37'
   type: vless
   server: 45.192.224.30
@@ -581,6 +810,32 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #41'
+  type: vless
+  server: 104.24.228.24
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #43'
+  type: vless
+  server: 104.21.71.35
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #44'
   type: vless
   server: 162.159.156.214
@@ -593,6 +848,17 @@ proxies:
     path: /pyip=ProxyIP.US.CMLiussss.net
     headers:
       Host: lingering-dawn-5d4a.163-3f1.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #47'
+  type: vless
+  server: 104.21.46.101
+  port: 2086
+  uuid: 4a956dfd-b65a-4846-b6da-c85fc79918a5
+  network: ws
+  servername: green-scene-32df.atalastchance.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoibW81VDZwNXg5S2IiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0=?ed=2560
+    headers:
+      Host: green-scene-32df.atalastchance.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #48'
   type: vless
   server: 104.19.104.110
@@ -643,6 +909,17 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #59'
+  type: vless
+  server: 104.25.122.72
+  port: 80
+  uuid: 6cd78ec7-b715-471c-92b4-0c3842caea4b
+  network: ws
+  servername: billowing-cloud-d339.sospanel.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiVXRIT2UwaDUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0=
+    headers:
+      Host: billowing-cloud-d339.sospanel.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #61'
   type: vless
   server: 104.16.104.120
@@ -767,6 +1044,32 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #77'
+  type: vless
+  server: 172.67.151.77
+  port: 443
+  uuid: 73796e63-0000-4000-8000-000000000000
+  network: ws
+  tls: true
+  servername: nahan-core.fatitelegram.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-core.fatitelegram.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #82'
+  type: vless
+  server: 104.25.81.51
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #83'
   type: vless
   server: 104.19.62.192
@@ -801,9 +1104,9 @@ proxies:
   ws-opts:
     headers:
       Host: vms.lifetime58.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #124'
+- name: '🌀 CYBERPORTAL | White List Lite #86'
   type: vless
-  server: 104.19.129.8
+  server: 104.21.198.192
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -814,9 +1117,9 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #127'
+- name: '🌀 CYBERPORTAL | White List Lite #88'
   type: vless
-  server: 104.16.24.107
+  server: 104.27.28.255
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -827,9 +1130,9 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #131'
+- name: '🌀 CYBERPORTAL | White List Lite #94'
   type: vless
-  server: 104.19.160.63
+  server: 104.16.125.13
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -840,9 +1143,9 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #135'
+- name: '🌀 CYBERPORTAL | White List Lite #95\n'
   type: vless
-  server: 104.19.19.39
+  server: 104.27.54.196
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -853,9 +1156,22 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #139'
+- name: '🌀 CYBERPORTAL | White List Lite #96'
   type: vless
-  server: 104.16.130.86
+  server: 188.114.96.2
+  port: 2096
+  uuid: 8d82944e-17b9-473f-a456-dec9a6e21471
+  network: ws
+  tls: true
+  servername: peekconfig.peekconf1.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoidnlSRWhQQ3ZCNGZRNHVYMyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzJhMDI6ODk4OjE0Njo2NDo6XSJdfQ%3D%3D
+    headers:
+      Host: peekconfig.peekconf1.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #98'
+  type: vless
+  server: 104.19.234.104
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -866,108 +1182,65 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #148'
+- name: '🌀 CYBERPORTAL | White List Lite #99'
   type: vless
-  server: 8.39.125.152
-  port: 8443
-  uuid: 8525fe74-67e6-4a55-8a26-95f227bd1384
+  server: 104.21.56.202
+  port: 8880
+  uuid: d6c595c9-bff4-4510-893a-dfa3c87fa0cd
   network: ws
-  tls: true
-  servername: bitter-shadow-4fc5.alvlirm852.workers.dev
-  client-fingerprint: random
   ws-opts:
-    path: /
+    path: /pyip=ProxyIP.US.CMLiussss.net
     headers:
-      Host: bitter-shadow-4fc5.alvlirm852.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #160'
+      Host: lucky-cell-d20c.78-107.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #100'
   type: vless
-  server: 104.16.40.1
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  server: 104.21.11.152
+  port: 8080
+  uuid: d7a8ae86-9904-4f71-8fe4-d754ded610d7
   network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
+  servername: server6.diwir81236.workers.dev
   ws-opts:
-    path: /sync
+    path: /eyJqdW5rIjoiOHNqQ3Bqc2dTZlppTEl1IiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19
     headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #166'
-  type: vless
-  server: 172.66.0.246
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  network: ws
-  tls: true
-  servername: round-art-52ee.eadfgv.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: round-art-52ee.eadfgv.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #177'
-  type: vless
-  server: 104.19.118.203
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #186'
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🌀 CYBERPORTAL | White List Lite #190'
-  type: vless
-  server: 104.17.148.22
-  port: 443
-  uuid: d9224de0-fcff-4534-bfcb-1d7bdb1453e8
-  network: ws
-  tls: true
-  servername: blacknet0.blacknet89.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiaEZzc0lFSmlmbHdNUWYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
-    headers:
-      Host: blacknet0.blacknet89.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #20'
-  type: trojan
-  server: 66.163.112.242
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  network: tcp
-  servername: resources.unlockyourfuturefindyourperfectcareer.com
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #282'
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  network: ws
-  tls: true
-  servername: freeceshi6.frii.site
-  client-fingerprint: firefox
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freeceshi6.frii.site
+      Host: server6.diwir81236.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #102'
   type: vless
   server: 104.16.136.246
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #104'
+  type: vless
+  server: 104.21.15.212
+  port: 8880
+  uuid: fc46b03d-e185-48e7-8c18-dea03b4a0c25
+  network: ws
+  ws-opts:
+    headers:
+      Host: flat-union-b292.17-4e0.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #106'
+  type: vless
+  server: 172.67.121.74
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #107'
+  type: vless
+  server: 104.16.219.186
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -1052,625 +1325,6 @@ proxies:
     path: /silaber
     headers:
       Host: main.packetloss-com.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #151'
-  type: vless
-  server: 104.19.80.114
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #170'
-  type: vless
-  server: 104.16.111.109
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #175'
-  type: vless
-  server: 172.65.90.53
-  port: 8880
-  uuid: 812b1aeb-c6f7-43cb-8d8b-981711fea21a
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.JP.CMLiussss.net
-    headers:
-      Host: dark-cake-4743.198-46c.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #32'
-  type: trojan
-  server: 216.106.186.33
-  port: 443
-  password: f0eb8c92ce8946aaba856569cff1a16b
-  network: tcp
-  servername: resources.findlocaljobnetworkandbuildcommunityconnections.com
-- name: '🌀 CYBERPORTAL | White Keys #73'
-  type: trojan
-  server: 216.106.186.32
-  port: 443
-  password: dba20dcb635e430fa4d3bfc303a149d2
-  network: tcp
-  servername: blog.findlocaljobnetworkandbuildcommunityconnections.com
-- name: '🌀 CYBERPORTAL | White List Lite #167'
-  type: vless
-  server: 104.18.32.47
-  port: 2087
-  uuid: 5a0028f9-c656-cec9-4b61-54678477a408
-  network: ws
-  tls: true
-  servername: green-credit-7e7b.vpnfreev2rayconfig-sale1.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /game
-    headers:
-      Host: green-credit-7e7b.vpnfreev2rayconfig-sale1.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #168'
-  type: vless
-  server: 172.66.164.24
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #189'
-  type: vless
-  server: 104.17.147.22
-  port: 443
-  uuid: d9224de0-fcff-4534-bfcb-1d7bdb1453e8
-  network: ws
-  tls: true
-  servername: blacknet0.blacknet89.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiaEZzc0lFSmlmbHdNUWYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
-    headers:
-      Host: blacknet0.blacknet89.workers.dev
-- name: 🇩🇪 Germany | 🌐 | [BL]
-  type: vless
-  server: 104.27.97.42
-  port: 8443
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-  network: ws
-  tls: true
-  servername: free.sahanwickramasinghe.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: free.sahanwickramasinghe.com
-- name: '🌀 CYBERPORTAL | White List Lite #77'
-  type: vless
-  server: 172.67.151.77
-  port: 443
-  uuid: 73796e63-0000-4000-8000-000000000000
-  network: ws
-  tls: true
-  servername: nahan-core.fatitelegram.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-core.fatitelegram.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #190'
-  type: vless
-  server: 104.20.6.134
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  network: ws
-  tls: true
-  servername: freeceshi6.frii.site
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: '🌀 CYBERPORTAL | White List Lite #165'
-  type: trojan
-  server: 104.18.155.119
-  port: 443
-  password: 988sR-269PKCKlb&3pMrFTEr
-  network: ws
-  servername: letiranbreath-7rrkevfu2hjbis5uhcxwztz24t5vp6trf1oka8dkrw0n.he3fmq6z0mfszsk3xy2e.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoicGpncHl4eVZoSnZQcFRTIiwicHJvdG9jb2wiOiJ0ciIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ==?ed=2560
-- name: '🌀 CYBERPORTAL | White List Lite #174'
-  type: vless
-  server: 104.17.239.179
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #31'
-  type: vless
-  server: 104.24.199.107
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #138'
-  type: vless
-  server: 104.18.151.159
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #149'
-  type: vless
-  server: 104.25.198.128
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #153'
-  type: vless
-  server: 104.17.219.174
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #62'
-  type: trojan
-  server: 66.163.114.166
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  network: tcp
-  servername: blog.findconnectwithemployersandbuildprofessionalnetwork.com
-- name: '🌀 CYBERPORTAL | White List Lite #41'
-  type: vless
-  server: 104.24.228.24
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #34'
-  type: vless
-  server: 104.25.244.60
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #95\n'
-  type: vless
-  server: 104.27.54.196
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #178'
-  type: vless
-  server: 172.66.216.117
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #6'
-  type: vless
-  server: cf9.466688.xyz
-  port: 8880
-  uuid: 612f78a0-65ca-45af-a3ff-7d0f8e9f8655
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.KR.CMLiussss.net@https://t.me/QiangLieTuiJian
-    headers:
-      Host: broken-star-c5ae.446.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #82'
-  type: vless
-  server: 104.25.81.51
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #88'
-  type: vless
-  server: 104.27.28.255
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #125'
-  type: vless
-  server: 172.67.78.106
-  port: 2087
-  uuid: afc72b73-335b-4c4b-b921-f8012285b13f
-  network: ws
-  tls: true
-  servername: node-726721114-c70822.infinityconfig6-7202.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: node-726721114-c70822.infinityconfig6-7202.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #187'
-  type: vless
-  server: 104.25.157.74
-  port: 2083
-  uuid: 3cb4c775-bf08-4158-a0e3-cbae9ac452d7
-  network: ws
-  tls: true
-  servername: orange-darkness-749f.phantomnettest1-65d.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: orange-darkness-749f.phantomnettest1-65d.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #307'
-  type: vless
-  server: 104.26.12.31
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  network: ws
-  tls: true
-  servername: freeceshi6.frii.site
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: '🌀 CYBERPORTAL | White List Lite #8'
-  type: vless
-  server: 104.24.75.17
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #26'
-  type: vless
-  server: 104.20.40.184
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #163'
-  type: vless
-  server: 104.24.197.191
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #5'
-  type: vless
-  server: 104.25.181.9
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #9'
-  type: vless
-  server: 172.67.114.99
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '🌀 CYBERPORTAL | White Keys #141'
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
-  network: xhttp
-  tls: true
-  servername: fortuna.masynbazar.ru
-  client-fingerprint: unsafe
-- name: '🌀 CYBERPORTAL | White Keys #286'
-  type: vless
-  server: 188.114.99.0
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  network: ws
-  tls: true
-  servername: freeceshi6.frii.site
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: 🇯🇵 Japan, Inzai (Otsuka) | [BL]
-  type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: firefox
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🌀 CYBERPORTAL | White List Lite #1'
-  type: vless
-  server: 104.21.54.140
-  port: 443
-  uuid: d9f94532-c4d4-4f94-ba23-6eb6d35bfc7d
-  network: ws
-  tls: true
-  servername: small-scene-f215.amiralizarefast1.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiZW5GMjJSRmYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0%3D
-    headers:
-      Host: small-scene-f215.amiralizarefast1.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #7'
-  type: vless
-  server: 104.24.252.141
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #29'
-  type: vless
-  server: 172.67.218.64
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #11'
-  type: vless
-  server: 104.21.45.40
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #20'
-  type: vless
-  server: 104.21.19.255
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #16'
-  type: trojan
-  server: 172.67.160.103
-  port: 2087
-  password: 50414e45-4c5f-5a45-5553-05920b4f8f35
-  network: ws
-  servername: o5zmxbeoutis.o7zluiebuo8s.workers.dev
-  ws-opts:
-    path: /stream/PANEL_ZEUS/05920b4f8f35
-- name: '🌀 CYBERPORTAL | White List Lite #47'
-  type: vless
-  server: 104.21.46.101
-  port: 2086
-  uuid: 4a956dfd-b65a-4846-b6da-c85fc79918a5
-  network: ws
-  servername: green-scene-32df.atalastchance.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoibW81VDZwNXg5S2IiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0=?ed=2560
-    headers:
-      Host: green-scene-32df.atalastchance.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #21'
-  type: vless
-  server: 172.67.92.208
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #86'
-  type: vless
-  server: 104.21.198.192
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #96'
-  type: vless
-  server: 188.114.96.2
-  port: 2096
-  uuid: 8d82944e-17b9-473f-a456-dec9a6e21471
-  network: ws
-  tls: true
-  servername: peekconfig.peekconf1.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoidnlSRWhQQ3ZCNGZRNHVYMyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzJhMDI6ODk4OjE0Njo2NDo6XSJdfQ%3D%3D
-    headers:
-      Host: peekconfig.peekconf1.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #180'
-  type: vless
-  server: 172.67.180.158
-  port: 2096
-  uuid: 7380cb5d-e34f-5558-8efd-027e28baaef7
-  network: ws
-  tls: true
-  servername: dark-sunset-b9e8.holid82408.workers.dev
-  ws-opts:
-    path: /vless-ws/
-    headers:
-      Host: dark-sunset-b9e8.holid82408.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #100'
-  type: vless
-  server: 104.21.11.152
-  port: 8080
-  uuid: d7a8ae86-9904-4f71-8fe4-d754ded610d7
-  network: ws
-  servername: server6.diwir81236.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiOHNqQ3Bqc2dTZlppTEl1IiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19
-    headers:
-      Host: server6.diwir81236.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #132'
-  type: vless
-  server: 104.24.254.202
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #173'
-  type: vless
-  server: 172.67.215.201
-  port: 2096
-  uuid: f8fff57f-224a-4ae3-80c1-a9299796ad7c
-  network: ws
-  tls: true
-  servername: 11.ez-70ef02.workers.dev
-  client-fingerprint: ios
-  ws-opts:
-    path: /eyJqdW5rIjoicmc2S3lEeXFMV3Y3UHkiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6WyI1Ny4xMjkuNDcuNTIiXX0=?ed=2560
-    headers:
-      Host: 11.ez-70ef02.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #116'
   type: vless
   server: 104.21.43.105
@@ -1684,19 +1338,9 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #183'
+- name: '🌀 CYBERPORTAL | White List Lite #117'
   type: vless
-  server: 104.21.88.129
-  port: 8880
-  uuid: 70c16ec7-13f7-473b-b97d-06399f1481e3
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: mute-surf-0003.209.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #106'
-  type: vless
-  server: 172.67.121.74
+  server: 104.19.175.60
   port: 443
   uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
@@ -1720,196 +1364,6 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #164'
-  type: vless
-  server: 104.21.219.156
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #169'
-  type: vless
-  server: 172.67.176.31
-  port: 8080
-  uuid: b3a5f201-eeaf-40c8-909c-72f4860cefc8
-  network: ws
-  servername: orange-bonus-abd9.dalvandimohammadmahdi.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiUWtMSnFJZFM2S3JnIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6W119?ed=2560
-    headers:
-      Host: orange-bonus-abd9.dalvandimohammadmahdi.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #22'
-  type: ss
-  server: 167.88.63.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #129'
-  type: vless
-  server: 104.21.75.97
-  port: 8080
-  uuid: d98c1be3-7837-4d8a-a9fc-05e7a807ccb0
-  network: ws
-  servername: server1.poludiro.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiSWZqSHF3Q2RLIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560
-    headers:
-      Host: server1.poludiro.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #159'
-  type: vless
-  server: 104.26.13.142
-  port: 2083
-  uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
-  network: ws
-  tls: true
-  servername: shanxp.dpdns.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: shanxp.dpdns.org
-- name: '🌀 CYBERPORTAL | White List Lite #182'
-  type: vless
-  server: 172.67.192.84
-  port: 2095
-  uuid: a22bff60-a40a-4250-bde2-4c660e363b47
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /juvsrnmgdu8i0179k5
-    headers:
-      Host: index.harmonica02.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #185'
-  type: vless
-  server: 188.114.97.6
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-- name: '🌀 CYBERPORTAL | White List · LTE #74'
-  type: ss
-  server: 185.215.132.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List · LTE #73'
-  type: ss
-  server: 38.99.82.34
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
-  type: ss
-  server: 15.204.247.175
-  port: 8008
-  cipher: aes-256-gcm
-  password: XKFKl2rULjIp74
-- name: '🌀 CYBERPORTAL | White List Lite #156'
-  type: vless
-  server: 172.64.87.249
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #162'
-  type: vless
-  server: 104.21.87.65
-  port: 443
-  uuid: 36d9003c-7240-40bc-af62-07c39f7a0b94
-  network: ws
-  tls: true
-  servername: server20.peekconfig5.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiYmNCdUhCVkFEIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIiwiWzI2MDI6ZmM1OTpiMDo2NDo6XSIsIlsyNjAyOmZjNTk6MTE6NjQ6Ol0iXX0%253D
-    headers:
-      Host: server20.peekconfig5.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #172'
-  type: vless
-  server: 188.114.98.112
-  port: 80
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  network: ws
-  servername: elenaaaaaaaaaa.cloudns.pro.
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY?ed=2560
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: '🌀 CYBERPORTAL | White Keys #40'
-  type: ss
-  server: 15.204.246.132
-  port: 7307
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
-- name: '🌀 CYBERPORTAL | White List #206'
-  type: vless
-  server: 162.216.231.214
-  port: 443
-  uuid: 018129e3-d6d6-418b-ae31-5ec206e5ad8c
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-  servername: liggo.love
-  client-fingerprint: edge
-- name: '🌀 CYBERPORTAL | White List Lite #43'
-  type: vless
-  server: 104.21.71.35
-  port: 443
-  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
-  network: ws
-  tls: true
-  servername: nahan-mouse-7749.amirsina2026.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /sync
-    headers:
-      Host: nahan-mouse-7749.amirsina2026.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #59'
-  type: vless
-  server: 104.25.122.72
-  port: 80
-  uuid: 6cd78ec7-b715-471c-92b4-0c3842caea4b
-  network: ws
-  servername: billowing-cloud-d339.sospanel.workers.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiVXRIT2UwaDUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0=
-    headers:
-      Host: billowing-cloud-d339.sospanel.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #99'
-  type: vless
-  server: 104.21.56.202
-  port: 8880
-  uuid: d6c595c9-bff4-4510-893a-dfa3c87fa0cd
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: lucky-cell-d20c.78-107.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #104'
-  type: vless
-  server: 104.21.15.212
-  port: 8880
-  uuid: fc46b03d-e185-48e7-8c18-dea03b4a0c25
-  network: ws
-  ws-opts:
-    headers:
-      Host: flat-union-b292.17-4e0.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #120'
   type: vless
   server: 172.64.83.227
@@ -1923,6 +1377,45 @@ proxies:
     path: /sync
     headers:
       Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #121'
+  type: vless
+  server: 104.17.211.153
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #124'
+  type: vless
+  server: 104.19.129.8
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #125'
+  type: vless
+  server: 172.67.78.106
+  port: 2087
+  uuid: afc72b73-335b-4c4b-b921-f8012285b13f
+  network: ws
+  tls: true
+  servername: node-726721114-c70822.infinityconfig6-7202.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: node-726721114-c70822.infinityconfig6-7202.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #126'
   type: vless
   server: 172.67.179.98
@@ -1933,6 +1426,56 @@ proxies:
     path: /pyip=ProxyIP.US.CMLiussss.net
     headers:
       Host: mute-surf-0003.209.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #127'
+  type: vless
+  server: 104.16.24.107
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #129'
+  type: vless
+  server: 104.21.75.97
+  port: 8080
+  uuid: d98c1be3-7837-4d8a-a9fc-05e7a807ccb0
+  network: ws
+  servername: server1.poludiro.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiSWZqSHF3Q2RLIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560
+    headers:
+      Host: server1.poludiro.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #131'
+  type: vless
+  server: 104.19.160.63
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #132'
+  type: vless
+  server: 104.24.254.202
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
 - name: '🌀 CYBERPORTAL | White List Lite #133'
   type: vless
   server: 172.67.142.2
@@ -1968,48 +1511,448 @@ proxies:
     path: /eyJqdW5rIjoiSWZqSHF3Q2RLIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560
     headers:
       Host: server1.poludiro.workers.dev
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #363'
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: '🌀 CYBERPORTAL | White List Lite #36'
+- name: '🌀 CYBERPORTAL | White List Lite #139'
   type: vless
-  server: shrill-frost-6da5.155-dec.workers.dev
-  port: 8880
-  uuid: 9b7d9618-29a6-45e9-9eca-dcc7ad42f974
+  server: 104.16.130.86
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
   network: ws
-  servername: shrill-frost-6da5.155-dec.workers.dev
-- name: '🌀 CYBERPORTAL | White List · LTE #75'
-  type: ss
-  server: 185.215.132.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #70'
-  type: ss
-  server: 51.222.155.113
-  port: 5601
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #279'
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: '🌀 CYBERPORTAL | White List Lite #19'
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #135'
   type: vless
-  server: log.bpminecraft.com
+  server: 104.19.19.39
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #138'
+  type: vless
+  server: 104.18.151.159
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #148'
+  type: vless
+  server: 8.39.125.152
+  port: 8443
+  uuid: 8525fe74-67e6-4a55-8a26-95f227bd1384
+  network: ws
+  tls: true
+  servername: bitter-shadow-4fc5.alvlirm852.workers.dev
+  client-fingerprint: random
+  ws-opts:
+    path: /
+    headers:
+      Host: bitter-shadow-4fc5.alvlirm852.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #149'
+  type: vless
+  server: 104.25.198.128
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #151'
+  type: vless
+  server: 104.19.80.114
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #153'
+  type: vless
+  server: 104.17.219.174
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #156'
+  type: vless
+  server: 172.64.87.249
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #159'
+  type: vless
+  server: 104.26.13.142
+  port: 2083
+  uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+  network: ws
+  tls: true
+  servername: shanxp.dpdns.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: shanxp.dpdns.org
+- name: '🌀 CYBERPORTAL | White List Lite #160'
+  type: vless
+  server: 104.16.40.1
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #162'
+  type: vless
+  server: 104.21.87.65
+  port: 443
+  uuid: 36d9003c-7240-40bc-af62-07c39f7a0b94
+  network: ws
+  tls: true
+  servername: server20.peekconfig5.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiYmNCdUhCVkFEIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIiwiWzI2MDI6ZmM1OTpiMDo2NDo6XSIsIlsyNjAyOmZjNTk6MTE6NjQ6Ol0iXX0%253D
+    headers:
+      Host: server20.peekconfig5.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #163'
+  type: vless
+  server: 104.24.197.191
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #164'
+  type: vless
+  server: 104.21.219.156
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #165'
+  type: trojan
+  server: 104.18.155.119
+  port: 443
+  password: 988sR-269PKCKlb&3pMrFTEr
+  network: ws
+  servername: letiranbreath-7rrkevfu2hjbis5uhcxwztz24t5vp6trf1oka8dkrw0n.he3fmq6z0mfszsk3xy2e.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoicGpncHl4eVZoSnZQcFRTIiwicHJvdG9jb2wiOiJ0ciIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ==?ed=2560
+- name: '🌀 CYBERPORTAL | White List Lite #166'
+  type: vless
+  server: 172.66.0.246
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  network: ws
+  tls: true
+  servername: round-art-52ee.eadfgv.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: round-art-52ee.eadfgv.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #167'
+  type: vless
+  server: 104.18.32.47
+  port: 2087
+  uuid: 5a0028f9-c656-cec9-4b61-54678477a408
+  network: ws
+  tls: true
+  servername: green-credit-7e7b.vpnfreev2rayconfig-sale1.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /game
+    headers:
+      Host: green-credit-7e7b.vpnfreev2rayconfig-sale1.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #168'
+  type: vless
+  server: 172.66.164.24
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #169'
+  type: vless
+  server: 172.67.176.31
+  port: 8080
+  uuid: b3a5f201-eeaf-40c8-909c-72f4860cefc8
+  network: ws
+  servername: orange-bonus-abd9.dalvandimohammadmahdi.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiUWtMSnFJZFM2S3JnIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6W119?ed=2560
+    headers:
+      Host: orange-bonus-abd9.dalvandimohammadmahdi.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #170'
+  type: vless
+  server: 104.16.111.109
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #172'
+  type: vless
+  server: 188.114.98.112
+  port: 80
+  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  network: ws
+  servername: elenaaaaaaaaaa.cloudns.pro.
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY?ed=2560
+    headers:
+      Host: elenaaaaaaaaaa.cloudns.pro.
+- name: '🌀 CYBERPORTAL | White List Lite #173'
+  type: vless
+  server: 172.67.215.201
+  port: 2096
+  uuid: f8fff57f-224a-4ae3-80c1-a9299796ad7c
+  network: ws
+  tls: true
+  servername: 11.ez-70ef02.workers.dev
+  client-fingerprint: ios
+  ws-opts:
+    path: /eyJqdW5rIjoicmc2S3lEeXFMV3Y3UHkiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6WyI1Ny4xMjkuNDcuNTIiXX0=?ed=2560
+    headers:
+      Host: 11.ez-70ef02.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #174'
+  type: vless
+  server: 104.17.239.179
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #175'
+  type: vless
+  server: 172.65.90.53
   port: 8880
-  uuid: fba6d1fd-0dab-428d-ae71-0e64c73a6060
+  uuid: 812b1aeb-c6f7-43cb-8d8b-981711fea21a
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.JP.CMLiussss.net
+    headers:
+      Host: dark-cake-4743.198-46c.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #177'
+  type: vless
+  server: 104.19.118.203
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #178'
+  type: vless
+  server: 172.66.216.117
+  port: 443
+  uuid: 103744ce-0153-49b1-2eac-d293a6ddd7e2
+  network: ws
+  tls: true
+  servername: nahan-mouse-7749.amirsina2026.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: nahan-mouse-7749.amirsina2026.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #180'
+  type: vless
+  server: 172.67.180.158
+  port: 2096
+  uuid: 7380cb5d-e34f-5558-8efd-027e28baaef7
+  network: ws
+  tls: true
+  servername: dark-sunset-b9e8.holid82408.workers.dev
+  ws-opts:
+    path: /vless-ws/
+    headers:
+      Host: dark-sunset-b9e8.holid82408.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #182'
+  type: vless
+  server: 172.67.192.84
+  port: 2095
+  uuid: a22bff60-a40a-4250-bde2-4c660e363b47
   network: ws
   client-fingerprint: chrome
   ws-opts:
-    path: /pyip=ProxyIP.KR.CMLiussss.net
+    path: /juvsrnmgdu8i0179k5
     headers:
-      Host: morning-wood-0e8a.28-63e.workers.dev
+      Host: index.harmonica02.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #183'
+  type: vless
+  server: 104.21.88.129
+  port: 8880
+  uuid: 70c16ec7-13f7-473b-b97d-06399f1481e3
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: mute-surf-0003.209.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #185'
+  type: vless
+  server: 188.114.97.6
+  port: 8080
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #186'
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🌀 CYBERPORTAL | White List Lite #189'
+  type: vless
+  server: 104.17.147.22
+  port: 443
+  uuid: d9224de0-fcff-4534-bfcb-1d7bdb1453e8
+  network: ws
+  tls: true
+  servername: blacknet0.blacknet89.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoiaEZzc0lFSmlmbHdNUWYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
+    headers:
+      Host: blacknet0.blacknet89.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #187'
+  type: vless
+  server: 104.25.157.74
+  port: 2083
+  uuid: 3cb4c775-bf08-4158-a0e3-cbae9ac452d7
+  network: ws
+  tls: true
+  servername: orange-darkness-749f.phantomnettest1-65d.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sync
+    headers:
+      Host: orange-darkness-749f.phantomnettest1-65d.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #190'
+  type: vless
+  server: 104.17.148.22
+  port: 443
+  uuid: d9224de0-fcff-4534-bfcb-1d7bdb1453e8
+  network: ws
+  tls: true
+  servername: blacknet0.blacknet89.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoiaEZzc0lFSmlmbHdNUWYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
+    headers:
+      Host: blacknet0.blacknet89.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #40'
+  type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+- name: '🌀 CYBERPORTAL | White Keys #293'
+  type: vless
+  server: 23.144.124.76
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🌀 CYBERPORTAL | White Keys #32'
+  type: trojan
+  server: 216.106.186.33
+  port: 443
+  password: f0eb8c92ce8946aaba856569cff1a16b
+  network: tcp
+  servername: resources.findlocaljobnetworkandbuildcommunityconnections.com
+- name: '🌀 CYBERPORTAL | White Keys #73'
+  type: trojan
+  server: 216.106.186.32
+  port: 443
+  password: dba20dcb635e430fa4d3bfc303a149d2
+  network: tcp
+  servername: blog.findlocaljobnetworkandbuildcommunityconnections.com
 - name: '🌀 CYBERPORTAL | White List Lite #2'
   type: vless
   server: rapid-lab-95ef.173-74c.workers.dev
@@ -2037,15 +1980,47 @@ proxies:
   uuid: 81d55675-8570-4b40-9a77-3125339a0f86
   network: ws
   servername: spring-sound-8d8e.36-9ff.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #13'
+- name: '🌀 CYBERPORTAL | White List Lite #6'
   type: vless
-  server: nuclear.us.kg
+  server: cf9.466688.xyz
+  port: 8880
+  uuid: 612f78a0-65ca-45af-a3ff-7d0f8e9f8655
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.KR.CMLiussss.net@https://t.me/QiangLieTuiJian
+    headers:
+      Host: broken-star-c5ae.446.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #34'
+  type: ss
+  server: 146.70.61.18
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: '🌀 CYBERPORTAL | White List · LTE #58'
+  type: vless
+  server: 194.76.146.25
   port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
   network: ws
   tls: true
+  servername: app-base-njw3ky.pages.dev
   ws-opts:
-    path: /free/1.226.227.169:50001
+    path: /ws?ip=194.76.146.25:443fp=chrome
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: '🌀 CYBERPORTAL | White List · LTE #10'
+  type: vless
+  server: 95.129.236.216
+  port: 443
+  uuid: 77998cc6-8a4d-4251-b974-ebff48a84c4d
+  network: ws
+  tls: true
+  servername: crm.hourtley.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /stream/video/ffmpeg
+    headers:
+      Host: crm.hourtley.com
 - name: '🌀 CYBERPORTAL | White List Lite #28'
   type: vless
   server: flat-night-edd0.hosein9saleazhuongooyeh87.workers.dev
@@ -2058,257 +2033,84 @@ proxies:
     path: /eyJqdW5rIjoiZU1pQlVqNTBYVmpTeDlCIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMjYwMjpmYzU5OmIwOjY0OjpdIl19?ed=2560
     headers:
       Host: flat-night-edd0.hosein9saleazhuongooyeh87.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #39'
-  type: vless
-  server: 0406.infinityconfig7.workers.dev
-  port: 80
-  uuid: d682c8f4-e719-577e-cbe9-2e5b00000002
-  network: ws
-- name: '🌀 CYBERPORTAL | White List Lite #30'
-  type: vless
-  server: aged-mud-9b4c.202-2dc.workers.dev
-  port: 8880
-  uuid: d6d0ba7b-fa88-4b2c-9915-530ae4a81035
-  network: ws
-  ws-opts:
-    path: /pyip
-- name: '🌀 CYBERPORTAL | White List Lite #35'
-  type: vless
-  server: tiny-lake-c7f3.16-1af.workers.dev
-  port: 8880
-  uuid: ff7390de-ce93-4d7d-b08b-bef8f71a85cf
-  network: ws
-  servername: tiny-lake-c7f3.16-1af.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #42'
-  type: vless
-  server: blacknet0.blacknet89.workers.dev
-  port: 443
-  uuid: d9224de0-fcff-4534-bfcb-1d7bdb1453e8
-  network: ws
-  tls: true
-  client-fingerprint: qq
-  ws-opts:
-    path: /eyJqdW5rIjoiaEZzc0lFSmlmbHdNUWYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
-- name: '🌀 CYBERPORTAL | White Keys #21'
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White Keys #36'
-  type: ss
-  server: 8.216.5.89
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White List · LTE #57'
-  type: vless
-  server: 185.222.43.175
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🌀 CYBERPORTAL | White Keys #65'
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #58'
-  type: vless
-  server: o.server5peekconfig.workers.dev
-  port: 443
-  uuid: 04cb9c0f-363c-4bf8-a195-2cb8bd43b02a
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiSU9LdXp3R1p6IiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560
-    headers:
-      Host: o.server5peekconfig.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #57'
-  type: vless
-  server: lively-lab-4fd2.150-6f7.workers.dev
-  port: 8880
-  uuid: 8c56b4af-4762-4299-a1f8-799790dbaac7
-  network: ws
-  ws-opts:
-    path: /pyip
-- name: '🌀 CYBERPORTAL | White List Lite #69'
-  type: vless
-  server: channel.t-me-sh4dow-vpn.workers.dev
-  port: 443
-  uuid: 9ec16323-954c-4b09-aec9-367e18844fa8
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiWlNHcnk5RHUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6MTE6NjQ6Ol0iXX0=?ed=2560
-    headers:
-      Host: channel.t-me-sh4dow-vpn.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #50'
-  type: vless
-  server: broad-bush-c2c8.37-9a0.workers.dev
-  port: 8880
-  uuid: deee4a60-e8c3-456f-846f-aa2c2b7fae24
-  network: ws
-  client-fingerprint: qq
-  ws-opts:
-    path: /pyip=ProxyIP.SG.CMLiussss.net
-- name: '🌀 CYBERPORTAL | White List Lite #55'
-  type: vless
-  server: muddy-shadow-8905.qara-atayi-1.workers.dev
-  port: 2086
-  uuid: 9ef1d60d-9e38-49c5-9405-131e11be1f9c
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoiVGtvRGR4TXdHSzdseGpZWCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ==
-- name: 🇰🇷 South Korea, Seoul (Namdaemunno 5(o)-ga) | [BL]
-  type: ss
-  server: 218.237.185.234
-  port: 4652
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: '🌀 CYBERPORTAL | White Keys #34'
-  type: ss
-  server: 146.70.61.18
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: '🌀 CYBERPORTAL | White Keys #19'
-  type: ss
-  server: 211.178.105.134
-  port: 6123
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: '🌀 CYBERPORTAL | White List Lite #92'
-  type: vless
-  server: hidden-union-a4b2.436.workers.dev
-  port: 8880
-  uuid: 2d212f81-7ea2-4d0b-884c-a6497ab41143
-  network: ws
-  servername: hidden-union-a4b2.436.workers.dev
-  ws-opts:
-    path: /pyip=ProxyIP.US.CMLiussss.net
-- name: '🌀 CYBERPORTAL | White List #350'
-  type: vless
-  server: 57.129.130.57
-  port: 52014
-  uuid: 04d2aebd-246f-4348-805f-a8e6840365fc
-  network: ws
-  tls: true
-  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-- name: '🌀 CYBERPORTAL | White List · LTE #7'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  network: ws
-  tls: true
-  servername: sw-api.telemetryapi.org
-  client-fingerprint: qq
-  ws-opts:
-    path: /api/v2/client/session/connect
-    headers:
-      Host: sw-api.telemetryapi.org
-- name: '🌀 CYBERPORTAL | White List Lite #80'
-  type: vless
-  server: billowing-sunset-e340.qaraatayi.workers.dev
-  port: 443
-  uuid: c6ba83a7-c4b5-481f-8f71-0f17deff0bf2
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiVnJ5TkZEWnQiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0=?ed=2560
-- name: '🌀 CYBERPORTAL | White List Lite #93'
-  type: vless
-  server: rapid-base-6c9e.45-d79.workers.dev
-  port: 8880
-  uuid: 725c66a2-2bce-4a24-ba52-b4e2e7047076
-  network: ws
-  servername: rapid-base-6c9e.45-d79.workers.dev
-- name: '🌀 CYBERPORTAL | White List Lite #79'
-  type: vless
-  server: mxp6jvjacystdp-s4f.kjnnv3i410u6mq-itd.workers.dev
-  port: 443
-  uuid: c5db14f6-2a21-401c-8160-a8093ff4ffd3
-  network: ws
-  tls: true
-  client-fingerprint: qq
-  ws-opts:
-    path: /vl/14m2B3TtxW5N85ews?ed=2560
-- name: '🌀 CYBERPORTAL | White List Lite #97'
-  type: vless
-  server: blue-sky-e65b.221-553.workers.dev
-  port: 8880
-  uuid: 723c410e-5789-4b21-abb9-d6ec05547ba9
-  network: ws
-  servername: blue-sky-e65b.221-553.workers.dev
 - name: 🇫🇷 France, Paris | [BL]
   type: ss
   server: 23.162.152.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #158'
+- name: '🌀 CYBERPORTAL | White Keys #140'
   type: vless
-  server: 195.63.138.212
-  port: 443
-  uuid: fa937345-6d3e-4ff4-8127-1a836987a0db
-  network: xhttp
-  tls: true
-  servername: cloudehouse24.ru
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #163'
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  server: 93.183.127.54
+  port: 24447
+  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   network: xhttp
   tls: true
   reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List · LTE #33'
+    public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
+    short-id: 3258252d44113e23
+  servername: lakes.blog-forme.ru
+  client-fingerprint: ios
+- name: '🌀 CYBERPORTAL | White List Lite #19'
   type: vless
-  server: 92.223.124.62
-  port: 443
-  uuid: 59984494-aa53-4d1e-8a4e-ae94d3f58aa0
-  network: xhttp
-  tls: true
-  servername: portal.gcore.com
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #28'
-  type: trojan
-  server: 5.104.73.182
-  port: 443
-  password: _z63r_pP8D8H6fE95S5_u-n1fbB1cuCz
+  server: log.bpminecraft.com
+  port: 8880
+  uuid: fba6d1fd-0dab-428d-ae71-0e64c73a6060
   network: ws
-  servername: w93.way-net.ru
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   ws-opts:
-    path: /trws
-- name: '🌀 CYBERPORTAL | White Keys #27'
-  type: ss
-  server: 146.70.20.147
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+    path: /pyip=ProxyIP.KR.CMLiussss.net
+    headers:
+      Host: morning-wood-0e8a.28-63e.workers.dev
+- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  type: vless
+  server: 194.15.36.61
+  port: 443
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  network: raw
+  tls: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: playza-app.com
+  client-fingerprint: firefox
+- name: 🇺🇸 United States, Orem | [BL]
+  type: vless
+  server: 179.254.166.3
+  port: 443
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  network: grpc
+  tls: true
+  servername: graphregion.cleanfoodshop.org
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+- name: '🌀 CYBERPORTAL | White List · LTE #1'
+  type: vless
+  server: 95.129.236.239
+  port: 443
+  uuid: 77998cc6-8a4d-4251-b974-ebff48a84c4d
+  network: ws
+  tls: true
+  servername: content-iv1k.login.opendns.stream
+  client-fingerprint: chrome
+  ws-opts:
+    path: /sock/relay/007f9c12e265
+    headers:
+      Host: content-iv1k.login.opendns.stream
+- name: '🌀 CYBERPORTAL | White List · LTE #76'
+  type: vless
+  server: 95.129.236.117
+  port: 443
+  uuid: 77998cc6-8a4d-4251-b974-ebff48a84c4d
+  network: ws
+  tls: true
+  servername: cdn.dash.gearmonster.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /edge/node8/push
+    headers:
+      Host: cdn.dash.gearmonster.org
+- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
   type: vmess
   server: 185.177.229.95
   port: 1270
@@ -2324,71 +2126,85 @@ proxies:
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: '🌀 CYBERPORTAL | White List · LTE #79'
+- name: '🌀 CYBERPORTAL | White Keys #163'
   type: vless
-  server: 95.129.236.239
+  server: 13.141.36.10
   port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  network: ws
-  tls: true
-  servername: files-qzgs.login.opendns.stream
-  client-fingerprint: ios
-  ws-opts:
-    path: /origin/246825491/fetch
-    headers:
-      Host: files-qzgs.login.opendns.stream
-- name: '🌀 CYBERPORTAL | White List Lite #14'
-  type: vless
-  server: 51.158.238.49
-  port: 8080
-  uuid: 11af1c47-865a-47c6-92ff-118013655d78
-  network: ws
-  servername: 51.158.238.49
-- name: '🌀 CYBERPORTAL | White List Lite #108'
-  type: vless
-  server: mute-surf-0003.209.workers.dev
-  port: 8880
-  uuid: 70c16ec7-13f7-473b-b97d-06399f1481e3
-  network: ws
-  servername: mute-surf-0003.209.workers.dev
-  ws-opts:
-    path: /pyip=ProxyIP.US.CMLiussss.net
-- name: '🌀 CYBERPORTAL | White Keys #14'
-  type: ss
-  server: 82.38.31.185
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #41'
-  type: ss
-  server: 82.38.31.195
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #51'
-  type: ss
-  server: 82.38.31.182
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #53'
-  type: ss
-  server: 82.38.31.206
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #140'
-  type: vless
-  server: 93.183.127.54
-  port: 24447
-  uuid: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   network: xhttp
   tls: true
   reality-opts:
-    public-key: mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY
-    short-id: 3258252d44113e23
-  servername: lakes.blog-forme.ru
-  client-fingerprint: ios
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  servername: e60833x.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White Keys #262'
+  type: vless
+  server: 45.9.190.245
+  port: 443
+  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
+  network: xhttp
+  tls: true
+  servername: fortuna.masynbazar.ru
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #249'
+  type: vless
+  server: 45.137.40.79
+  port: 3008
+  uuid: 5aaca74b-0427-4728-a670-b5b11252a438
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: ap9q3xoxQbtkXdBBofaGow2izwsqWFVdxCkXX3OjiQM
+    short-id: 901404b1bd
+  servername: www.vk.com
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: brazil-grpc
+- name: '🌀 CYBERPORTAL | White List Lite #35'
+  type: vless
+  server: tiny-lake-c7f3.16-1af.workers.dev
+  port: 8880
+  uuid: ff7390de-ce93-4d7d-b08b-bef8f71a85cf
+  network: ws
+  servername: tiny-lake-c7f3.16-1af.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #50'
+  type: ss
+  server: 98.98.142.161
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: '🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #381'
+  type: vless
+  server: 148.135.208.244
+  port: 2054
+  uuid: adc1bb9f-9685-49f9-9d21-9607268a2bf9
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: _Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio
+    short-id: a8a92bcc6870ff9d
+  servername: golubka-kzn.ru
+  client-fingerprint: edge
+- name: '🌀 CYBERPORTAL | White Keys #27'
+  type: ss
+  server: 146.70.20.147
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  type: vless
+  server: 177.3.213.177
+  port: 8444
+  uuid: 43add026-128a-47d3-a403-b3875b4638db
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: 1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q
+    short-id: bcefc042d39188e0
+  servername: yastatic.net
+  grpc-opts:
+    grpc-service-name: grpc
 - name: '🌀 CYBERPORTAL | White Keys #265'
   type: vless
   server: 164.37.224.245
@@ -2400,49 +2216,43 @@ proxies:
     public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
     short-id: f72d4a2c7cbbacb1
   servername: 80cb66x.nl13.h1clayd.click
-- name: '🌀 CYBERPORTAL | White List Lite #114'
+- name: '🌀 CYBERPORTAL | White Keys #158'
   type: vless
-  server: morning-cell-6297.66-b87.workers.dev
-  port: 8880
-  uuid: 631ddfb7-2f6b-4ecb-8c07-47062fff7ccb
-  network: ws
-  client-fingerprint: qq
-  ws-opts:
-    path: /pyip=ProxyIP.US.CMLiussss.net
-- name: '🌀 CYBERPORTAL | White List Lite #128'
-  type: vless
-  server: fancy-king-6fb5.33-615.workers.dev
-  port: 8880
-  uuid: 243ad93d-9732-4e19-9784-8b1a642cff70
-  network: ws
-  client-fingerprint: qq
-  ws-opts:
-    path: /pyip=ProxyIP.SG.CMLiussss.net
-- name: '🌀 CYBERPORTAL | White List Lite #181'
-  type: trojan
-  server: jquery.com
+  server: 195.63.138.212
   port: 443
-  password: 988sR-269PKCKlb&3pMrFTEr
-  network: ws
-  servername: letiranbreath-7rrkevfu2hjbis5uhcxwztz24t5vp6trf1oka8dkrw0n.he3fmq6z0mfszsk3xy2e.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoicGpncHl4eVZoSnZQcFRTIiwicHJvdG9jb2wiOiJ0ciIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ==?ed=2560
-- name: '🌀 CYBERPORTAL | White Keys #37'
-  type: ss
-  server: 82.38.31.183
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #262'
-  type: vless
-  server: 45.9.190.245
-  port: 443
-  uuid: a5b1d16b-719b-4bd6-9d7b-fe6d84607da9
+  uuid: fa937345-6d3e-4ff4-8127-1a836987a0db
   network: xhttp
   tls: true
-  servername: fortuna.masynbazar.ru
-  client-fingerprint: firefox
+  servername: cloudehouse24.ru
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White Keys #6'
+  type: trojan
+  server: 66.163.118.62
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  network: tcp
+  servername: courses.discovergreatjobsandadvanceyourcareer.com
+- name: '🌀 CYBERPORTAL | White Keys #89'
+  type: ss
+  server: 98.98.207.163
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: '🌀 CYBERPORTAL | White List Lite #30'
+  type: vless
+  server: aged-mud-9b4c.202-2dc.workers.dev
+  port: 8880
+  uuid: d6d0ba7b-fa88-4b2c-9915-530ae4a81035
+  network: ws
+  ws-opts:
+    path: /pyip
+- name: '🌀 CYBERPORTAL | White List Lite #36'
+  type: vless
+  server: shrill-frost-6da5.155-dec.workers.dev
+  port: 8880
+  uuid: 9b7d9618-29a6-45e9-9eca-dcc7ad42f974
+  network: ws
+  servername: shrill-frost-6da5.155-dec.workers.dev
 - name: '🌀 CYBERPORTAL | White Keys #306'
   type: vless
   server: 67.159.18.8
@@ -2455,49 +2265,12 @@ proxies:
     short-id: 27f8050c
   servername: www.novinky.cz
   client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White Keys #6'
-  type: trojan
-  server: 66.163.118.62
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  network: tcp
-  servername: courses.discovergreatjobsandadvanceyourcareer.com
-- name: '🌀 CYBERPORTAL | White Keys #61'
-  type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #69'
-  type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #88'
-  type: ss
-  server: 82.38.31.198
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 The Netherlands, Amsterdam (Noord) | [BL]
-  type: ss
-  server: 82.38.31.193
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #10'
-  type: ss
-  server: 82.38.31.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #16'
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White List Lite #39'
+  type: vless
+  server: 0406.infinityconfig7.workers.dev
+  port: 80
+  uuid: d682c8f4-e719-577e-cbe9-2e5b00000002
+  network: ws
 - name: '🌀 CYBERPORTAL | White Keys #278'
   type: vless
   server: 195.184.247.28
@@ -2509,106 +2282,39 @@ proxies:
   client-fingerprint: qq
   grpc-opts:
     grpc-service-name: v1.segment.i4wjyKaH3vaGEJHFcfI_WUbwcChHjza5-LWqWtRl2mpim2QiWBq9V8EdlCo7iDXVEjjPAZT9Sl_GZtZvqE37F-sjq8nOsHZyT4-eKqjvHLjOzfbW-zVNHZAs5Xzob25MPWepIUng2KsMHpEdRzYL3cZ4Efs2aL-nr1YKLfgLpttl2RM8PBesbuICzkeMaeIjPYt8ori8aGY6-rsZHd1ycCiwe-_RqaXOiSSjx39HLnpy_5SM1GuFaEC2rru4aTIbC1oiOMyocUMLMNrwxeyRVccraWiA-0WHrTKEGG8NNccD2Yz2tFsxuy1UaUmXzBZ9MMI-GhyIpaCO6p3PKoI87VF8lS8N80TZ0IkU2dZ8YEsq_TKnyPWYYqKVTs-O_M2dlYYRBMpg249VFzjgpSvC2eJLwGUenb3wctRfZm714uYyPwctp9l0LmrDaQf1eJKTWWYc6UdXHVRymLE9rJTczVuqGLBf7QH2xl7NRvjo43Wr5ugdtqM9PEujqeTL0UyZsrXq5kRfA9PA7qNuhAoM6u8143QklPY3_bFS8V5gFqC7kTGvt1VfQ4YVEMSJ7ei_9JS3l_vLgDEnzL7ls1C8AlArL0uRNdYuZ6KaGC1d4xHZCaUpNWHmGQCrtStqR19F79aFA-bSsYlDIuuEaIa7cT-hTaBpF86pATjhZkRgzVvwvxtzAqbBBIqWH9JAU9iXxBO5KVTrCRyD1F6Lg5MCOOP_okXrPCOx0KkBJyuNTg_p0MqzGvIRnJ1QywE7_67lDxo8selvcbY4j-jSuJu74WM0XWV_IJAcHvFTkQO2pdiLJuMfQg6JX9-CuqybnzosoHHEFDdDJkGKabYUagfCUtxSk9hr6F9L-SamaRFPMqHX1Szobz6iSitz_c_fHS1RgCqK_cCF_wN7njyoCW92PNgAHfKKuah67jGQDZ4nMFdYRI-5eWiEfSrjK0wM2jmg.ts.dna=zFSbzYuzboXxLcZgHGkAEY661cVMnabpb9XQNmMhTidjXaUHiOS5h48M0xVpEHvmISRikRyf7CRP2iCL1EHVmY-5-4tCDJzsV4q_XwznnK_yTZSg6xzPeUgaoKitnQDqXdMmVjMPh04css93nhjBHmFpyUsYvAiAJcNz7QE1arI5iZQd14WdaKyyc16MuLWOtjYO58QF
-- name: '🌀 CYBERPORTAL | White Keys #2'
+- name: '🌀 CYBERPORTAL | White Keys #10'
   type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #79'
-  type: ss
-  server: 82.38.31.204
+  server: 82.38.31.212
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #86'
-  type: ss
-  server: 82.38.31.216
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White List Lite #123'
-  type: vless
-  server: free.server11peekconfig.workers.dev
-  port: 443
-  uuid: 63f1ce15-1a88-4698-8a0e-59b85d75e607
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiNDIxWGNPNW5CQXYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iLCJbMjYwMjpmYzU5OmIwOjY0OjpdIiwiWzI2MDI6ZmM1OToxMTo2NDo6XSJdfQ==?ed=2560
-    headers:
-      Host: free.server11peekconfig.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #35'
-  type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #58'
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #59'
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🌀 CYBERPORTAL | White Keys #29'
   type: ss
   server: 82.38.31.46
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: '🌀 CYBERPORTAL | White Keys #33'
+- name: '🌀 CYBERPORTAL | White Keys #37'
   type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #38'
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List · LTE #90'
-  type: vless
-  server: 185.79.139.163
-  port: 7443
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
-  network: xhttp
-  tls: true
-  servername: mama120.baklajann.ru
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White List Lite #65'
-  type: vless
-  server: cf10.466688.xyz
-  port: 8880
-  uuid: 5659b42c-636f-4563-ac41-87d565d0dd1e
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.JP.autumniussss.net
-    headers:
-      Host: autumn-base-0eb9.116-d25.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #7'
-  type: ss
-  server: 178.83.185.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: '🌀 CYBERPORTAL | White Keys #9'
-  type: ss
-  server: 82.38.31.192
+  server: 82.38.31.183
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #39'
+- name: '🌀 CYBERPORTAL | White Keys #42'
   type: ss
-  server: 82.38.31.200
+  server: 82.38.31.220
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #51'
+  type: ss
+  server: 82.38.31.182
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #9'
+  type: ss
+  server: 82.38.31.192
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -2624,171 +2330,30 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #105'
-  type: vless
-  server: 77.83.246.186
-  port: 8443
-  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0
-    short-id: 764410aa
-  servername: www.wp.pl
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #66'
-  type: vless
-  server: 51.158.241.182
-  port: 8080
-  uuid: 11af1c47-865a-47c6-92ff-118013655d78
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-- name: '🌀 CYBERPORTAL | White Keys #13'
+- name: '🌀 CYBERPORTAL | White Keys #58'
   type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #50'
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White Keys #59'
   type: ss
-  server: 98.98.142.161
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: '🌀 CYBERPORTAL | White List Lite #68'
-  type: vless
-  server: 3.166.17.55
-  port: 443
-  uuid: 2b262080-f68a-4108-9ac3-d89140faaf6f
-  network: ws
-  tls: true
-  servername: 127.0.0.1
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: d1bezfxa40zhk8.cloudfront.net
-- name: '🌀 CYBERPORTAL | White List Lite #143'
-  type: vless
-  server: cnmfangbinxing.cnmfangbinxing-f.workers.dev.
-  port: 2095
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  network: ws
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #32'
-  type: trojan
-  server: 185.134.201.231
-  port: 2226
-  password: tKWYgKbf02jpeWghapEWeJyaCSG0CeNN
-  network: tcp
-  servername: vkc9.secured-by-tenzo.sbs
-  client-fingerprint: firefox
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #212'
   type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #23'
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
   type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White Keys #160'
-  type: vless
-  server: 2.27.27.33
-  port: 443
-  uuid: 43948542-5c01-4fc3-bf42-e339e9ca3fbe
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E
-  servername: pimg.mycdn.me
-  client-fingerprint: random
-- name: '🌀 CYBERPORTAL | White Keys #242'
-  type: vless
-  server: 31.77.138.211
-  port: 8443
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: NCJNc0NqiDsOmTx8gJSzdNhWylbA6jSaQQYKW50HKzc
-    short-id: e4df5704c91b57bd
-  servername: fi3.setlocation.top
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White Keys #42'
-  type: ss
-  server: 82.38.31.220
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White List #250'
-  type: vless
-  server: 212.87.222.53
-  port: 443
-  uuid: 027db9ca-d060-4148-9a36-33e1c0bf5267
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: DoDHQ6sgv2-RjNBmxHH5igEP_z6eydjivGb1OxU1oUU
-    short-id: 0b8d439fb85cc389
-  servername: a54ef1x.fi19.h1clayd.shop
-  client-fingerprint: edge
-- name: '🌀 CYBERPORTAL | White Keys #44'
-  type: trojan
-  server: 86.38.247.109
-  port: 2087
-  password: sshs8_6481354771
-  network: tcp
-  servername: ul-singapore1.09vpn.com
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #84'
-  type: ss
-  server: 82.38.31.215
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: '🌀 CYBERPORTAL | White List #246'
-  type: vless
-  server: 142.91.101.39
-  port: 627
-  uuid: 01e7eda0-cd5a-4415-b42d-0dc4a7598cf9
-  network: ws
-  tls: true
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-- name: '🌀 CYBERPORTAL | White List #410'
-  type: vless
-  server: 142.91.101.39
-  port: 627
-  uuid: 07d3f54d-a59f-44e6-9ba7-c0440ffa799c
-  network: ws
-  tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: '🌀 CYBERPORTAL | White List #430'
-  type: vless
-  server: 45.77.241.190
-  port: 8441
-  uuid: 095e81b0-8e36-441d-974e-2230cfd16c5a
-  network: ws
-  tls: true
-  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #217'
   type: ss
   server: 82.38.31.157
@@ -2801,45 +2366,214 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #45'
+- name: '🌀 CYBERPORTAL | White Keys #2'
   type: ss
-  server: 68.183.235.122
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: '🌀 CYBERPORTAL | White Keys #89'
-  type: ss
-  server: 98.98.207.163
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: '🌀 CYBERPORTAL | White List #110'
-  type: vless
-  server: 142.91.101.39
-  port: 627
-  uuid: 00d53ab7-f82c-42ad-9f95-5df071e8448f
-  network: ws
-  tls: true
-  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
-  type: ss
-  server: 202.50.253.45
+  server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White Keys #48'
-  type: trojan
-  server: 38.180.35.145
+- name: '🌀 CYBERPORTAL | White Keys #7'
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: '🌀 CYBERPORTAL | White Keys #13'
+  type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #23'
+  type: ss
+  server: 82.38.31.181
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #26'
+  type: ss
+  server: 82.38.31.193
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #33'
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White Keys #38'
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White Keys #41'
+  type: ss
+  server: 82.38.31.195
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #53'
+  type: ss
+  server: 82.38.31.206
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #84'
+  type: ss
+  server: 82.38.31.215
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #14'
+  type: ss
+  server: 82.38.31.185
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #16'
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #35'
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #39'
+  type: ss
+  server: 82.38.31.200
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #61'
+  type: ss
+  server: 82.38.31.207
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #69'
+  type: ss
+  server: 82.38.31.219
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #79'
+  type: ss
+  server: 82.38.31.204
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #86'
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #88'
+  type: ss
+  server: 82.38.31.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '🌀 CYBERPORTAL | White Keys #105'
+  type: vless
+  server: 77.83.246.186
+  port: 8443
+  uuid: b58564f3-bcc4-4af9-8a47-7ad8039cba93
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0
+    short-id: 764410aa
+  servername: www.wp.pl
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White Keys #160'
+  type: vless
+  server: 2.27.27.33
   port: 443
-  password: 600421cf-11d7-429f-a65b-c30397f1bc03
-  network: tcp
-  servername: bu2.freeguard.org
-- name: '🌀 CYBERPORTAL | White List Lite #71'
+  uuid: 43948542-5c01-4fc3-bf42-e339e9ca3fbe
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E
+  servername: pimg.mycdn.me
+  client-fingerprint: random
+- name: '🌀 CYBERPORTAL | White Keys #229'
+  type: vless
+  server: 81.90.17.116
+  port: 777
+  uuid: 3716f057-f2d3-4924-8998-7a5729af7304
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU
+    short-id: 8a0cce76
+  servername: it.nvidia.com
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White Keys #90'
+  type: ss
+  server: 213.183.63.60
+  port: 9098
+  cipher: aes-256-cfb
+  password: aLpQtfEZe445QyHk
+- name: '🌀 CYBERPORTAL | White List · LTE #57'
+  type: vless
+  server: 185.232.171.125
+  port: 8443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  network: ws
+  tls: true
+  servername: senflarelink-node-m3bfbn.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+- name: '🌀 CYBERPORTAL | White List Lite #42'
+  type: vless
+  server: blacknet0.blacknet89.workers.dev
+  port: 443
+  uuid: d9224de0-fcff-4534-bfcb-1d7bdb1453e8
+  network: ws
+  tls: true
+  client-fingerprint: qq
+  ws-opts:
+    path: /eyJqdW5rIjoiaEZzc0lFSmlmbHdNUWYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119?ed=2560
+- name: 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  type: vless
+  server: 188.225.44.208
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  network: grpc
+  tls: true
+  servername: origin.dgmasterai.org
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+- name: 🇧🇾 Belarus, Minsk | [BL]
+  type: vless
+  server: 185.66.68.201
+  port: 8080
+  uuid: 669b15b9-a618-47a6-ab0b-6210767ba6fd
+  network: xhttp
+- name: '🌀 CYBERPORTAL | White Keys #242'
+  type: vless
+  server: 31.77.138.211
+  port: 8443
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: NCJNc0NqiDsOmTx8gJSzdNhWylbA6jSaQQYKW50HKzc
+    short-id: e4df5704c91b57bd
+  servername: fi3.setlocation.top
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List · LTE #83'
   type: vless
   server: 88.216.130.34
   port: 443
@@ -2850,26 +2584,74 @@ proxies:
     public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
     short-id: 349f9f0a3b3c50ea
   servername: push.shiftsforge.com
-  client-fingerprint: firefox
+  client-fingerprint: ios
   grpc-opts:
     grpc-service-name: stats.v1.MetricsService
-- name: 🇧🇾 Belarus, Minsk | [BL]
-  type: vless
-  server: 185.66.68.201
-  port: 8080
-  uuid: 669b15b9-a618-47a6-ab0b-6210767ba6fd
-  network: xhttp
-- name: '🌀 CYBERPORTAL | White List #210'
-  type: vless
-  server: 87.120.106.95
+- name: '🌀 CYBERPORTAL | White Keys #48'
+  type: trojan
+  server: 38.180.35.145
   port: 443
-  uuid: 018129e3-d6d6-418b-ae31-5ec206e5ad8c
+  password: 600421cf-11d7-429f-a65b-c30397f1bc03
+  network: tcp
+  servername: bu2.freeguard.org
+- name: '🌀 CYBERPORTAL | White Keys #212'
+  type: vless
+  server: 89.167.2.185
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  network: ws
+  tls: true
+  servername: ifi1.modemjibi.com.
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+- name: 🇳🇱 The Netherlands [*CIDR]
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  network: ws
+  tls: true
+  servername: baza221.wba-pn.ru
+  client-fingerprint: ios
+  ws-opts:
+    path: /
+- name: 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  type: vless
+  server: 188.225.38.82
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  network: grpc
+  tls: true
+  servername: origin.dgmasterai.org
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
+- name: '🌀 CYBERPORTAL | White List · LTE #33'
+  type: vless
+  server: 88.216.192.228
+  port: 443
+  uuid: eababe24-e616-4d04-a1f7-64d737181bf4
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
+    short-id: a1b2c3d4e5f6a7b8
+  servername: preview-instance.cloudnativecontrol.com
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: moktana.net.v1.StreamService
+- name: 🇳🇱 The Netherlands, Amsterdam (Amsterdam City Centre) | [BL]
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
   network: xhttp
   tls: true
   reality-opts:
-    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-  servername: rss.worldoftanks.com
-  client-fingerprint: edge
+    public-key: 0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo
+    short-id: 3b1a6acf74e481e7
+  servername: n4.fernstatic.com
 - name: '🌀 CYBERPORTAL | White Keys #250'
   type: vless
   server: 153.56.231.73
@@ -2884,105 +2666,20 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 204adda7e3da
-- name: '🌀 CYBERPORTAL | White Keys #275'
+- name: 🇱🇻 Latvia | 🌐 [*CIDR]
   type: vless
-  server: 188.72.112.2
+  server: 45.9.16.24
   port: 443
-  uuid: 00018891-e375-37b9-ff84-0937406780e7
-  network: xhttp
-  tls: true
-  servername: secdn.fius.dev
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White Keys #326'
-  type: vless
-  server: 72.56.1.44
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  network: xhttp
-  tls: true
-  servername: alderpond.moltex.click
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #142'
-  type: vless
-  server: v2ngfast-v2ngfast-v2ngfast-v2ngfast.jovego2551.workers.dev
-  port: 443
-  uuid: 2730487f-0ed5-4f04-92d5-f95f9253d4f4
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  ws-opts:
-    path: ws
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #52'
-  type: trojan
-  server: 185.86.147.171
-  port: 2223
-  password: oek2a4E9bAqSgomASXFryor2TREFgVt3
-  network: tcp
-  servername: vkc9.secured-by-tenzo.sbs
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White Keys #212'
-  type: vless
-  server: 89.167.2.185
-  port: 993
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  network: ws
-  tls: true
-  servername: ifi1.modemjibi.com.
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-- name: '🌀 CYBERPORTAL | White List #3'
-  type: trojan
-  server: 177.28.7.230
-  port: 8228
-  password: 66-cPfP23AsbzRHKHQSjhXL2sqP8qMg-
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
   network: grpc
-  servername: msk-sw100.marshonet.com
-  grpc-opts:
-    grpc-service-name: trgrpc
-- name: '🌀 CYBERPORTAL | White List Lite #144'
-  type: vless
-  server: weathered-union-5358.101-262.workers.dev
-  port: 8880
-  uuid: f12cc297-c9ce-4cdb-98d4-8e47c3f09644
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.KR.CMLiussss.net
-- name: '🌀 CYBERPORTAL | White List Lite #147'
-  type: vless
-  server: 46.101.196.101
-  port: 2096
-  uuid: 8525fe74-67e6-4a55-8a26-95f227bd1384
-  network: ws
   tls: true
-  servername: lucky-sky-0104.alvlirm444.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: lucky-sky-0104.alvlirm444.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #315'
-  type: vless
-  server: 72.56.238.135
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  network: ws
-  tls: true
-  servername: ferncrest.gerqix.online
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: ferncrest.gerqix.online
-- name: 🇪🇸 Spain, Estepona | [BL]
-  type: vless
-  server: 186.246.8.13
-  port: 443
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
-  network: xhttp
-  tls: true
-  servername: wnl.bootless.ru
+  reality-opts:
+    public-key: 95UTmPmk5eGqDKg6iGh6ouOeqJZbf7VKlNVXnrPNzkc
+    short-id: fb8616f6
+  servername: amazon.com
   client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: grpc
 - name: '🌀 CYBERPORTAL | White Keys #94'
   type: vless
   server: 78.159.246.83
@@ -2996,111 +2693,77 @@ proxies:
   client-fingerprint: safari
   grpc-opts:
     grpc-service-name: grpc
-- name: '🌀 CYBERPORTAL | White Keys #179'
+- name: '🌀 CYBERPORTAL | White Keys #275'
   type: vless
-  server: 195.78.48.157
-  port: 8443
-  uuid: 1ade7da3-edbe-4e1d-acd3-9738379a0dac
+  server: 188.72.112.2
+  port: 443
+  uuid: 00018891-e375-37b9-ff84-0937406780e7
   network: xhttp
   tls: true
-  reality-opts:
-    public-key: x4SMsuhbmd22EHfnfxPZfIQs2BuHT2mKFvL6UwSMWS0
-    short-id: 5c3b5015fc2885e4
-  servername: cdn-fr.cahmes.space
+  servername: secdn.fius.dev
   client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List · LTE #19'
+- name: '🌀 CYBERPORTAL | White Keys #315'
   type: vless
-  server: 82.202.179.113
+  server: 72.56.238.135
   port: 443
-  uuid: 081fa8c0-724c-4b0a-aa76-6380ec91b387
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
-    short-id: 316d0a3751f3122d
-  servername: h5.smart-life.agency
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-- name: '🌀 CYBERPORTAL | White List Lite #171'
-  type: vless
-  server: biyapain.biyapainbache.workers.dev
-  port: 443
-  uuid: 5a5fba4d-6ae8-4975-936d-bb643fb15957
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   network: ws
   tls: true
-  client-fingerprint: chrome
+  servername: ferncrest.gerqix.online
+  client-fingerprint: firefox
   ws-opts:
-    path: /eyJqdW5rIjoiV0lISkpXU0trWFI4OGdUIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMjYwMjpmYzU5OjExOjY0OjpdIl19?ed=2560
+    path: /api/de1/stream
     headers:
-      Host: biyapain.biyapainbache.workers.dev
-- name: '🌀 CYBERPORTAL | White Keys #90'
-  type: ss
-  server: 213.183.63.60
-  port: 9098
-  cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
-- name: '🌀 CYBERPORTAL | White List Lite #176'
+      Host: ferncrest.gerqix.online
+- name: '🌀 CYBERPORTAL | White List Lite #50'
   type: vless
-  server: young-rice-749e.heliy78750.workers.dev
-  port: 80
-  uuid: 63f1ef69-92fd-427a-b3e4-98ffddf81ac6
+  server: broad-bush-c2c8.37-9a0.workers.dev
+  port: 8880
+  uuid: deee4a60-e8c3-456f-846f-aa2c2b7fae24
   network: ws
-- name: 🇸🇬 Singapore, Singapore (Loyang) | [BL]
-  type: ss
-  server: 129.150.59.74
-  port: 14384
-  cipher: 2022-blake3-aes-256-gcm
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-- name: '🌀 CYBERPORTAL | White Keys #201'
+  client-fingerprint: qq
+  ws-opts:
+    path: /pyip=ProxyIP.SG.CMLiussss.net
+- name: 🇳🇱 The Netherlands, Amsterdam (Amsterdam City Centre) | [BL]
   type: vless
-  server: 136.148.83.132
-  port: 8443
-  uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
+  server: 31.58.191.93
+  port: 443
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
   network: xhttp
   tls: true
   reality-opts:
-    public-key: KZejN2d1cwCrITHNxFYQVZ4rpMTZzHgJd9p30MZm_3k
-    short-id: 6bd33a75ebc0f26e
-  servername: cdn-us.cahmes.space
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White Keys #324'
+    public-key: 0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo
+    short-id: 3b1a6acf74e481e7
+  servername: n4.fernstatic.com
+- name: '🌀 CYBERPORTAL | White List · LTE #32'
   type: vless
-  server: 196.245.153.104
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #290'
-  type: vless
-  server: 111.88.126.223
-  port: 443
-  uuid: 8f154051-5b60-4e04-8880-a416c133a61b
+  server: 94.103.183.68
+  port: 10005
+  uuid: 287a536d-4433-4d4e-b688-3fc5542b2a40
   network: grpc
   tls: true
   reality-opts:
-    public-key: eaVqwSSLbNGpm_bgN-V6z9AUQk451-IcMNTD7s0W8SM
-    short-id: 55aa9038
-  servername: pn.askme.ooo
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  servername: ec5a2bg.es2.h1clayd.click
   client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: pn.sync
-- name: '🌀 CYBERPORTAL | White Keys #166'
+    grpc-service-name: fbff9296e4c2
+- name: '🌀 CYBERPORTAL | White List Lite #14'
   type: vless
-  server: 196.245.153.156
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl17.h1clayd.click
+  server: 51.158.238.49
+  port: 8080
+  uuid: 11af1c47-865a-47c6-92ff-118013655d78
+  network: ws
+  servername: 51.158.238.49
+- name: '🌀 CYBERPORTAL | White List Lite #55'
+  type: vless
+  server: muddy-shadow-8905.qara-atayi-1.workers.dev
+  port: 2086
+  uuid: 9ef1d60d-9e38-49c5-9405-131e11be1f9c
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiVGtvRGR4TXdHSzdseGpZWCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ==
 - name: '🌀 CYBERPORTAL | White Keys #60'
   type: vless
   server: 196.245.52.183
@@ -3115,18 +2778,152 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: '🌀 CYBERPORTAL | White List Lite #188'
+- name: '🌀 CYBERPORTAL | White Keys #324'
   type: vless
-  server: nahan-core.fatitelegram.workers.dev
+  server: 196.245.153.104
   port: 443
-  uuid: 73796e63-0000-4000-8000-000000000000
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  servername: e60833x.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White List | 🇩🇪 Германия #109'
+  type: vless
+  server: 37.139.42.179
+  port: 443
+  uuid: a92573b2-9d32-4e0a-9c60-98a7232b7694
+  network: ws
+  tls: true
+  servername: vivozim.vyvoz-musora.cc
+  client-fingerprint: edge
+  ws-opts:
+    path: /e8ws
+- name: '🌀 CYBERPORTAL | White List Lite #57'
+  type: vless
+  server: lively-lab-4fd2.150-6f7.workers.dev
+  port: 8880
+  uuid: 8c56b4af-4762-4299-a1f8-799790dbaac7
+  network: ws
+  ws-opts:
+    path: /pyip
+- name: '🌀 CYBERPORTAL | White List Lite #58'
+  type: vless
+  server: o.server5peekconfig.workers.dev
+  port: 443
+  uuid: 04cb9c0f-363c-4bf8-a195-2cb8bd43b02a
   network: ws
   tls: true
   client-fingerprint: chrome
   ws-opts:
-    path: /sync
+    path: /eyJqdW5rIjoiSU9LdXp3R1p6IiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19?ed=2560
     headers:
-      Host: nahan-core.fatitelegram.workers.dev
+      Host: o.server5peekconfig.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #166'
+  type: vless
+  server: 196.245.153.156
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  servername: 80cb66x.nl17.h1clayd.click
+- name: '🌀 CYBERPORTAL | White Keys #290'
+  type: vless
+  server: 111.88.126.223
+  port: 443
+  uuid: 8f154051-5b60-4e04-8880-a416c133a61b
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: eaVqwSSLbNGpm_bgN-V6z9AUQk451-IcMNTD7s0W8SM
+    short-id: 55aa9038
+  servername: pn.askme.ooo
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: pn.sync
+- name: 🇩🇪 Germany [*CIDR]
+  type: vless
+  server: 212.115.55.88
+  port: 8443
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  network: grpc
+  tls: true
+  servername: lesnoy-cherdak.duckdns.org
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: '🌀 CYBERPORTAL | White Keys #150'
+  type: vless
+  server: 186.246.8.13
+  port: 443
+  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
+  network: xhttp
+  tls: true
+  servername: wnl.bootless.ru
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White Keys #326'
+  type: vless
+  server: 72.56.1.44
+  port: 443
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  network: xhttp
+  tls: true
+  servername: alderpond.moltex.click
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #66'
+  type: vless
+  server: 51.158.241.182
+  port: 8080
+  uuid: 11af1c47-865a-47c6-92ff-118013655d78
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+- name: 🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] VK
+  type: vless
+  server: 109.120.182.36
+  port: 443
+  uuid: 6f264529-b80e-4c58-a022-83148dccba1d
+  network: xhttp
+  tls: true
+  servername: 6f264529.ferrin.uk
+  client-fingerprint: edge
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: vless
+  server: 168.113.141.115
+  port: 443
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  network: xhttp
+  tls: true
+  servername: 30b206c7.ferrin.uk
+  client-fingerprint: safari
+- name: '🌀 CYBERPORTAL | White Keys #201'
+  type: vless
+  server: 136.148.83.132
+  port: 8443
+  uuid: ab53f3b6-7962-4bc1-90f6-8420767b22a8
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: KZejN2d1cwCrITHNxFYQVZ4rpMTZzHgJd9p30MZm_3k
+    short-id: 6bd33a75ebc0f26e
+  servername: cdn-us.cahmes.space
+  client-fingerprint: firefox
+- name: 🇧🇬 Bulgaria | 🌐 [*CIDR] CDN
+  type: vless
+  server: 46.243.234.248
+  port: 8443
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  network: ws
+  tls: true
+  servername: mistypelican.com
+  client-fingerprint: edge
+  ws-opts:
+    path: /api/v2/events
 - name: '🌀 CYBERPORTAL | White Keys #107'
   type: vless
   server: 196.245.153.114
@@ -3139,63 +2936,334 @@ proxies:
     short-id: d5501b156391e01d
   servername: 38917fx.es9.h1clayd.click
   client-fingerprint: qq
+- name: '🌀 CYBERPORTAL | White List Lite #147'
+  type: vless
+  server: 46.101.196.101
+  port: 2096
+  uuid: 8525fe74-67e6-4a55-8a26-95f227bd1384
+  network: ws
+  tls: true
+  servername: lucky-sky-0104.alvlirm444.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: lucky-sky-0104.alvlirm444.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #68'
+  type: vless
+  server: 3.166.17.55
+  port: 443
+  uuid: 2b262080-f68a-4108-9ac3-d89140faaf6f
+  network: ws
+  tls: true
+  servername: 127.0.0.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: d1bezfxa40zhk8.cloudfront.net
+- name: '🌀 CYBERPORTAL | White List Lite #12'
+  type: vless
+  server: www.baipiao.eu.org
+  port: 8880
+  uuid: ef770523-8eb5-403f-9e95-06b328719c87
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: lucky-sunset-d12e.201-98c.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #79'
+  type: vless
+  server: mxp6jvjacystdp-s4f.kjnnv3i410u6mq-itd.workers.dev
+  port: 443
+  uuid: c5db14f6-2a21-401c-8160-a8093ff4ffd3
+  network: ws
+  tls: true
+  client-fingerprint: qq
+  ws-opts:
+    path: /vl/14m2B3TtxW5N85ews?ed=2560
+- name: '🌀 CYBERPORTAL | White List Lite #69'
+  type: vless
+  server: channel.t-me-sh4dow-vpn.workers.dev
+  port: 443
+  uuid: 9ec16323-954c-4b09-aec9-367e18844fa8
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoiWlNHcnk5RHUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6MTE6NjQ6Ol0iXX0=?ed=2560
+    headers:
+      Host: channel.t-me-sh4dow-vpn.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #80'
+  type: vless
+  server: billowing-sunset-e340.qaraatayi.workers.dev
+  port: 443
+  uuid: c6ba83a7-c4b5-481f-8f71-0f17deff0bf2
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoiVnJ5TkZEWnQiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0=?ed=2560
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #361'
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🌀 CYBERPORTAL | White Keys #21'
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🌀 CYBERPORTAL | White Keys #65'
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🌀 CYBERPORTAL | White Keys #36'
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🌀 CYBERPORTAL | White List Lite #92'
+  type: vless
+  server: hidden-union-a4b2.436.workers.dev
+  port: 8880
+  uuid: 2d212f81-7ea2-4d0b-884c-a6497ab41143
+  network: ws
+  servername: hidden-union-a4b2.436.workers.dev
+  ws-opts:
+    path: /pyip=ProxyIP.US.CMLiussss.net
+- name: '🌀 CYBERPORTAL | White List Lite #65'
+  type: vless
+  server: cf10.466688.xyz
+  port: 8880
+  uuid: 5659b42c-636f-4563-ac41-87d565d0dd1e
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.JP.autumniussss.net
+    headers:
+      Host: autumn-base-0eb9.116-d25.workers.dev
+- name: '🌀 CYBERPORTAL | White List · LTE #48'
+  type: vless
+  server: 185.222.43.175
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🌀 CYBERPORTAL | White List Lite #93'
+  type: vless
+  server: rapid-base-6c9e.45-d79.workers.dev
+  port: 8880
+  uuid: 725c66a2-2bce-4a24-ba52-b4e2e7047076
+  network: ws
+  servername: rapid-base-6c9e.45-d79.workers.dev
+- name: 🇦🇪 United Arab Emirates, Fujairah | [BL]
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: '🌀 CYBERPORTAL | White List Lite #108'
+  type: vless
+  server: mute-surf-0003.209.workers.dev
+  port: 8880
+  uuid: 70c16ec7-13f7-473b-b97d-06399f1481e3
+  network: ws
+  servername: mute-surf-0003.209.workers.dev
+  ws-opts:
+    path: /pyip=ProxyIP.US.CMLiussss.net
+- name: '🌀 CYBERPORTAL | White List Lite #114'
+  type: vless
+  server: morning-cell-6297.66-b87.workers.dev
+  port: 8880
+  uuid: 631ddfb7-2f6b-4ecb-8c07-47062fff7ccb
+  network: ws
+  client-fingerprint: qq
+  ws-opts:
+    path: /pyip=ProxyIP.US.CMLiussss.net
+- name: '🌀 CYBERPORTAL | White List Lite #123'
+  type: vless
+  server: free.server11peekconfig.workers.dev
+  port: 443
+  uuid: 63f1ce15-1a88-4698-8a0e-59b85d75e607
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoiNDIxWGNPNW5CQXYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iLCJbMjYwMjpmYzU5OmIwOjY0OjpdIiwiWzI2MDI6ZmM1OToxMTo2NDo6XSJdfQ==?ed=2560
+    headers:
+      Host: free.server11peekconfig.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #19'
+  type: ss
+  server: 211.178.105.134
+  port: 6123
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
+- name: '🌀 CYBERPORTAL | White List Lite #97'
+  type: vless
+  server: blue-sky-e65b.221-553.workers.dev
+  port: 8880
+  uuid: 723c410e-5789-4b21-abb9-d6ec05547ba9
+  network: ws
+  servername: blue-sky-e65b.221-553.workers.dev
+- name: '🌀 CYBERPORTAL | White Keys #213'
+  type: vless
+  server: 38.180.206.44
+  port: 48982
+  uuid: a80acd3a-3df5-40b5-a54a-29bb18056115
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: A1ygNS8bIvKp7ZlUnjjHX_Z2AS_e4suvSs_IkWICvGE
+  servername: cdn3-88.yahoo.com
+  client-fingerprint: safari
+- name: '🌀 CYBERPORTAL | White List Lite #128'
+  type: vless
+  server: fancy-king-6fb5.33-615.workers.dev
+  port: 8880
+  uuid: 243ad93d-9732-4e19-9784-8b1a642cff70
+  network: ws
+  client-fingerprint: qq
+  ws-opts:
+    path: /pyip=ProxyIP.SG.CMLiussss.net
+- name: '🌀 CYBERPORTAL | White List | 🇦🇹 Австрия #1'
+  type: vless
+  server: 109.73.206.122
+  port: 2443
+  uuid: 17dfe571-253a-4ad5-acb7-1c40e2692249
+  network: raw
+  tls: true
+  reality-opts:
+    public-key: ebqnMco0yHnI3DLE_BfTTBbl6CRATn_c6sSw3D8VoG8
+    short-id: 35c028d9d9de
+  servername: s2.slimerancher.pro
+  client-fingerprint: edge
+- name: 🇰🇷 South Korea, Seoul (Namdaemunno 5(o)-ga) | [BL]
+  type: ss
+  server: 218.237.185.234
+  port: 4652
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
+- name: '🌀 CYBERPORTAL | White List Lite #142'
+  type: vless
+  server: v2ngfast-v2ngfast-v2ngfast-v2ngfast.jovego2551.workers.dev
+  port: 443
+  uuid: 2730487f-0ed5-4f04-92d5-f95f9253d4f4
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    path: ws
+- name: 🇧🇬 Bulgaria | 🌐 [*CIDR] CDN
+  type: vless
+  server: 46.243.235.242
+  port: 8443
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  network: ws
+  tls: true
+  servername: polarladder.com
+  client-fingerprint: safari
+  ws-opts:
+    path: /api/v1/stream
 proxy-groups:
 - name: VPN-UNIFIER
   type: url-test
   proxies:
-  - 🇲🇩 Moldova, Chisinau | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇺🇸 United States, Chicago | [BL]
   - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇬🇧 | [BL]
-  - '🌀 CYBERPORTAL | White Keys #180'
-  - '🌀 CYBERPORTAL | White Keys #182'
-  - '🌀 CYBERPORTAL | White Keys #244'
-  - '🌀 CYBERPORTAL | White Keys #257'
-  - '🌀 CYBERPORTAL | White Keys #260'
-  - '🌀 CYBERPORTAL | White Keys #274'
-  - '🌀 CYBERPORTAL | White Keys #281'
-  - '🌀 CYBERPORTAL | White Keys #291'
-  - '🌀 CYBERPORTAL | White Keys #294'
-  - '🌀 CYBERPORTAL | White List · LTE #82'
-  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  - 🌐 Anycast-IP | 🇩🇪 | [BL]
+  - '🌀 CYBERPORTAL | White Keys #95'
+  - '🌀 CYBERPORTAL | White Keys #103'
   - '🌀 CYBERPORTAL | White Keys #110'
+  - '🌀 CYBERPORTAL | White Keys #113'
+  - '🌀 CYBERPORTAL | White Keys #117'
+  - '🌀 CYBERPORTAL | White Keys #118'
+  - '🌀 CYBERPORTAL | White Keys #142'
   - '🌀 CYBERPORTAL | White Keys #143'
   - '🌀 CYBERPORTAL | White Keys #156'
   - '🌀 CYBERPORTAL | White Keys #176'
-  - '🌀 CYBERPORTAL | White Keys #256'
-  - '🌀 CYBERPORTAL | White Keys #270'
-  - '🌀 CYBERPORTAL | White List #434'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #244'
-  - '🌀 CYBERPORTAL | White Keys #95'
-  - '🌀 CYBERPORTAL | White Keys #103'
-  - '🌀 CYBERPORTAL | White Keys #117'
-  - '🌀 CYBERPORTAL | White Keys #293'
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White Keys #68'
-  - '🌀 CYBERPORTAL | White Keys #118'
+  - '🌀 CYBERPORTAL | White Keys #180'
+  - '🌀 CYBERPORTAL | White Keys #190'
+  - '🌀 CYBERPORTAL | White Keys #244'
+  - '🌀 CYBERPORTAL | White Keys #247'
+  - '🌀 CYBERPORTAL | White Keys #257'
+  - '🌀 CYBERPORTAL | White Keys #281'
+  - '🌀 CYBERPORTAL | White Keys #291'
+  - '🌀 CYBERPORTAL | White Keys #294'
   - '🌀 CYBERPORTAL | White Keys #301'
-  - '🌀 CYBERPORTAL | White List Lite #94'
-  - '🌀 CYBERPORTAL | White List Lite #98'
-  - '🌀 CYBERPORTAL | White List Lite #107'
-  - '🌀 CYBERPORTAL | White List Lite #117'
-  - '🌀 CYBERPORTAL | White List Lite #121'
+  - '🌀 CYBERPORTAL | White Keys #302'
+  - '🌀 CYBERPORTAL | White Keys #307'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #279'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
+  - '🌀 CYBERPORTAL | White Keys #133'
+  - '🌀 CYBERPORTAL | White Keys #141'
+  - '🌀 CYBERPORTAL | White Keys #256'
+  - '🌀 CYBERPORTAL | White Keys #274'
+  - '🌀 CYBERPORTAL | White Keys #282'
+  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | White Keys #182'
+  - '🌀 CYBERPORTAL | White Keys #260'
+  - '🌀 CYBERPORTAL | White Keys #286'
+  - '🌀 CYBERPORTAL | White Keys #154'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #363'
+  - '🌀 CYBERPORTAL | White Keys #70'
+  - 🇺🇸 United States, Atlanta | [BL]
+  - '🌀 CYBERPORTAL | White List · LTE #63'
+  - '🌀 CYBERPORTAL | White List · LTE #62'
+  - '🌀 CYBERPORTAL | White Keys #62'
+  - '🌀 CYBERPORTAL | White Keys #20'
+  - '🌀 CYBERPORTAL | White Keys #68'
+  - '🌀 CYBERPORTAL | White List Lite #1'
   - '🌀 CYBERPORTAL | White List Lite #3'
   - '🌀 CYBERPORTAL | White List Lite #4'
+  - '🌀 CYBERPORTAL | White List Lite #5'
+  - '🌀 CYBERPORTAL | White List Lite #7'
+  - '🌀 CYBERPORTAL | White List Lite #8'
+  - '🌀 CYBERPORTAL | White List Lite #9'
   - '🌀 CYBERPORTAL | White List Lite #10'
+  - '🌀 CYBERPORTAL | White List Lite #11'
   - '🌀 CYBERPORTAL | White List Lite #15'
+  - '🌀 CYBERPORTAL | White List Lite #16'
   - '🌀 CYBERPORTAL | White List Lite #18'
+  - '🌀 CYBERPORTAL | White List Lite #20'
+  - '🌀 CYBERPORTAL | White List Lite #21'
   - '🌀 CYBERPORTAL | White List Lite #22'
   - '🌀 CYBERPORTAL | White List Lite #23'
+  - '🌀 CYBERPORTAL | White List Lite #26'
+  - '🌀 CYBERPORTAL | White List Lite #29'
+  - '🌀 CYBERPORTAL | White List Lite #31'
   - '🌀 CYBERPORTAL | White List Lite #32'
   - '🌀 CYBERPORTAL | White List Lite #33'
+  - '🌀 CYBERPORTAL | White List Lite #34'
   - '🌀 CYBERPORTAL | White List Lite #37'
   - '🌀 CYBERPORTAL | White List Lite #38'
   - '🌀 CYBERPORTAL | White List Lite #40'
+  - '🌀 CYBERPORTAL | White List Lite #41'
+  - '🌀 CYBERPORTAL | White List Lite #43'
   - '🌀 CYBERPORTAL | White List Lite #44'
+  - '🌀 CYBERPORTAL | White List Lite #47'
   - '🌀 CYBERPORTAL | White List Lite #48'
   - '🌀 CYBERPORTAL | White List Lite #49'
   - '🌀 CYBERPORTAL | White List Lite #53'
   - '🌀 CYBERPORTAL | White List Lite #54'
+  - '🌀 CYBERPORTAL | White List Lite #59'
   - '🌀 CYBERPORTAL | White List Lite #61'
   - '🌀 CYBERPORTAL | White List Lite #63'
   - '🌀 CYBERPORTAL | White List Lite #64'
@@ -3206,243 +3274,216 @@ proxy-groups:
   - '🌀 CYBERPORTAL | White List Lite #73'
   - '🌀 CYBERPORTAL | White List Lite #74'
   - '🌀 CYBERPORTAL | White List Lite #75'
+  - '🌀 CYBERPORTAL | White List Lite #77'
+  - '🌀 CYBERPORTAL | White List Lite #82'
   - '🌀 CYBERPORTAL | White List Lite #83'
   - '🌀 CYBERPORTAL | White List Lite #84'
   - '🌀 CYBERPORTAL | White List Lite #85'
-  - '🌀 CYBERPORTAL | White List Lite #124'
-  - '🌀 CYBERPORTAL | White List Lite #127'
-  - '🌀 CYBERPORTAL | White List Lite #131'
-  - '🌀 CYBERPORTAL | White List Lite #135'
-  - '🌀 CYBERPORTAL | White List Lite #139'
-  - '🌀 CYBERPORTAL | White List Lite #148'
-  - '🌀 CYBERPORTAL | White List Lite #160'
-  - '🌀 CYBERPORTAL | White List Lite #166'
-  - '🌀 CYBERPORTAL | White List Lite #177'
-  - '🌀 CYBERPORTAL | White List Lite #186'
-  - '🌀 CYBERPORTAL | White List Lite #190'
-  - '🌀 CYBERPORTAL | White Keys #20'
-  - '🌀 CYBERPORTAL | White Keys #282'
+  - '🌀 CYBERPORTAL | White List Lite #86'
+  - '🌀 CYBERPORTAL | White List Lite #88'
+  - '🌀 CYBERPORTAL | White List Lite #94'
+  - '🌀 CYBERPORTAL | White List Lite #95\n'
+  - '🌀 CYBERPORTAL | White List Lite #96'
+  - '🌀 CYBERPORTAL | White List Lite #98'
+  - '🌀 CYBERPORTAL | White List Lite #99'
+  - '🌀 CYBERPORTAL | White List Lite #100'
   - '🌀 CYBERPORTAL | White List Lite #102'
+  - '🌀 CYBERPORTAL | White List Lite #104'
+  - '🌀 CYBERPORTAL | White List Lite #106'
+  - '🌀 CYBERPORTAL | White List Lite #107'
   - '🌀 CYBERPORTAL | White List Lite #109'
   - '🌀 CYBERPORTAL | White List Lite #110'
   - '🌀 CYBERPORTAL | White List Lite #111'
   - '🌀 CYBERPORTAL | White List Lite #112'
   - '🌀 CYBERPORTAL | White List Lite #113'
   - '🌀 CYBERPORTAL | White List Lite #115'
-  - '🌀 CYBERPORTAL | White List Lite #151'
-  - '🌀 CYBERPORTAL | White List Lite #170'
-  - '🌀 CYBERPORTAL | White List Lite #175'
-  - '🌀 CYBERPORTAL | White Keys #32'
-  - '🌀 CYBERPORTAL | White Keys #73'
-  - '🌀 CYBERPORTAL | White List Lite #167'
-  - '🌀 CYBERPORTAL | White List Lite #168'
-  - '🌀 CYBERPORTAL | White List Lite #189'
-  - 🇩🇪 Germany | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #77'
-  - '🌀 CYBERPORTAL | White Keys #190'
-  - '🌀 CYBERPORTAL | White List Lite #165'
-  - '🌀 CYBERPORTAL | White List Lite #174'
-  - '🌀 CYBERPORTAL | White List Lite #31'
-  - '🌀 CYBERPORTAL | White List Lite #138'
-  - '🌀 CYBERPORTAL | White List Lite #149'
-  - '🌀 CYBERPORTAL | White List Lite #153'
-  - '🌀 CYBERPORTAL | White Keys #62'
-  - '🌀 CYBERPORTAL | White List Lite #41'
-  - '🌀 CYBERPORTAL | White List Lite #34'
-  - '🌀 CYBERPORTAL | White List Lite #95\n'
-  - '🌀 CYBERPORTAL | White List Lite #178'
-  - '🌀 CYBERPORTAL | White List Lite #6'
-  - '🌀 CYBERPORTAL | White List Lite #82'
-  - '🌀 CYBERPORTAL | White List Lite #88'
-  - '🌀 CYBERPORTAL | White List Lite #125'
-  - '🌀 CYBERPORTAL | White List Lite #187'
-  - '🌀 CYBERPORTAL | White Keys #307'
-  - '🌀 CYBERPORTAL | White List Lite #8'
-  - '🌀 CYBERPORTAL | White List Lite #26'
-  - '🌀 CYBERPORTAL | White List Lite #163'
-  - '🌀 CYBERPORTAL | White List Lite #5'
-  - '🌀 CYBERPORTAL | White List Lite #9'
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  - '🌀 CYBERPORTAL | White Keys #141'
-  - '🌀 CYBERPORTAL | White Keys #286'
-  - 🇯🇵 Japan, Inzai (Otsuka) | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #1'
-  - '🌀 CYBERPORTAL | White List Lite #7'
-  - '🌀 CYBERPORTAL | White List Lite #29'
-  - '🌀 CYBERPORTAL | White List Lite #11'
-  - '🌀 CYBERPORTAL | White List Lite #20'
-  - '🌀 CYBERPORTAL | White List Lite #16'
-  - '🌀 CYBERPORTAL | White List Lite #47'
-  - '🌀 CYBERPORTAL | White List Lite #21'
-  - '🌀 CYBERPORTAL | White List Lite #86'
-  - '🌀 CYBERPORTAL | White List Lite #96'
-  - '🌀 CYBERPORTAL | White List Lite #180'
-  - '🌀 CYBERPORTAL | White List Lite #100'
-  - '🌀 CYBERPORTAL | White List Lite #132'
-  - '🌀 CYBERPORTAL | White List Lite #173'
   - '🌀 CYBERPORTAL | White List Lite #116'
-  - '🌀 CYBERPORTAL | White List Lite #183'
-  - '🌀 CYBERPORTAL | White List Lite #106'
+  - '🌀 CYBERPORTAL | White List Lite #117'
   - '🌀 CYBERPORTAL | White List Lite #119'
-  - '🌀 CYBERPORTAL | White List Lite #164'
-  - '🌀 CYBERPORTAL | White List Lite #169'
-  - '🌀 CYBERPORTAL | White Keys #22'
-  - '🌀 CYBERPORTAL | White List Lite #129'
-  - '🌀 CYBERPORTAL | White List Lite #159'
-  - '🌀 CYBERPORTAL | White List Lite #182'
-  - '🌀 CYBERPORTAL | White List Lite #185'
-  - '🌀 CYBERPORTAL | White List · LTE #74'
-  - '🌀 CYBERPORTAL | White List · LTE #73'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
-  - '🌀 CYBERPORTAL | White List Lite #156'
-  - '🌀 CYBERPORTAL | White List Lite #162'
-  - '🌀 CYBERPORTAL | White List Lite #172'
-  - '🌀 CYBERPORTAL | White Keys #40'
-  - '🌀 CYBERPORTAL | White List #206'
-  - '🌀 CYBERPORTAL | White List Lite #43'
-  - '🌀 CYBERPORTAL | White List Lite #59'
-  - '🌀 CYBERPORTAL | White List Lite #99'
-  - '🌀 CYBERPORTAL | White List Lite #104'
   - '🌀 CYBERPORTAL | White List Lite #120'
+  - '🌀 CYBERPORTAL | White List Lite #121'
+  - '🌀 CYBERPORTAL | White List Lite #124'
+  - '🌀 CYBERPORTAL | White List Lite #125'
   - '🌀 CYBERPORTAL | White List Lite #126'
+  - '🌀 CYBERPORTAL | White List Lite #127'
+  - '🌀 CYBERPORTAL | White List Lite #129'
+  - '🌀 CYBERPORTAL | White List Lite #131'
+  - '🌀 CYBERPORTAL | White List Lite #132'
   - '🌀 CYBERPORTAL | White List Lite #133'
   - '🌀 CYBERPORTAL | White List Lite #134'
   - '🌀 CYBERPORTAL | White List Lite #136'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #363'
-  - '🌀 CYBERPORTAL | White List Lite #36'
-  - '🌀 CYBERPORTAL | White List · LTE #75'
-  - '🌀 CYBERPORTAL | White Keys #70'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #279'
-  - '🌀 CYBERPORTAL | White List Lite #19'
+  - '🌀 CYBERPORTAL | White List Lite #139'
+  - '🌀 CYBERPORTAL | White List Lite #135'
+  - '🌀 CYBERPORTAL | White List Lite #138'
+  - '🌀 CYBERPORTAL | White List Lite #148'
+  - '🌀 CYBERPORTAL | White List Lite #149'
+  - '🌀 CYBERPORTAL | White List Lite #151'
+  - '🌀 CYBERPORTAL | White List Lite #153'
+  - '🌀 CYBERPORTAL | White List Lite #156'
+  - '🌀 CYBERPORTAL | White List Lite #159'
+  - '🌀 CYBERPORTAL | White List Lite #160'
+  - '🌀 CYBERPORTAL | White List Lite #162'
+  - '🌀 CYBERPORTAL | White List Lite #163'
+  - '🌀 CYBERPORTAL | White List Lite #164'
+  - '🌀 CYBERPORTAL | White List Lite #165'
+  - '🌀 CYBERPORTAL | White List Lite #166'
+  - '🌀 CYBERPORTAL | White List Lite #167'
+  - '🌀 CYBERPORTAL | White List Lite #168'
+  - '🌀 CYBERPORTAL | White List Lite #169'
+  - '🌀 CYBERPORTAL | White List Lite #170'
+  - '🌀 CYBERPORTAL | White List Lite #172'
+  - '🌀 CYBERPORTAL | White List Lite #173'
+  - '🌀 CYBERPORTAL | White List Lite #174'
+  - '🌀 CYBERPORTAL | White List Lite #175'
+  - '🌀 CYBERPORTAL | White List Lite #177'
+  - '🌀 CYBERPORTAL | White List Lite #178'
+  - '🌀 CYBERPORTAL | White List Lite #180'
+  - '🌀 CYBERPORTAL | White List Lite #182'
+  - '🌀 CYBERPORTAL | White List Lite #183'
+  - '🌀 CYBERPORTAL | White List Lite #185'
+  - '🌀 CYBERPORTAL | White List Lite #186'
+  - '🌀 CYBERPORTAL | White List Lite #189'
+  - '🌀 CYBERPORTAL | White List Lite #187'
+  - '🌀 CYBERPORTAL | White List Lite #190'
+  - '🌀 CYBERPORTAL | White Keys #40'
+  - '🌀 CYBERPORTAL | White Keys #293'
+  - '🌀 CYBERPORTAL | White Keys #32'
+  - '🌀 CYBERPORTAL | White Keys #73'
   - '🌀 CYBERPORTAL | White List Lite #2'
   - '🌀 CYBERPORTAL | White List Lite #24'
   - '🌀 CYBERPORTAL | White List Lite #25'
-  - '🌀 CYBERPORTAL | White List Lite #13'
-  - '🌀 CYBERPORTAL | White List Lite #28'
-  - '🌀 CYBERPORTAL | White List Lite #39'
-  - '🌀 CYBERPORTAL | White List Lite #30'
-  - '🌀 CYBERPORTAL | White List Lite #35'
-  - '🌀 CYBERPORTAL | White List Lite #42'
-  - '🌀 CYBERPORTAL | White Keys #21'
-  - '🌀 CYBERPORTAL | White Keys #36'
-  - '🌀 CYBERPORTAL | White List · LTE #57'
-  - '🌀 CYBERPORTAL | White Keys #65'
-  - '🌀 CYBERPORTAL | White List Lite #58'
-  - '🌀 CYBERPORTAL | White List Lite #57'
-  - '🌀 CYBERPORTAL | White List Lite #69'
-  - '🌀 CYBERPORTAL | White List Lite #50'
-  - '🌀 CYBERPORTAL | White List Lite #55'
-  - 🇰🇷 South Korea, Seoul (Namdaemunno 5(o)-ga) | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #6'
   - '🌀 CYBERPORTAL | White Keys #34'
-  - '🌀 CYBERPORTAL | White Keys #19'
-  - '🌀 CYBERPORTAL | White List Lite #92'
-  - '🌀 CYBERPORTAL | White List #350'
-  - '🌀 CYBERPORTAL | White List · LTE #7'
-  - '🌀 CYBERPORTAL | White List Lite #80'
-  - '🌀 CYBERPORTAL | White List Lite #93'
-  - '🌀 CYBERPORTAL | White List Lite #79'
-  - '🌀 CYBERPORTAL | White List Lite #97'
+  - '🌀 CYBERPORTAL | White List · LTE #58'
+  - '🌀 CYBERPORTAL | White List · LTE #10'
+  - '🌀 CYBERPORTAL | White List Lite #28'
   - 🇫🇷 France, Paris | [BL]
-  - '🌀 CYBERPORTAL | White Keys #158'
-  - '🌀 CYBERPORTAL | White Keys #163'
-  - '🌀 CYBERPORTAL | White List · LTE #33'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #28'
-  - '🌀 CYBERPORTAL | White Keys #27'
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  - '🌀 CYBERPORTAL | White Keys #74'
-  - '🌀 CYBERPORTAL | White List · LTE #79'
-  - '🌀 CYBERPORTAL | White List Lite #14'
-  - '🌀 CYBERPORTAL | White List Lite #108'
-  - '🌀 CYBERPORTAL | White Keys #14'
-  - '🌀 CYBERPORTAL | White Keys #41'
-  - '🌀 CYBERPORTAL | White Keys #51'
-  - '🌀 CYBERPORTAL | White Keys #53'
   - '🌀 CYBERPORTAL | White Keys #140'
-  - '🌀 CYBERPORTAL | White Keys #265'
-  - '🌀 CYBERPORTAL | White List Lite #114'
-  - '🌀 CYBERPORTAL | White List Lite #128'
-  - '🌀 CYBERPORTAL | White List Lite #181'
-  - '🌀 CYBERPORTAL | White Keys #37'
+  - '🌀 CYBERPORTAL | White List Lite #19'
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇺🇸 United States, Orem | [BL]
+  - '🌀 CYBERPORTAL | White List · LTE #1'
+  - '🌀 CYBERPORTAL | White List · LTE #76'
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - '🌀 CYBERPORTAL | White Keys #74'
+  - '🌀 CYBERPORTAL | White Keys #163'
   - '🌀 CYBERPORTAL | White Keys #262'
-  - '🌀 CYBERPORTAL | White Keys #306'
+  - '🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #249'
+  - '🌀 CYBERPORTAL | White List Lite #35'
+  - '🌀 CYBERPORTAL | White Keys #50'
+  - '🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #381'
+  - '🌀 CYBERPORTAL | White Keys #27'
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - '🌀 CYBERPORTAL | White Keys #265'
+  - '🌀 CYBERPORTAL | White Keys #158'
   - '🌀 CYBERPORTAL | White Keys #6'
-  - '🌀 CYBERPORTAL | White Keys #61'
-  - '🌀 CYBERPORTAL | White Keys #69'
-  - '🌀 CYBERPORTAL | White Keys #88'
-  - 🇳🇱 The Netherlands, Amsterdam (Noord) | [BL]
-  - '🌀 CYBERPORTAL | White Keys #10'
-  - '🌀 CYBERPORTAL | White Keys #16'
+  - '🌀 CYBERPORTAL | White Keys #89'
+  - '🌀 CYBERPORTAL | White List Lite #30'
+  - '🌀 CYBERPORTAL | White List Lite #36'
+  - '🌀 CYBERPORTAL | White Keys #306'
+  - '🌀 CYBERPORTAL | White List Lite #39'
   - '🌀 CYBERPORTAL | White Keys #278'
-  - '🌀 CYBERPORTAL | White Keys #2'
-  - '🌀 CYBERPORTAL | White Keys #79'
-  - '🌀 CYBERPORTAL | White Keys #86'
-  - '🌀 CYBERPORTAL | White List Lite #123'
-  - '🌀 CYBERPORTAL | White Keys #35'
-  - '🌀 CYBERPORTAL | White Keys #58'
-  - '🌀 CYBERPORTAL | White Keys #59'
+  - '🌀 CYBERPORTAL | White Keys #10'
   - '🌀 CYBERPORTAL | White Keys #29'
-  - '🌀 CYBERPORTAL | White Keys #33'
-  - '🌀 CYBERPORTAL | White Keys #38'
-  - '🌀 CYBERPORTAL | White List · LTE #90'
-  - '🌀 CYBERPORTAL | White List Lite #65'
-  - '🌀 CYBERPORTAL | White Keys #7'
+  - '🌀 CYBERPORTAL | White Keys #37'
+  - '🌀 CYBERPORTAL | White Keys #42'
+  - '🌀 CYBERPORTAL | White Keys #51'
   - '🌀 CYBERPORTAL | White Keys #9'
-  - '🌀 CYBERPORTAL | White Keys #39'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #213'
   - '🌀 CYBERPORTAL | White Keys #52'
-  - '🌀 CYBERPORTAL | White Keys #105'
-  - '🌀 CYBERPORTAL | White List Lite #66'
-  - '🌀 CYBERPORTAL | White Keys #13'
-  - '🌀 CYBERPORTAL | White Keys #50'
-  - '🌀 CYBERPORTAL | White List Lite #68'
-  - '🌀 CYBERPORTAL | White List Lite #143'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #32'
+  - '🌀 CYBERPORTAL | White Keys #58'
+  - '🌀 CYBERPORTAL | White Keys #59'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #212'
-  - '🌀 CYBERPORTAL | White Keys #23'
-  - '🌀 CYBERPORTAL | White Keys #160'
-  - '🌀 CYBERPORTAL | White Keys #242'
-  - '🌀 CYBERPORTAL | White Keys #42'
-  - '🌀 CYBERPORTAL | White List #250'
-  - '🌀 CYBERPORTAL | White Keys #44'
-  - '🌀 CYBERPORTAL | White Keys #84'
-  - '🌀 CYBERPORTAL | White List #246'
-  - '🌀 CYBERPORTAL | White List #410'
-  - '🌀 CYBERPORTAL | White List #430'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #217'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #221'
-  - '🌀 CYBERPORTAL | White Keys #45'
-  - '🌀 CYBERPORTAL | White Keys #89'
-  - '🌀 CYBERPORTAL | White List #110'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
-  - '🌀 CYBERPORTAL | White Keys #48'
-  - '🌀 CYBERPORTAL | White List Lite #71'
-  - 🇧🇾 Belarus, Minsk | [BL]
-  - '🌀 CYBERPORTAL | White List #210'
-  - '🌀 CYBERPORTAL | White Keys #250'
-  - '🌀 CYBERPORTAL | White Keys #275'
-  - '🌀 CYBERPORTAL | White Keys #326'
-  - '🌀 CYBERPORTAL | White List Lite #142'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #52'
-  - '🌀 CYBERPORTAL | White Keys #212'
-  - '🌀 CYBERPORTAL | White List #3'
-  - '🌀 CYBERPORTAL | White List Lite #144'
-  - '🌀 CYBERPORTAL | White List Lite #147'
-  - '🌀 CYBERPORTAL | White Keys #315'
-  - 🇪🇸 Spain, Estepona | [BL]
-  - '🌀 CYBERPORTAL | White Keys #94'
-  - '🌀 CYBERPORTAL | White Keys #179'
-  - '🌀 CYBERPORTAL | White List · LTE #19'
-  - '🌀 CYBERPORTAL | White List Lite #171'
+  - '🌀 CYBERPORTAL | White Keys #2'
+  - '🌀 CYBERPORTAL | White Keys #7'
+  - '🌀 CYBERPORTAL | White Keys #13'
+  - '🌀 CYBERPORTAL | White Keys #23'
+  - '🌀 CYBERPORTAL | White Keys #26'
+  - '🌀 CYBERPORTAL | White Keys #33'
+  - '🌀 CYBERPORTAL | White Keys #38'
+  - '🌀 CYBERPORTAL | White Keys #41'
+  - '🌀 CYBERPORTAL | White Keys #53'
+  - '🌀 CYBERPORTAL | White Keys #84'
+  - '🌀 CYBERPORTAL | White Keys #14'
+  - '🌀 CYBERPORTAL | White Keys #16'
+  - '🌀 CYBERPORTAL | White Keys #35'
+  - '🌀 CYBERPORTAL | White Keys #39'
+  - '🌀 CYBERPORTAL | White Keys #61'
+  - '🌀 CYBERPORTAL | White Keys #69'
+  - '🌀 CYBERPORTAL | White Keys #79'
+  - '🌀 CYBERPORTAL | White Keys #86'
+  - '🌀 CYBERPORTAL | White Keys #88'
+  - '🌀 CYBERPORTAL | White Keys #105'
+  - '🌀 CYBERPORTAL | White Keys #160'
+  - '🌀 CYBERPORTAL | White Keys #229'
   - '🌀 CYBERPORTAL | White Keys #90'
-  - '🌀 CYBERPORTAL | White List Lite #176'
-  - 🇸🇬 Singapore, Singapore (Loyang) | [BL]
-  - '🌀 CYBERPORTAL | White Keys #201'
-  - '🌀 CYBERPORTAL | White Keys #324'
-  - '🌀 CYBERPORTAL | White Keys #290'
-  - '🌀 CYBERPORTAL | White Keys #166'
+  - '🌀 CYBERPORTAL | White List · LTE #57'
+  - '🌀 CYBERPORTAL | White List Lite #42'
+  - 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  - 🇧🇾 Belarus, Minsk | [BL]
+  - '🌀 CYBERPORTAL | White Keys #242'
+  - '🌀 CYBERPORTAL | White List · LTE #83'
+  - '🌀 CYBERPORTAL | White Keys #48'
+  - '🌀 CYBERPORTAL | White Keys #212'
+  - 🇳🇱 The Netherlands [*CIDR]
+  - 🇳🇱 The Netherlands | 🌐 [*CIDR]
+  - '🌀 CYBERPORTAL | White List · LTE #33'
+  - 🇳🇱 The Netherlands, Amsterdam (Amsterdam City Centre) | [BL]
+  - '🌀 CYBERPORTAL | White Keys #250'
+  - 🇱🇻 Latvia | 🌐 [*CIDR]
+  - '🌀 CYBERPORTAL | White Keys #94'
+  - '🌀 CYBERPORTAL | White Keys #275'
+  - '🌀 CYBERPORTAL | White Keys #315'
+  - '🌀 CYBERPORTAL | White List Lite #50'
+  - 🇳🇱 The Netherlands, Amsterdam (Amsterdam City Centre) | [BL]
+  - '🌀 CYBERPORTAL | White List · LTE #32'
+  - '🌀 CYBERPORTAL | White List Lite #14'
+  - '🌀 CYBERPORTAL | White List Lite #55'
   - '🌀 CYBERPORTAL | White Keys #60'
-  - '🌀 CYBERPORTAL | White List Lite #188'
+  - '🌀 CYBERPORTAL | White Keys #324'
+  - '🌀 CYBERPORTAL | White List | 🇩🇪 Германия #109'
+  - '🌀 CYBERPORTAL | White List Lite #57'
+  - '🌀 CYBERPORTAL | White List Lite #58'
+  - '🌀 CYBERPORTAL | White Keys #166'
+  - '🌀 CYBERPORTAL | White Keys #290'
+  - 🇩🇪 Germany [*CIDR]
+  - '🌀 CYBERPORTAL | White Keys #150'
+  - '🌀 CYBERPORTAL | White Keys #326'
+  - '🌀 CYBERPORTAL | White List Lite #66'
+  - 🌐 Anycast-IP | 🇩🇪 🇳🇱 [*CIDR] VK
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - '🌀 CYBERPORTAL | White Keys #201'
+  - 🇧🇬 Bulgaria | 🌐 [*CIDR] CDN
   - '🌀 CYBERPORTAL | White Keys #107'
+  - '🌀 CYBERPORTAL | White List Lite #147'
+  - '🌀 CYBERPORTAL | White List Lite #68'
+  - '🌀 CYBERPORTAL | White List Lite #12'
+  - '🌀 CYBERPORTAL | White List Lite #79'
+  - '🌀 CYBERPORTAL | White List Lite #69'
+  - '🌀 CYBERPORTAL | White List Lite #80'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #361'
+  - '🌀 CYBERPORTAL | White Keys #21'
+  - '🌀 CYBERPORTAL | White Keys #65'
+  - '🌀 CYBERPORTAL | White Keys #36'
+  - '🌀 CYBERPORTAL | White List Lite #92'
+  - '🌀 CYBERPORTAL | White List Lite #65'
+  - '🌀 CYBERPORTAL | White List · LTE #48'
+  - '🌀 CYBERPORTAL | White List Lite #93'
+  - 🇦🇪 United Arab Emirates, Fujairah | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #108'
+  - '🌀 CYBERPORTAL | White List Lite #114'
+  - '🌀 CYBERPORTAL | White List Lite #123'
+  - '🌀 CYBERPORTAL | White Keys #19'
+  - '🌀 CYBERPORTAL | White List Lite #97'
+  - '🌀 CYBERPORTAL | White Keys #213'
+  - '🌀 CYBERPORTAL | White List Lite #128'
+  - '🌀 CYBERPORTAL | White List | 🇦🇹 Австрия #1'
+  - 🇰🇷 South Korea, Seoul (Namdaemunno 5(o)-ga) | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #142'
+  - 🇧🇬 Bulgaria | 🌐 [*CIDR] CDN
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
