@@ -3,6 +3,25 @@ allow-lan: true
 mode: rule
 log-level: warning
 proxies:
+- name: '🌀 CYBERPORTAL | White List Lite #134'
+  type: vless
+  server: 162.159.236.234
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  network: ws
+  tls: true
+  servername: jghj-4yv.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /favs/proxyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: jghj-4yv.pages.dev
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #322'
+  type: ss
+  server: 38.143.66.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #343'
   type: trojan
   server: 172.67.199.12
@@ -13,101 +32,20 @@ proxies:
   client-fingerprint: firefox
   ws-opts:
     path: /
-- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [BL]
+- name: '🌀 CYBERPORTAL | White List Lite #45'
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  server: 104.17.160.163
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   network: ws
   tls: true
-  servername: farsnewsir.pages.dev
+  servername: jghj-4yv.pages.dev
   client-fingerprint: chrome
   ws-opts:
-    path: /
+    path: /app/api/proxyip=ProxyIP.US.CMLiussss.net
     headers:
-      Host: farsnewsir.pages.dev
-- name: 🌐 Anycast-IP | 🇺🇸 | [BL]
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  network: httpupgrade
-  tls: true
-  servername: 3.66-02.kdns.fr
-  client-fingerprint: unsafe
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #244'
-  type: trojan
-  server: 104.18.153.182
-  port: 443
-  password: 19877587-ed94-4033-88cd-4ac50a5e8718
-  network: ws
-  servername: dimskiee.biz.id
-  client-fingerprint: firefox
-  ws-opts:
-    path: /WangCai-8
-- name: '🌀 CYBERPORTAL | White List Lite #102'
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
-  network: ws
-  tls: true
-  servername: worker3.fivon81984.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.fivon81984.workers.dev
-- name: '🌀 CYBERPORTAL | TCP Pack #14'
-  type: vless
-  server: 45.80.111.208
-  port: 8880
-  uuid: 1a755815-1d8f-4fdb-8616-ceedbd15c33f
-  network: ws
-  ws-opts:
-    path: /cdn/assets/stream
-    headers:
-      Host: cnd.germany.1.bestcdnshare.com
-- name: 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: a3942a63-819f-4a68-bbbd-ffccedb0abd9
-  network: ws
-  tls: true
-  servername: worker3.wimat94374.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /NxEvrDKOG7eWhZ20?ed=2560
-    headers:
-      Host: worker3.wimat94374.workers.dev
-- name: 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: d9ce74bb-c0da-4865-80d3-32fedb7e2829
-  network: ws
-  tls: true
-  servername: worker3.mepepek404.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /NxEvrDKOG7eWhZ20
-    headers:
-      Host: worker3.mepepek404.workers.dev
-- name: 🌐 Anycast-IP | 🇬🇧 🇷🇺 | [BL]
-  type: vless
-  server: 31.43.179.0
-  port: 443
-  uuid: f863bc2a-daf7-4c9c-8070-b780ddbaddcb
-  network: ws
-  tls: true
-  servername: worker2.peramip455.workers.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /6q9UJmS2CckAEFb1
-    headers:
-      Host: worker2.peramip455.workers.dev
-- name: 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇸🇪 | [BL]
+      Host: jghj-4yv.pages.dev
+- name: '🌀 CYBERPORTAL | White List Lite #75'
   type: vless
   server: 104.18.79.242
   port: 443
@@ -117,10 +55,10 @@ proxies:
   servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
   client-fingerprint: chrome
   ws-opts:
-    path: /11290579a72cdb4e
+    path: /11290579a72cdb4e?ed=2560
     headers:
       Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+- name: '🌀 CYBERPORTAL | White List Lite #105'
   type: vmess
   server: 104.21.80.180
   port: 443
@@ -134,44 +72,18 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: '🌀 CYBERPORTAL | White List Lite #22'
-  type: trojan
-  server: 104.17.128.1
-  port: 2096
-  password: auto
+- name: '🌀 CYBERPORTAL | White List Lite #164'
+  type: vmess
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
-  servername: azadnet-5o5.pages.dev
-  client-fingerprint: chrome
   ws-opts:
-    path: /azadnet-5o5.pages.dev/?ed=2560
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #322'
-  type: ss
-  server: 38.143.66.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: 172.67.146.30
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  network: httpupgrade
-  tls: true
-  servername: 3.66-02.kdns.fr
-  client-fingerprint: unsafe
-- name: 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
-  type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  network: ws
-  tls: true
-  servername: farsnewsir.pages.dev
-  client-fingerprint: edge
-  ws-opts:
-    path: /
+    path: /ws?ed=2048
     headers:
-      Host: farsnewsir.pages.dev
+      Host: vmess.lbw666.dpdns.org
 - name: '🌀 CYBERPORTAL | TCP Pack | 🇫🇮 Финляндия #11'
   type: vless
   server: 66.81.247.209
@@ -182,6 +94,63 @@ proxies:
     path: /cdn/assets/stream
     headers:
       Host: cnd.finland2.2.newwaycdn.com
+- name: '🌀 CYBERPORTAL | White List Lite #34'
+  type: vless
+  server: 162.159.158.225
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  network: ws
+  tls: true
+  servername: jghj-4yv.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: jghj-4yv.pages.dev
+- name: '🌀 CYBERPORTAL | White List Lite #166'
+  type: vless
+  server: 172.64.146.100
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  network: ws
+  tls: true
+  servername: jghj-4yv.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /res/downloads/image/proxyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: jghj-4yv.pages.dev
+- name: '🌀 CYBERPORTAL | TCP Pack #14'
+  type: vless
+  server: 45.80.111.208
+  port: 8880
+  uuid: 1a755815-1d8f-4fdb-8616-ceedbd15c33f
+  network: ws
+  ws-opts:
+    path: /cdn/assets/stream
+    headers:
+      Host: cnd.germany.1.bestcdnshare.com
+- name: 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
+  network: xhttp
+  tls: true
+  servername: nevra.netvia.ir
+  client-fingerprint: unsafe
+- name: 🇺🇸 United States, Los Angeles | [BL]
+  type: vless
+  server: 104.21.80.241
+  port: 443
+  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  network: ws
+  tls: true
+  servername: ws.liuzedong.ltd
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.liuzedong.ltd
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
   server: 104.21.28.121
@@ -191,23 +160,56 @@ proxies:
   tls: true
   servername: 3.66-02.kdns.fr
   client-fingerprint: unsafe
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  type: vmess
-  server: 172.67.152.183
+- name: 🇺🇸 United States, Secaucus | [BL]
+  type: vless
+  server: 172.67.146.30
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: httpupgrade
+  tls: true
+  servername: 3.66-02.kdns.fr
+  client-fingerprint: chrome
+- name: 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇬🇧 🇷🇺 | [BL]
+  type: vless
+  server: 45.135.235.255
+  port: 443
+  uuid: a3942a63-819f-4a68-bbbd-ffccedb0abd9
   network: ws
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  client-fingerprint: firefox
   ws-opts:
-    path: /ws?ed=2048
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: worker3.wimat94374.workers.dev
+- name: 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
+  type: vless
+  server: 172.67.207.3
+  port: 2087
+  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
+  network: xhttp
+  tls: true
+  servername: demsnp.welnax.ir
+  client-fingerprint: chrome
+- name: 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
+  type: vless
+  server: 104.21.50.146
+  port: 2087
+  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
+  network: xhttp
+  tls: true
+  servername: demsnp.welnax.ir
+  client-fingerprint: chrome
+- name: 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  network: xhttp
+  tls: true
+  servername: res-g4wj.sagereef.org
+  client-fingerprint: unsafe
 - name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
   type: vmess
-  server: 141.193.213.20
+  server: 141.193.213.21
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -228,29 +230,26 @@ proxies:
   network: ws
   tls: true
   servername: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
   ws-opts:
     path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | [BL]
-  type: vmess
-  server: 172.66.203.67
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🇺🇸 United States, Chicago | 🌐 | [BL]
   type: vmess
-  server: 188.114.96.3
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+  type: vmess
+  server: 172.67.156.116
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -260,22 +259,11 @@ proxies:
   servername: vmess.lbw666.dpdns.org
   ws-opts:
     path: /ws
-- name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  ws-opts:
-    path: /
     headers:
-      Host: matrix.phonicsindia.mobi
+      Host: vmess.lbw666.dpdns.org
 - name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
-  server: 104.18.32.47
+  server: 172.67.161.144
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -287,61 +275,7 @@ proxies:
     path: /lMnsZUN4/
 - name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
-  server: 104.21.57.84
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
-  type: vmess
-  server: 104.24.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
-  type: vmess
-  server: 104.17.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
-  type: vmess
-  server: 172.64.147.239
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
-  type: vmess
-  server: 188.114.96.3
+  server: 172.64.155.209
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -355,38 +289,16 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   type: vless
-  server: 172.67.207.3
-  port: 2087
-  uuid: 31824124-1c4b-fa74-1498-d265bc34eb18
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: unsafe
-- name: 🇨🇦 Canada, Toronto | [BL]
-  type: vless
-  server: 104.21.26.207
+  server: 8.6.112.0
   port: 443
-  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
+  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
   network: ws
   tls: true
-  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  servername: pl1.v2less.site
   ws-opts:
-    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
+    path: /vless
     headers:
-      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
-- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: edge
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+      Host: pl1.v2less.site
 - name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   type: vless
   server: 104.17.145.43
@@ -395,204 +307,33 @@ proxies:
   network: ws
   tls: true
   servername: site.check-looks.space
-  client-fingerprint: firefox
+  client-fingerprint: ios
   ws-opts:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  type: vless
-  server: 162.159.152.118
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: edge
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇯🇵 Japan, Inzai (Otsuka) | [BL]
-  type: vless
-  server: 104.16.10.104
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.17.50.227
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: android
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: safari
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.26.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 172.67.217.240
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  network: ws
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 104.21.50.146:2087
-  type: vless
-  server: 104.21.50.146
-  port: 2087
-  uuid: 31824124-1c4b-fa74-1498-d265bc34eb18
-  network: xhttp
-  tls: true
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: 104.21.50.146
-  port: 2087
-  uuid: 6e19662f-5f17-187a-5675-3d09fd6e2d21
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: 172.67.207.3
-  port: 2087
-  uuid: 6e19662f-5f17-187a-5675-3d09fd6e2d21
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: unsafe
-- name: 🇨🇦 Canada, Vancouver | [BL]
-  type: vmess
-  server: 158.51.123.34
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #334'
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 United States, Chicago | [BL]
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: 172.67.207.3
-  port: 2087
-  uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #339'
   type: ss
   server: 169.197.142.68
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 United States, Chicago | [BL]
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 172.67.167.78
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   network: ws
   tls: true
-  servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: v2ray1.dozapp.xyz
 - name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
-  server: 104.17.77.77
+  server: 104.16.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -602,9 +343,11 @@ proxies:
   servername: v2ray1.dozapp.xyz
   ws-opts:
     path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 - name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   type: vless
-  server: 104.24.9.103
+  server: 104.26.14.111
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
@@ -626,33 +369,218 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.19.164.155
+- name: 🇺🇸 United States, Chicago | [BL]
+  type: vmess
+  server: 188.114.96.3
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: qq
+  servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.19.48.107
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    path: /ws
+- name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: ios
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+  type: vmess
+  server: 104.24.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 172.64.80.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 - name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  type: vmess
+  server: 104.17.136.198
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #320'
+  type: ss
+  server: 23.150.152.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 172.64.147.239
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 172.66.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 188.114.99.137
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 162.159.152.118
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: safari
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  type: vmess
+  server: 104.16.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  type: vmess
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, Chicago | [BL]
   type: vmess
   server: 104.26.0.1
   port: 443
@@ -667,47 +595,59 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | [BL]
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 188.114.97.6
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   network: ws
   tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | [BL]
-  type: vmess
-  server: 104.17.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: v2ray1.dozapp.xyz
   client-fingerprint: chrome
   ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    path: /lMnsZUN4/
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   network: ws
   tls: true
-  servername: site.check-looks.space
+  servername: v2ray1.dozapp.xyz
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.17.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
     headers:
-      Host: site.check-looks.space
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.18.32.47
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 - name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   type: vless
   server: 172.64.150.13
@@ -721,22 +661,35 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   type: vless
-  server: 104.16.111.102
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇯🇵 Japan, Inzai (Otsuka) | [BL]
+  type: vless
+  server: 104.18.153.10
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
   servername: jp3.yohototo.top
-  client-fingerprint: edge
+  client-fingerprint: qq
   ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+- name: 🇺🇸 United States, Chicago | [BL]
   type: vmess
-  server: 104.21.7.133
+  server: 172.67.152.183
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -745,10 +698,111 @@ proxies:
   tls: true
   servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /ws
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
 - name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
-  server: 188.114.97.3
+  server: 104.18.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.19.250.20
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.21.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.21.57.84
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: edge
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  type: vless
+  server: 172.64.150.205
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  client-fingerprint: safari
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #244'
+  type: trojan
+  server: 104.18.153.182
+  port: 443
+  password: 19877587-ed94-4033-88cd-4ac50a5e8718
+  network: ws
+  servername: dimskiee.biz.id
+  client-fingerprint: firefox
+  ws-opts:
+    path: /WangCai-8
+- name: 🇺🇸 United States, St Louis (Downtown) | [BL]
+  type: vmess
+  server: 104.24.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -760,98 +814,55 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🇯🇵 Japan, Inzai (Otsuka) | [BL]
-  type: vless
-  server: 104.21.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  type: vless
-  server: 104.19.33.237
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  servername: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #216'
   type: ss
   server: 216.105.168.18
   port: 443
   cipher: chacha20-ietf-poly1305
   password: hCCWOcIsK5wrFz4OX70rWf
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #320'
-  type: ss
-  server: 23.150.152.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🌐 Anycast-IP | 🇺🇸 | [BL]
-  type: vmess
-  server: 192.9.250.241
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  servername: avgobeat.org
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #249'
   type: ss
   server: 95.215.201.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 United States, Chicago | [BL]
-  type: vmess
-  server: 172.64.229.21
+- name: 🌐 Anycast-IP | 🇯🇵 🇿🇿 | [BL]
+  type: vless
+  server: 104.18.37.127
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   tls: true
-  servername: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
+  servername: jp3.yohototo.top
+  client-fingerprint: safari
   ws-opts:
-    path: /ws?ed=2048
+    path: /tyxyws
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '🌀 CYBERPORTAL | White List Lite #6'
-  type: vmess
-  server: 38.128.66.241
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+      Host: jp3.yohototo.top
+- name: '🌀 CYBERPORTAL | White List Lite #64'
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States, Secaucus | [BL]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  network: xhttp
   tls: true
-  servername: xmfhlpy.com
+  servername: ppppppppp.044444444.xyz
+  client-fingerprint: unsafe
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #307'
   type: ss
   server: 38.64.138.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #157'
+- name: '🌀 CYBERPORTAL | White List Lite #160'
   type: vmess
-  server: 38.128.66.249
+  server: 38.128.66.212
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -859,50 +870,78 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- name: 🇺🇸 United States, Los Angeles | [BL]
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  network: ws
+  tls: true
+  servername: ws.liuzedong.ltd
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.liuzedong.ltd
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #232'
   type: ss
   server: 67.220.73.178
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 United States, Santa Clara | [BL]
+- name: 🇺🇸 United States, Los Angeles | [BL]
   type: vless
-  server: 162.248.224.226
+  server: 172.67.155.153
   port: 443
-  uuid: 3dbd2e43-dd29-40ba-aead-3ed188c8406c
+  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
   network: ws
   tls: true
-  servername: us.tobsec.pro
+  servername: ws.liuzedong.ltd
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.liuzedong.ltd
+- name: '🌀 CYBERPORTAL | White List Lite #30'
+  type: vless
+  server: 23.144.20.42
+  port: 30994
+  uuid: 737cf409-7d00-426a-c09a-2cd9bfbdfa9d
+  network: ws
+  tls: true
+  servername: lax4837.585456.xyz
   client-fingerprint: firefox
   ws-opts:
-    path: /vless-ws
+    path: /jiezou1
     headers:
-      Host: us.tobsec.pro
+      Host: lax4837.585456.xyz
+- name: 🇺🇸 United States | 🌐 | [BL]
+  type: vless
+  server: 157.173.204.183
+  port: 443
+  uuid: dffeb1aa-effb-7762-1c8c-9ee78aabd300
+  network: ws
+  tls: true
+  servername: xray-tj9bhg0s-lunar-comet-5.cloady.io
+  client-fingerprint: firefox
+  ws-opts:
+    path: /8653bb28b8202a7f
+    headers:
+      Host: xray-tj9bhg0s-lunar-comet-5.cloady.io
+- name: '🌀 CYBERPORTAL | White List Lite #22'
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #300'
   type: ss
   server: 38.22.17.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #304'
-  type: ss
-  server: 38.121.43.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #325'
-  type: ss
-  server: 40.160.86.43
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
-  type: ss
-  server: 15.204.247.175
-  port: 8008
-  cipher: aes-256-gcm
-  password: XKFKl2rULjIp74
-- name: '🌀 CYBERPORTAL | White List Lite #53'
+- name: '🌀 CYBERPORTAL | White List Lite #42'
   type: vmess
   server: 172.111.36.147
   port: 1270
@@ -912,17 +951,49 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: '🌀 CYBERPORTAL | White List Lite #81'
-  type: vmess
-  server: 167.88.63.47
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: '🌀 CYBERPORTAL | White List Lite #99'
+- name: 15.204.246.107:8888
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #304'
+  type: ss
+  server: 38.121.43.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #306'
+  type: ss
+  server: 38.22.17.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #321'
+  type: ss
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #323'
+  type: ss
+  server: 15.204.233.41
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #325'
+  type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: '🌀 CYBERPORTAL | White List Lite #2'
+  type: ss
+  server: 38.121.43.231
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #31'
   type: vmess
   server: 38.22.17.89
   port: 1270
@@ -944,36 +1015,24 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #306'
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #302'
   type: ss
-  server: 38.22.17.139
+  server: 38.107.226.140
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #321'
-  type: ss
-  server: 15.204.246.111
-  port: 5498
-  cipher: aes-256-gcm
-  password: lGqs95QkFHo2NV
-- name: 15.204.246.132:7307
-  type: ss
-  server: 15.204.246.132
-  port: 7307
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #323'
-  type: ss
-  server: 15.204.233.41
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #324'
   type: ss
   server: 135.148.42.13
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
+  type: ss
+  server: 15.204.247.175
+  port: 8008
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #332'
   type: ss
   server: 15.204.247.244
@@ -986,33 +1045,29 @@ proxies:
   port: 2375
   cipher: aes-256-gcm
   password: faBAoD54k87UJG7
+- name: 15.204.246.132:7307
+  type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+- name: '🌀 CYBERPORTAL | White List Lite #38'
+  type: vmess
+  server: 172.111.36.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #359'
   type: ss
   server: 15.204.247.206
   port: 4444
   cipher: aes-256-gcm
   password: pKEW8JPByTVTLtM
-- name: '🌀 CYBERPORTAL | White List Lite #18'
-  type: ss
-  server: 38.121.43.231
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #51'
-  type: vless
-  server: 216.227.161.95
-  port: 7443
-  uuid: 218fd696-e3a2-4c33-b397-a5f13a82969e
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: uNqGvaJEIFTFQvAxsTDhetPxkIWzJuBtxXsK0yFMYzM
-    short-id: 48d5cf47
-  servername: media3.abvphelp.cc
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc
-- name: '🌀 CYBERPORTAL | White List Lite #182'
+- name: '🌀 CYBERPORTAL | White List Lite #108'
   type: vmess
   server: 172.111.36.126
   port: 1270
@@ -1022,36 +1077,12 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #302'
-  type: ss
-  server: 38.107.226.140
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #230'
   type: ss
   server: 38.91.100.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #331'
-  type: ss
-  server: 51.79.64.198
-  port: 8119
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #341'
-  type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #363'
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
 - name: 193.151.163.18:19999
   type: ss
   server: 193.151.163.18
@@ -1064,30 +1095,30 @@ proxies:
   port: 8882
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #310'
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #319'
   type: ss
-  server: 38.91.107.19
-  port: 19999
+  server: 51.222.141.125
+  port: 445
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 193.151.160.9:19999
+  password: zDNVedRFPQexG9v
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #331'
   type: ss
-  server: 193.151.160.9
-  port: 19999
+  server: 51.79.64.198
+  port: 8119
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #314'
+  password: cdBIDV42DCwnfIN
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #237'
   type: ss
-  server: 169.197.140.247
-  port: 19999
+  server: 51.222.12.127
+  port: 445
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 193.151.160.18:19999
+  password: zDNVedRFPQexG9v
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #341'
   type: ss
-  server: 193.151.160.18
-  port: 19999
+  server: 192.99.151.230
+  port: 8388
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: itzvpn@321
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #231'
   type: ss
   server: 138.197.89.234
@@ -1097,6 +1128,78 @@ proxies:
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #316'
   type: ss
   server: 66.163.125.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 193.151.160.18:19999
+  type: ss
+  server: 193.151.160.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 193.151.160.9:19999
+  type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #310'
+  type: ss
+  server: 38.91.107.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States, Chicago | [BL]
+  type: vmess
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 United States, Northbrook | [BL]
+  type: vmess
+  server: 204.28.128.85
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: avgobeat.org
+  ws-opts:
+    path: /linkvws
+- name: 🌐 Anycast-IP | 🇺🇸 | [BL]
+  type: vmess
+  server: 192.9.250.241
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  servername: avgobeat.org
+  ws-opts:
+    path: /linkvws
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #314'
+  type: ss
+  server: 169.197.140.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #56'
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #297'
+  type: ss
+  server: 149.40.57.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1112,35 +1215,15 @@ proxies:
   servername: avgobeat.org
   ws-opts:
     path: /linkvws
-- name: 15.204.246.107:8888
-  type: ss
-  server: 15.204.246.107
-  port: 8888
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #297'
-  type: ss
-  server: 149.40.57.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #237'
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: '🌀 CYBERPORTAL | White List Lite #140'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: tcp
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #333'
   type: ss
   server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #340'
+  type: ss
+  server: 47.91.18.202
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -1168,21 +1251,15 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #64'
+- name: '🌀 CYBERPORTAL | White List Lite #126'
   type: ss
-  server: 47.74.17.125
+  server: 8.209.221.90
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #44'
+- name: '🌀 CYBERPORTAL | White List Lite #188'
   type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #46'
-  type: ss
-  server: 8.216.19.169
+  server: 8.216.17.19
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -1192,91 +1269,7 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #340'
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #45'
-  type: ss
-  server: 47.91.15.175
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #110'
-  type: ss
-  server: 47.74.41.139
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | White List Lite #186'
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #319'
-  type: ss
-  server: 51.222.141.125
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-- name: '🌀 CYBERPORTAL | White List Lite #118'
-  type: vless
-  server: 94.183.179.223
-  port: 2083
-  uuid: 5616efe6-28e9-445c-be5b-51c7e78d7d17
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: 2eqVkSivhJCPhc_fXI8Q1ZKURfHmguzszGjCtoUUXxY
-  servername: tsum.tsumshop.org
-  client-fingerprint: firefox
-- name: 185.176.206.9:19999
-  type: ss
-  server: 185.176.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #226'
-  type: ss
-  server: 198.244.201.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #169'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: c2b17066-5386-0001-803b-5e652c0528f9
-  network: ws
-  tls: true
-  servername: trx.tools
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: '🌀 CYBERPORTAL | White List Lite #147'
-  type: vless
-  server: 13.141.37.2
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  servername: fc82dfx.nl8.h1clayd.click
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #225'
-  type: ss
-  server: 79.137.99.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #97'
+- name: '🌀 CYBERPORTAL | White List Lite #155'
   type: vmess
   server: 149.7.16.228
   port: 1270
@@ -1286,9 +1279,54 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #273'
+- name: 185.176.206.9:19999
   type: ss
-  server: 23.162.152.22
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #290'
+  type: ss
+  server: 193.108.116.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #226'
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #223'
+  type: ss
+  server: 23.230.52.119
+  port: 42878
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #287'
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #3'
+  type: ss
+  server: 34.251.50.14
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇳🇱 The Netherlands, Halfweg | 🌐 | [BL]
+  type: vless
+  server: 196.240.6.121
+  port: 443
+  uuid: 13982bad-0fae-4878-aafc-b185c8422abc
+  network: xhttp
+  tls: true
+  servername: 13982bad.ferrin.uk
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #220'
+  type: ss
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1298,117 +1336,210 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #338'
-  type: hysteria2
-  server: 64.188.65.227
-  port: 443
-  password: 4016fe99-668f-40ca-bdf6-5d12e75ebb6b
-  sni: gr.zainet.tech
-- name: '🌀 CYBERPORTAL | White List Lite #85'
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇬🇧 United Kingdom, Fareham | [BL]
-  type: vless
-  server: 46.33.9.244
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  network: xhttp
-  tls: true
-  servername: net.happ-soft.com
-  client-fingerprint: firefox
-- name: 🇫🇷 France, Paris | 🌐 | [BL]
-  type: vless
-  server: 185.31.40.28
-  port: 443
-  uuid: 5efabea4-f6d4-91fd-b8f0-17e004c89c60
-  network: ws
-  tls: true
-  servername: proxy999.alwaysdata.net
-  client-fingerprint: firefox
-  ws-opts:
-    path: /node/5efabea4
-    headers:
-      Host: proxy999.alwaysdata.net
-- name: '🌀 CYBERPORTAL | White List Lite #124'
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #220'
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #90'
-  type: ss
-  server: 15.188.78.80
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #223'
-  type: ss
-  server: 23.230.52.119
-  port: 42878
-  cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-- name: '🌀 CYBERPORTAL | White List Lite #111'
+- name: '🌀 CYBERPORTAL | White List Lite #8'
   type: ss
   server: 15.237.216.112
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #218'
-  type: ss
-  server: 8.209.80.18
+- name: '🌀 CYBERPORTAL | White List Lite #98'
+  type: vless
+  server: 5.175.138.168
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: '🌀 CYBERPORTAL | White List Lite #71'
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #101'
+  uuid: 10db96d1-281d-44bc-95d1-fe18f68a3857
+  network: ws
+  tls: true
+  servername: suboard.net
+  client-fingerprint: firefox
+  ws-opts:
+    path: /mp3/all
+    headers:
+      Host: suboard.net
+- name: '🌀 CYBERPORTAL | White List Lite #99'
   type: ss
   server: 35.180.210.22
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: '🌀 CYBERPORTAL | White List Lite #21'
+- name: '🌀 CYBERPORTAL | White List Lite #103'
   type: ss
-  server: 8.209.81.101
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  type: hysteria2
+  server: 150.251.147.246
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: '🌀 CYBERPORTAL | White List Lite #1'
+  password: c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  sni: nl.minon.pro
+- name: '🌀 CYBERPORTAL | White List Lite #151'
   type: vless
-  server: 94.183.179.223
+  server: 89.34.219.104
+  port: 2096
+  uuid: 40af2e3c-2db0-45fe-9612-f05a76b1cafd
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs
+    short-id: 916f4eab
+  servername: www.hornbach.de
+  client-fingerprint: firefox
+- name: 🌐 Anycast-IP | 🇦🇪 🇩🇪 | [BL]
+  type: vless
+  server: 191.217.217.49
   port: 443
-  uuid: 5616efe6-28e9-445c-be5b-51c7e78d7d17
+  uuid: ca2d7941-a855-4e8b-990d-a51c9a1727c4
   network: grpc
   tls: true
   reality-opts:
-    public-key: DfnFVdC-dz1d543rDLosl8dWJo8PDa-ppIzWcp2jdQI
-  servername: tsum.tsumshop.org
+    public-key: Vubvp6rCc4TCm_vzdjNSenPFZ2VK1rIxat61wQifx3g
+    short-id: 7a4e91c2b805d3f6
+  servername: de4.edge-sync.one
   client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: grpc-tunnel
+    grpc-service-name: desync
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #327'
+  type: trojan
+  server: 78.17.171.140
+  port: 2053
+  password: t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX
+  network: ws
+  servername: ra-p1.victorycloud.ru
+  client-fingerprint: firefox
+  ws-opts:
+    path: /2fc2ec03a65d451dffa4592d68c43a29?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #217'
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #219'
   type: ss
   server: 216.172.144.199
   port: 40643
   cipher: chacha20-ietf-poly1305
   password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+- name: '🌀 CYBERPORTAL | White List Lite #6'
+  type: vless
+  server: 84.22.150.39
+  port: 7443
+  uuid: 5cc814de-2bbb-4409-ad8c-ee841ca7bad1
+  network: ws
+  tls: true
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+- name: '🌀 CYBERPORTAL | White List Lite #136'
+  type: vless
+  server: 31.77.6.99
+  port: 2096
+  uuid: 156e8a8c-4641-4b2b-bd6f-dc3f3614922d
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: w4NRpukqo9NoVX77GJUzNQ5ZRKTZQcT4-0XQ8F_aqT4
+    short-id: 92487f5620fb54
+  servername: meadowlaneatelier.com
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #273'
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #338'
+  type: hysteria2
+  server: 64.188.65.227
+  port: 443
+  password: 4016fe99-668f-40ca-bdf6-5d12e75ebb6b
+  sni: gr.zainet.tech
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #289'
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇳🇱 The Netherlands, Halfweg | 🌐 | [BL]
+  type: vless
+  server: 196.240.6.121
+  port: 443
+  uuid: 3b6238aa-cd74-4798-8166-c57795a80c12
+  network: xhttp
+  tls: true
+  servername: 3b6238aa.ferrin.uk
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #295'
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #213'
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #242'
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #106'
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #113'
+  type: vless
+  server: 68.210.98.140
+  port: 443
+  uuid: 385773c5-dcda-436f-a271-7226ec6da178
+  network: ws
+  tls: true
+  servername: wellness-studies-p74b.austriaeast.cloudapp.azure.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /it2/api/stream
+    headers:
+      Host: wellness-studies-p74b.austriaeast.cloudapp.azure.com
+- name: 🇬🇧 United Kingdom, London | [BL]
+  type: trojan
+  server: 85.234.79.159
+  port: 443
+  password: UX82473651
+  network: tcp
+  servername: loving-elf.otter826.click
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #212'
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #282'
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #285'
+  type: ss
+  server: 186.190.215.251
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #52'
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 Germany, Frankfurt am Main | [BL]
   type: vmess
   server: 216.106.187.137
@@ -1422,289 +1553,62 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #290'
-  type: ss
-  server: 193.108.116.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #10'
-  type: vless
-  server: 13.143.198.139
-  port: 443
-  uuid: 5616efe6-28e9-445c-be5b-51c7e78d7d17
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: RmvAgYqdJiDh4IhoGORgqoIVqS6OqSWlY38Vq7Mw6CA
-  servername: ccpc.cloud-accel.uk
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: 🇨🇿 Czechia, Prague | [BL]
-  type: vless
-  server: 144.31.174.7
-  port: 2083
-  uuid: 7b8574b6-a770-4977-bf04-4c31177f50f0
-  network: ws
-  tls: true
-  servername: onecloudstream.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /vless-ws
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #287'
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #327'
-  type: trojan
-  server: 78.17.171.140
-  port: 2053
-  password: t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX
-  network: ws
-  servername: ra-p1.victorycloud.ru
-  client-fingerprint: firefox
-  ws-opts:
-    path: /2fc2ec03a65d451dffa4592d68c43a29?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-- name: '🌀 CYBERPORTAL | White List Lite #105'
-  type: vless
-  server: 13.32.121.54
-  port: 443
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  network: ws
-  tls: true
-  servername: d9xprvjncssd7.cloudfront.net
-  ws-opts:
-    path: /
-    headers:
-      Host: d9xprvjncssd7.cloudfront.net
-- name: '🌀 CYBERPORTAL | White List Lite #109'
-  type: ss
-  server: 152.53.106.143
-  port: 2342
-  cipher: chacha20-ietf-poly1305
-  password: 2bueDRvM0TvY7ttZCGy9AB
-- name: '🌀 CYBERPORTAL | White List Lite #166'
-  type: vless
-  server: 153.52.140.171
-  port: 4443
-  uuid: c89aca6a-a623-4440-97d9-d5e2a0580076
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: OmWLaa_mqyqYHBHaMoEnT6B0DrKSuB0T8jNejQ2BY0Y
-    short-id: 386ba3473853ff38
-  servername: cloud-zephyr.whit3.net
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #285'
-  type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #9'
-  type: vless
-  server: 193.151.108.87
-  port: 8443
-  uuid: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: wTzNpD3UC_jgJ7nmzJwMyrz7l6lhta9uC50oN-q6UDs
-    short-id: b862c7ae
-  servername: static-dpeg4.googleapis.sbs
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: telemetry.v1.IngestService/StreamEvents
-- name: '🌀 CYBERPORTAL | White List Lite #138'
-  type: vless
-  server: 31.76.54.48
-  port: 8443
-  uuid: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: jp88R_lXu66nVjgq_T9sJxRsOw8q5gi9Fooi7JzW-04
-    short-id: 4a5338f3
-  servername: api-7j335.tokmods.top
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: telemetry.v1.IngestService/StreamEvents
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #217'
-  type: ss
-  server: 82.38.31.157
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: '🌀 CYBERPORTAL | White List Lite #145'
-  type: vless
-  server: 48.102.141.22
-  port: 8443
-  uuid: 9ee33b58-056f-403a-bca7-4949d8fd0e36
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: nlT2kAPodv-7x-1i-i1-b_v8-3nG8ME56zKShVyhRA4
-    short-id: ff68
-  servername: buketmoi.online
-  client-fingerprint: firefox
-- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
-  type: hysteria2
-  server: 201.58.184.209
-  port: 443
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  sni: de.alderfield.apruxdomain.xyz
-- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
-  type: vmess
-  server: 62.60.217.179
-  port: 7777
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
-- name: 🇮🇹 Italy | 🌐 | [BL]
-  type: vless
-  server: 13.226.247.203
-  port: 443
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  network: ws
-  tls: true
-  servername: d1u3sn9xmbr8lo.cloudfront.net
-  ws-opts:
-    path: /
-    headers:
-      Host: d1u3sn9xmbr8lo.cloudfront.net
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #227'
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #286'
-  type: ss
-  server: 23.166.88.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #55'
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 South Korea, Geumcheon-gu | [BL]
-  type: vmess
-  server: 108.165.140.241
-  port: 12235
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  network: grpc
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #242'
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #243'
   type: ss
   server: 149.88.107.47
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #282'
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #289'
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-- name: '🌀 CYBERPORTAL | White List Lite #52'
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #114'
-  type: ss
-  server: 8.209.65.214
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: '🌀 CYBERPORTAL | White List Lite #163'
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+- name: 🇱🇹 Lithuania, Šiauliai | [BL]
   type: vless
-  server: 31.77.131.6
+  server: 84.32.215.133
   port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  network: ws
+  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
+  network: grpc
   tls: true
-  servername: nl6.mmgse.dynv6.net
+  reality-opts:
+    public-key: crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs
+    short-id: 595704f74eb6
+  servername: ufw.org
   client-fingerprint: firefox
-  ws-opts:
-    path: /e7b3f2a1
-    headers:
-      Host: nl6.mmgse.dynv6.net
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #212'
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  grpc-opts:
+    grpc-service-name: UserService
+- name: 🇵🇱 Poland, Warsaw | [BL]
+  type: vless
+  server: 74.112.102.124
+  port: 8445
+  uuid: c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  network: xhttp
+  tls: true
+  servername: pl.minon.pro
+  client-fingerprint: firefox
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #221'
   type: ss
   server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 The Netherlands, Amsterdam (Amsterdam-Zuidoost) | 🌐 | [BL]
-  type: hysteria2
-  server: 185.249.154.70
-  port: 443
-  password: d5b9b669-40f8-4cbb-9920-073e63301391
-  sni: nl-hs.shelter-vpn.site
-- name: 🇬🇧 United Kingdom, Bolton | [BL]
-  type: trojan
-  server: 45.89.196.146
-  port: 443
-  password: Vv_seVKb5HuKLQn2DJdW7sCee5KJf2sv
-  network: grpc
-  servername: info.cdn-ui.info
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: trgrpc
-- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+- name: '🌀 CYBERPORTAL | White List Lite #84'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #227'
   type: ss
-  server: 62.60.217.179
-  port: 5201
-  cipher: chacha20-ietf-poly1305
-  password: BNDtU91x8eOgexH9fnkWAA==
-- name: '🌀 CYBERPORTAL | White List Lite #133'
-  type: ss
-  server: 202.50.253.72
+  server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: hysteria2
+  server: 2.26.96.162
+  port: 443
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
+  sni: nl.alderfield.apruxdomain.xyz
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #32'
   type: trojan
   server: 185.134.201.231
@@ -1713,9 +1617,15 @@ proxies:
   network: tcp
   servername: vkc9.secured-by-tenzo.sbs
   client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #213'
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
   type: ss
-  server: 202.50.253.54
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #127'
+  type: ss
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1725,19 +1635,299 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #88'
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: hysteria2
+  server: 2.26.96.162
+  port: 443
+  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
+  sni: nl.alderfield.apruxdomain.xyz
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #286'
+  type: ss
+  server: 23.166.88.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #49'
   type: vless
-  server: 216.173.71.152
-  port: 8444
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
+  server: 185.135.86.18
+  port: 8448
+  uuid: a8dffcbf-d83e-4711-8694-3a865c39704f
   network: xhttp
   tls: true
   reality-opts:
-    public-key: PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8
-    short-id: 0123456789abcdef
-  servername: www.rigassatiksme.lv
+    public-key: vhTlmSHLi7hjxkPkCAPcjRznw360gDEQzoZAXNRMGgQ
+    short-id: 0777cc615cfb5d0a
+  servername: ozon.ru
+  client-fingerprint: chrome
+- name: 🇵🇱 Poland, Warsaw (Mokotów) | [BL]
+  type: vless
+  server: 84.75.64.101
+  port: 443
+  uuid: ce519fe7-8b39-45bf-b696-329fd74870b8
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: GAuNKE8V6yFuWFJllkt-wi5d3RCe5-BxOUysu-N7h2Q
+    short-id: 17fc3b278d389caa
+  servername: 900bc9x.pl9.hopnode.icu
   client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #120'
+- name: '🌀 CYBERPORTAL | White List Lite #93'
+  type: vless
+  server: 95.129.234.95
+  port: 8443
+  uuid: 0605fed5-ce33-0067-9a93-2c72347cb649
+  network: grpc
+  tls: true
+  servername: edge06.nerpvpn.net
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: nerp-bridge
+- name: '🌀 CYBERPORTAL | White List Lite #153'
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  type: vless
+  server: 3.169.84.61
+  port: 443
+  uuid: e23dc6f2-6042-4e52-ad4d-0ee11fc92dec
+  network: xhttp
+  tls: true
+  servername: d12e8whhdr6uuh.cloudfront.net
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | TCP Pack | 🇷🇺 Россия #20'
+  type: vless
+  server: 46.254.17.58
+  port: 80
+  uuid: 7c018044-164b-4ccc-862c-2830eba34145
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇸🇪 Sweden, Stockholm | [BL]
+  type: hysteria2
+  server: 193.25.216.138
+  port: 443
+  password: 9ee33b58-056f-403a-bca7-4949d8fd0e36
+  sni: buketmoi.online
+- name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL]
+  type: trojan
+  server: 45.15.141.189
+  port: 443
+  password: JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1
+  network: grpc
+  servername: main.rf-video.shop
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: trgrpc
+- name: '🌀 CYBERPORTAL | White List Lite #78'
+  type: vless
+  server: 178.170.197.156
+  port: 443
+  uuid: 286f916f-684b-4308-8550-7f53634b6e53
+  network: ws
+  tls: true
+  servername: spetsmashlo.online
+  client-fingerprint: firefox
+  ws-opts:
+    path: /media/stream/App9iDhytmdg
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: trojan
+  server: 31.77.13.118
+  port: 443
+  password: JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1
+  network: grpc
+  servername: smotry.sream-video.shop
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 3ac4c20043
+- name: '🌀 CYBERPORTAL | White List Lite #33'
+  type: vless
+  server: 46.243.205.32
+  port: 443
+  uuid: d3aafb35-ebfa-46f8-85ed-ab8face56f96
+  network: ws
+  tls: true
+  servername: dvorkam.online
+  client-fingerprint: android
+  ws-opts:
+    path: /cart/sync/cjXHtJS716lM
+- name: '🌀 CYBERPORTAL | White List Lite #36'
+  type: vless
+  server: 109.120.152.206
+  port: 8444
+  uuid: 2eb3f0d0-c59d-441d-8a62-566ed6367005
+  network: xhttp
+  tls: true
+  servername: ru-25-lz4j.new-wave-split.site
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #7'
+  type: vless
+  server: 78.159.240.148
+  port: 2083
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  network: xhttp
+  tls: true
+  servername: warmgull.com
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #9'
+  type: vless
+  server: 141.133.181.137
+  port: 2096
+  uuid: ab88b2e0-3cfa-4625-8aa2-52b1a973d089
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: id.vk.com
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: '🌀 CYBERPORTAL | White List Lite #28'
+  type: vless
+  server: 168.113.187.173
+  port: 2096
+  uuid: ab88b2e0-3cfa-4625-8aa2-52b1a973d089
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: id.vk.com
+  client-fingerprint: safari
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: '🌀 CYBERPORTAL | White List Lite #16'
+  type: trojan
+  server: 192.144.59.17
+  port: 62110
+  password: 2614657c-32a1-47b0-80b6-da48d6186714
+  network: tcp
+  servername: 5.83.158.232
+  client-fingerprint: ios
+- name: 🇿🇦 South Africa | 🌐 [*CIDR]
+  type: vless
+  server: 185.12.127.228
+  port: 13443
+  uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: 2zSEmBB_OPLYs7s-c28sEjx7mjEZLqxKDGFhPK9RvG8
+    short-id: e427eae4
+  servername: press.stonebridge-atelier.vip
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: cas-za
+- name: '🌀 CYBERPORTAL | White List Lite #162'
+  type: vless
+  server: 185.12.127.226
+  port: 2092
+  uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: 3wdg0siHwkLdopzgN-ve5veuAC5VXU8yCaYfdcY7GCU
+    short-id: 081eb78c
+  servername: notes.copperfield-notes.uk
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: cas-jp
+- name: '🌀 CYBERPORTAL | TCP Pack | 🇵🇱 Польша #19'
+  type: vless
+  server: 84.201.173.79
+  port: 80
+  uuid: 7c018044-164b-4ccc-862c-2830eba34145
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇸🇨 Seychelles, Victoria | [BL]
+  type: trojan
+  server: 31.77.138.59
+  port: 443
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  network: grpc
+  servername: fl.global-cdn.org
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+- name: 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  type: vless
+  server: 95.85.224.86
+  port: 8445
+  uuid: c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  network: xhttp
+  tls: true
+  servername: ee.minonvpn.com
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #87'
+  type: vless
+  server: 31.128.36.160
+  port: 443
+  uuid: ae9dc139-1208-4c31-a029-855f4c0ed296
+  network: xhttp
+  tls: true
+  servername: 185s-ru.cdnpro.surf
+  client-fingerprint: ios
+- name: '🌀 CYBERPORTAL | White List Lite #135'
+  type: vless
+  server: 45.153.188.160
+  port: 443
+  uuid: ae9dc139-1208-4c31-a029-855f4c0ed296
+  network: xhttp
+  tls: true
+  servername: rsy8-ru.cdnpro.online
+  client-fingerprint: qq
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #222'
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: '🌀 CYBERPORTAL | White List Lite #158'
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🌀 CYBERPORTAL | White List Lite #10'
+  type: trojan
+  server: 192.144.59.17
+  port: 62108
+  password: 14715670-8c72-4589-b076-c7a92d24fa14
+  network: tcp
+  servername: 89.40.1.173
+  client-fingerprint: edge
+- name: '🌀 CYBERPORTAL | White List Lite #82'
+  type: vless
+  server: 217.16.31.193
+  port: 52265
+  uuid: 5788c099-b46c-470b-b984-11a31a67ac64
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: 1A6Rv3MjIbi_0B2WchTlrS2k2IkDw-UxmTuV6A6S3Ew
+  servername: www.bing.com
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '🌀 CYBERPORTAL | White List Lite #168'
+  type: vless
+  server: 160.5.219.150
+  port: 2443
+  uuid: f7b106e5-16d8-43e7-99c4-1a36f53a67dd
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: CyYVfyGKVDNDlRvXNYS_vzzT_DBOqrQllOaPXmNWMgI
+    short-id: 0cadd9592aeca56b
+  servername: m2.mincreaft.com
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #55'
   type: vless
   server: 5.23.53.44
   port: 443
@@ -1748,274 +1938,116 @@ proxies:
   client-fingerprint: random
   ws-opts:
     path: /
-    headers:
-      Host: baza221.wba-pn.ru
-- name: '🌀 CYBERPORTAL | White List Lite #154'
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 Sweden, Stockholm | [BL]
-  type: hysteria2
-  server: 177.3.209.210
-  port: 443
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  sni: se.alderfield.apruxdomain.xyz
-- name: '🌀 CYBERPORTAL | White List Lite #126'
+- name: '🌀 CYBERPORTAL | White List Lite #79'
   type: vless
-  server: 216.173.71.152
-  port: 8445
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
-  network: xhttp
+  server: 37.139.42.179
+  port: 443
+  uuid: 14185c26-c66d-450b-ac76-8718af263464
+  network: ws
   tls: true
-  reality-opts:
-    public-key: PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8
-    short-id: 0123456789abcdef
-  servername: gartner.com
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #142'
-  type: vless
-  server: 82.202.177.9
-  port: 443
-  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
-    short-id: 70c20a2f5a7d542e
-  servername: h18.smart-life.agency
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-- name: '🌀 CYBERPORTAL | TCP Pack | 🇷🇺 Россия #20'
-  type: vless
-  server: 46.254.17.58
-  port: 80
-  uuid: 7c018044-164b-4ccc-862c-2830eba34145
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
-  type: hysteria2
-  server: 201.58.184.209
-  port: 443
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  sni: de.alderfield.apruxdomain.xyz
-- name: 🇸🇪 Sweden, Stockholm | [BL]
-  type: hysteria2
-  server: 48.102.143.105
-  port: 443
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  sni: se-reserv.alderfield.apruxdomain.xyz
-- name: 🇸🇬 Singapore, Eunos | [BL]
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
+  servername: vivozim.vyvoz-musora.cc
+  client-fingerprint: edge
+  ws-opts:
+    path: /e8ws
+- name: '🌀 CYBERPORTAL | White List Lite #170'
+  type: trojan
+  server: 192.144.59.17
+  port: 62102
+  password: 1ea586d7-72f7-479f-9307-8e914f64924a
   network: tcp
-- name: 🇵🇱 Poland, Warsaw | 🌐 | [BL]
+  servername: 132.243.186.247
+  client-fingerprint: ios
+- name: '🌀 CYBERPORTAL | White List Lite #124'
   type: vless
-  server: 135.126.45.29
-  port: 443
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
+  server: 89.223.122.43
+  port: 8443
+  uuid: ae9dc139-1208-4c31-a029-855f4c0ed296
   network: xhttp
   tls: true
-  servername: hub.0000000000000.space
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #4'
+  reality-opts:
+    public-key: MG6mFNkVo2uE_134GzDPm-ZKCrz5C7vOFUaLv3TfiVA
+    short-id: 4fc4d343ed9e3141
+  servername: apiruss.shop
+  client-fingerprint: edge
+- name: 🇺🇸 United States | [*CIDR]
   type: vless
-  server: 31.77.138.120
-  port: 8443
-  uuid: cc2ab5b7-aca2-42a8-a537-f74ee7cb85e0
+  server: 195.208.95.39
+  port: 443
+  uuid: ae9dc139-1208-4c31-a029-855f4c0ed296
+  network: xhttp
+  tls: true
+  servername: ntp2-ru.cdnpro.online
+  client-fingerprint: android
+- name: '🌀 CYBERPORTAL | White List Lite #50'
+  type: vless
+  server: 136.234.36.123
+  port: 443
+  uuid: 0605fed5-ce33-0069-9a93-2c72347cb649
+  network: grpc
+  tls: true
+  servername: edge05.nerpvpn.net
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: nerp-bridge
+- name: '🌀 CYBERPORTAL | White List Lite #61'
+  type: vless
+  server: 185.151.241.227
+  port: 2090
+  uuid: ea3c32ff-8f23-4cde-b6ff-beed320fba82
   network: grpc
   tls: true
   reality-opts:
-    public-key: eYOvwQkmEKNLG4TY7hYaU1x1i7IUTH6NFPUAQMyCn0Q
-    short-id: 47fe4c839ccdcbb4
-  servername: severny-bloknot.duckdns.org
+    public-key: khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ
+    short-id: 60cfa5be
+  servername: studio.lindenmark-studio.de
   client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: cas-gb
+- name: '🌀 CYBERPORTAL | White List Lite #157'
+  type: vless
+  server: 212.115.55.88
+  port: 8443
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  network: grpc
+  tls: true
+  servername: lesnoy-cherdak.duckdns.org
+  client-fingerprint: randomized
   grpc-opts:
     grpc-service-name: vless-grpc-reality
-- name: 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL]
-  type: vless
-  server: 150.40.126.40
+- name: 🇺🇸 United States | [*CIDR] VK
+  type: trojan
+  server: 185.86.145.143
   port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  network: xhttp
-  tls: true
-  servername: res-g4wj.sagereef.org
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #167'
-  type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | TCP Pack | 🇵🇱 Польша #19'
+  password: M1FRF_yFsAxA6R6-xauzeSJW8LspRjko
+  network: tcp
+  servername: node229.overgroup.cloud
+  client-fingerprint: android
+- name: '🌀 CYBERPORTAL | White List Lite #132'
   type: vless
-  server: 84.201.173.79
-  port: 80
-  uuid: 7c018044-164b-4ccc-862c-2830eba34145
+  server: 45.133.149.220
+  port: 443
+  uuid: b9279fee-e918-44b4-928b-336afa7dbdbe
   network: grpc
+  tls: true
+  reality-opts:
+    public-key: VR6eM8drw5-r944xWYkmcs3MDCL45ghGtOQyMA-vjjo
+    short-id: 6661d6045d0849a8
+  servername: ac0b72g.nl-p1.safetunn.shop
+  client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: grpc
-- name: 🇸🇪 Sweden, Stockholm | [BL]
-  type: hysteria2
-  server: 48.102.143.105
-  port: 443
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  sni: se-reserv.alderfield.apruxdomain.xyz
+    grpc-service-name: c028848c4dfb
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #8'
   type: hysteria2
   server: 84.54.44.219
   port: 9447
   password: 6260affa-b5c5-4bf5-9968-a172032ffd5d
   sni: hy-chi.velo-vpn.org
-- name: 🇨🇭 Switzerland, Zurich | [BL]
-  type: vless
-  server: 185.223.57.113
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: raw
-  tls: true
-  reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
-  servername: db66aft.ch1.h1clayd.click
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #132'
-  type: vless
-  server: 78.159.240.148
-  port: 2083
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  network: xhttp
-  tls: true
-  servername: warmgull.com
-  client-fingerprint: firefox
-- name: 🇱🇻 Latvia, Riga | 🌐 | [BL]
-  type: vless
-  server: 135.126.45.31
-  port: 443
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
-  network: xhttp
-  tls: true
-  servername: hub2.0000000000000.space
-  client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | White List Lite #69'
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🌀 CYBERPORTAL | White List Lite #35'
-  type: vless
-  server: 82.202.181.11
-  port: 443
-  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
-    short-id: 70c20a2f5a7d542e
-  servername: h23.smart-life.agency
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #222'
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇳🇱 The Netherlands, Rotterdam | [BL]
+- name: 🇺🇸 United States, Los Angeles | [BL]
   type: hysteria2
-  server: 138.16.143.47
+  server: img.chesslore.wiki
   port: 443
-  password: 63c1fb21-3462-4c4a-ab3c-27bbe5c0ea6b
-  sni: ne13847.cdn-video.pro
-- name: 🇱🇻 Latvia, Riga | 🌐 | [BL]
-  type: vless
-  server: 93.189.228.21
-  port: 443
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
-  network: xhttp
-  tls: true
-  servername: hub3.0000000000000.space
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White List Lite #75'
-  type: vless
-  server: 109.120.152.206
-  port: 8444
-  uuid: 2eb3f0d0-c59d-441d-8a62-566ed6367005
-  network: xhttp
-  tls: true
-  servername: ru-25-lz4j.new-wave-split.site
-  client-fingerprint: firefox
-- name: 🇫🇮 Finland, Helsinki | [BL]
-  type: vless
-  server: 185.223.57.105
-  port: 443
-  uuid: f83188ee-b78d-4a79-8345-692832b9dfc9
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: yM5yO804CFi1ESIG56c5gJoGTBowfmoQEM_jZ1OzlDI
-    short-id: b74274144af87fec
-  servername: 07ea0931.fi16.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
-  type: trojan
-  server: 194.58.42.76
-  port: 443
-  password: fBANFaLF2rjJt8kRH3es6oxL8F9zYdsA
-  network: grpc
-  servername: main.ai-prom.cloud
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: trgrpc
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] Beeline
-  type: vless
-  server: 66.90.93.76
-  port: 443
-  uuid: cbe70612-893d-4cfb-b002-39068ea0d991
-  network: xhttp
-  tls: true
-  servername: cbe70612.ferrin.uk
-  client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands | [*CIDR] Beeline
-  type: vless
-  server: 66.90.93.76
-  port: 443
-  uuid: b8b1708f-e323-4d82-ba34-98aa75e0b784
-  network: xhttp
-  tls: true
-  servername: b8b1708f.ferrin.uk
-  client-fingerprint: android
-- name: 🌐 Anycast-IP | 🇳🇱 [*CIDR] Beeline
-  type: vless
-  server: 66.90.93.76
-  port: 443
-  uuid: 11452268-24a0-4278-9595-70afb514093e
-  network: xhttp
-  tls: true
-  servername: 11452268.ferrin.uk
-  client-fingerprint: android
-- name: '🌀 CYBERPORTAL | White List Lite #19'
-  type: vless
-  server: 88.218.94.238
-  port: 8443
-  uuid: 524d7779-867a-426a-af78-cb282ef48573
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: 22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo
-  servername: files.woodjoint.wiki
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: cdnsyncv2
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  sni: img.chesslore.wiki
 - name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
   type: vmess
   server: news.zoom.us
@@ -2028,8 +2060,6 @@ proxies:
   servername: matrix.phonicsindia.mobi
   ws-opts:
     path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
 - name: 🇺🇸 United States, St Louis (Downtown) | [BL]
   type: vmess
   server: chatgpt.com
@@ -2039,11 +2069,50 @@ proxies:
   cipher: auto
   network: ws
   tls: true
+  servername: v2ray1.dozapp.xyz
   ws-opts:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🇨🇦 Canada, Vancouver | [BL]
+- name: '🌀 CYBERPORTAL | White List Lite #148'
+  type: vless
+  server: 136.234.20.133
+  port: 443
+  uuid: ce519fe7-8b39-45bf-b696-329fd74870b8
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0
+    short-id: cf7f0ad2e222f3f7
+  servername: 18571ex.us14.hopnode.icu
+  client-fingerprint: safari
+- name: '🌀 CYBERPORTAL | White List Lite #145'
+  type: vless
+  server: 109.122.201.190
+  port: 8449
+  uuid: a8dffcbf-d83e-4711-8694-3a865c39704f
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: _nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI
+    short-id: 6b8336509ed43442
+  servername: ok.ru
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: s04dbffe7
+- name: '🌀 CYBERPORTAL | White List Lite #39'
+  type: vless
+  server: 109.122.201.190
+  port: 8448
+  uuid: a8dffcbf-d83e-4711-8694-3a865c39704f
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: _nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI
+    short-id: 6b8336509ed43442
+  servername: ok.ru
+  client-fingerprint: firefox
+- name: 🌐 Anycast-IP | 🇨🇦 | [BL]
   type: vmess
   server: avgobeat.org
   port: 443
@@ -2052,23 +2121,38 @@ proxies:
   cipher: auto
   network: ws
   tls: true
+  servername: avgobeat.org
   ws-opts:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
+- name: 🇺🇸 United States, Hillsboro | [BL]
   type: vmess
-  server: cf.0sm.com
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: us032011.westmgreen.com
+  port: 443
+  uuid: fea1f256-c901-4328-b3d2-f8dc74a3d65e
   alterId: 0
   cipher: auto
   network: ws
+  tls: true
+  servername: us032011.westmgreen.com
   ws-opts:
-    path: /ws
+    path: /wes
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | [BL]
+      Host: US032011.westmgreen.com
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  type: vless
+  server: oracle.585456.xyz
+  port: 443
+  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  network: ws
+  tls: true
+  servername: oracle.585456.xyz
+  ws-opts:
+    path: /oracle-ws
+    headers:
+      Host: oracle.585456.xyz
+- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   type: vmess
   server: cf.0sm.com
   port: 443
@@ -2096,7 +2180,31 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | [BL]
+- name: 🇫🇷 France, Gravelines | [BL]
+  type: vless
+  server: kfz.enzonic.dev
+  port: 443
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  network: ws
+  tls: true
+  servername: kfz.enzonic.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: kfz.enzonic.dev
+- name: 🇫🇷 France, Paris | [BL]
+  type: vless
+  server: upload.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  network: ws
+  tls: true
+  servername: upload.plumstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+- name: 🇺🇸 United States, Chicago | 🌐 | [BL]
   type: vmess
   server: cf.877771.xyz
   port: 443
@@ -2107,32 +2215,58 @@ proxies:
   tls: true
   servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+- name: 🇫🇷 France, Paris | [BL]
   type: vless
-  server: cloudzy.tvbs747.eu.cc
+  server: ec5a2bg.es2.hopnode.icu
   port: 443
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-  network: ws
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: grpc
   tls: true
-  servername: cloudzy.tvbs747.eu.cc
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  servername: ec5a2bg.es2.hopnode.icu
   client-fingerprint: chrome
-  ws-opts:
-    path: /vless
-- name: 🇫🇷 France, Paris | 🌐 | [BL]
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+- name: 🇫🇷 France, Paris | [BL]
   type: vless
-  server: presstv.com
+  server: b99f90x.es2.hopnode.icu
   port: 443
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  network: ws
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: xhttp
   tls: true
-  servername: d3cpw53jfl2hkb.cloudfront.net
+  reality-opts:
+    public-key: tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ
+    short-id: dcbb9788acdda38b
+  servername: b99f90x.es2.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  servername: support.zoom.us
   ws-opts:
     path: /
     headers:
-      Host: d3cpw53jfl2hkb.cloudfront.net
+      Host: sg2.encryzon.com
+- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  type: vless
+  server: ba59b8x.nl9.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+    short-id: 316b961d2852d759
+  servername: ba59b8x.nl9.hopnode.icu
+  client-fingerprint: firefox
 - name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
   type: vless
   server: www.zoom.us
@@ -2141,46 +2275,63 @@ proxies:
   network: ws
   tls: true
   servername: matrix.phonicsindia.mobi
-  client-fingerprint: firefox
   ws-opts:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #334'
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
   type: vless
-  server: aaa.02o.ccwu.cc
+  server: 85d9e9g.pl17.hopnode.icu
   port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  network: grpc
   tls: true
-  servername: aaa.02o.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇱🇰 Sri Lanka, Battaramulla | [BL]
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
-  network: ws
-  ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
-    headers:
-      Host: lk-free.crazyhearthacker.store
-- name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  type: vless
-  server: hub3.0000000000000.space
-  port: 443
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
-  network: xhttp
-  tls: true
-  servername: hub3.0000000000000.space
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
   client-fingerprint: firefox
-- name: 🇳🇱 The Netherlands, Amsterdam (Amsterdam-Zuidoost) | 🌐 | [BL]
-  type: hysteria2
-  server: nl-hs.shelter-vpn.site
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
+- name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  type: vless
+  server: 878a3bx.pl17.hopnode.icu
   port: 443
-  password: d5b9b669-40f8-4cbb-9920-073e63301391
-  sni: nl-hs.shelter-vpn.site
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: _NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U
+    short-id: 5f848932f8ec5dcd
+  servername: 878a3bx.pl17.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇱🇹 Lithuania, Šiauliai | [BL]
+  type: vless
+  server: lt.happy-cozy.com
+  port: 443
+  uuid: aeb891b8-defc-4148-5355-b078eefc9a58
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs
+    short-id: 595704f74eb6
+  servername: ufw.org
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: UserService
+- name: 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  type: hysteria2
+  server: 95.85.224.86
+  port: 443
+  password: c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  sni: ee.minonvpn.com
+- name: 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
   type: vless
   server: demsnp.welnax.ir
   port: 2087
@@ -2189,34 +2340,7 @@ proxies:
   tls: true
   servername: demsnp.welnax.ir
   client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: 31824124-1c4b-fa74-1498-d265bc34eb18
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: 6e19662f-5f17-187a-5675-3d09fd6e2d21
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: firefox
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+- name: 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
   type: vless
   server: demsnp.welnax.ir
   port: 2087
@@ -2224,68 +2348,6 @@ proxies:
   network: xhttp
   tls: true
   servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Atlanta | [BL]
-  type: vless
-  server: res.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  network: ws
-  tls: true
-  servername: res.plumstatic.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: 1.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: 1.02o.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: qqqqqqq.33-02.kdns.fr
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  network: httpupgrade
-  tls: true
-  servername: qqqqqqq.33-02.kdns.fr
-  client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
-  server: e60833x.nl7.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: qq
-- name: 🇺🇸 United States, Orem | [BL]
-  type: vless
-  server: 8bdc5dx.nl16.safetunn.shop
-  port: 443
-  uuid: 618f55cd-951d-411e-aa0f-ef8adc64930b
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: 9Hc-7-f5j7W0w9cCYMKHgi-TT4JznLvdx29YAIF2gyQ
-    short-id: c09e54291f7a8493
-  servername: 8bdc5dx.nl16.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: 0.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: 0.02o.ccwu.cc
   client-fingerprint: chrome
 - name: 🇳🇱 The Netherlands, Amsterdam | [BL]
   type: vless
@@ -2300,6 +2362,39 @@ proxies:
   servername: 15b171g.nl7.h1clayd.click
   grpc-opts:
     grpc-service-name: 5b79e8a94241
+- name: 🇺🇸 United States, Atlanta | [BL]
+  type: vless
+  server: res.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  network: ws
+  tls: true
+  servername: res.plumstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+- name: 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  type: vless
+  server: ee.minonvpn.com
+  port: 8445
+  uuid: c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  network: xhttp
+  tls: true
+  servername: ee.minonvpn.com
+  client-fingerprint: firefox
+- name: 🇺🇸 United States, Los Angeles | [BL]
+  type: vless
+  server: ws.liuzedong.ltd
+  port: 443
+  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  network: ws
+  tls: true
+  servername: ws.liuzedong.ltd
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.liuzedong.ltd
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
   server: 3.02o.ccwu.cc
@@ -2308,14 +2403,112 @@ proxies:
   network: xhttp
   tls: true
   servername: 3.02o.ccwu.cc
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: vless
+  server: 717252g.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: vless
+  server: e60833x.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
+    short-id: 2d2598d60447a967
+  servername: e60833x.nl7.h1clayd.click
+  client-fingerprint: qq
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
-  server: 2.02o.ccwu.cc
+  server: qqqqqqq.33-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: httpupgrade
+  tls: true
+  servername: qqqqqqq.33-02.kdns.fr
+  client-fingerprint: chrome
+- name: 🇹🇷 Turkey, Ümraniye | [BL]
+  type: vless
+  server: 9aea33x.de28.hopnode.icu
+  port: 443
+  uuid: ce519fe7-8b39-45bf-b696-329fd74870b8
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: dli9NbbA_3V6fbY8JL1QvO36mVYFWd5gME6tjkjVlio
+    short-id: 4d88c02887f82b1f
+  servername: 9aea33x.de28.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇺🇸 United States, Secaucus | [BL]
+  type: vless
+  server: d.044444444.xyz
   port: 443
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   network: xhttp
   tls: true
-  servername: 2.02o.ccwu.cc
+  servername: d.044444444.xyz
+  client-fingerprint: chrome
+- name: 🇺🇸 United States, Secaucus | [BL]
+  type: vless
+  server: ddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  network: xhttp
+  tls: true
+  servername: ddd.044444444.xyz
+  client-fingerprint: chrome
+- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  type: vless
+  server: fc82dfx.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+- name: 🇺🇸 United States | 🌐 | [BL]
+  type: vless
+  server: xray-tj9bhg0s-lunar-comet-5.cloady.io
+  port: 443
+  uuid: dffeb1aa-effb-7762-1c8c-9ee78aabd300
+  network: ws
+  tls: true
+  servername: xray-tj9bhg0s-lunar-comet-5.cloady.io
+  client-fingerprint: chrome
+  ws-opts:
+    path: /8653bb28b8202a7f
+    headers:
+      Host: xray-tj9bhg0s-lunar-comet-5.cloady.io
+- name: 🇺🇸 United States, Secaucus | [BL]
+  type: vless
+  server: ddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  network: xhttp
+  tls: true
+  servername: ddddd.044444444.xyz
+  client-fingerprint: chrome
+- name: 🇺🇸 United States, Secaucus | [BL]
+  type: vless
+  server: ddddddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  network: xhttp
+  tls: true
+  servername: ddddddddd.044444444.xyz
   client-fingerprint: chrome
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
@@ -2333,129 +2526,32 @@ proxies:
     grpc-service-name: 27275890f08a
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
-  server: a.02o.ccwu.cc
+  server: aaaaa.02o.ccwu.cc
   port: 443
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   network: xhttp
   tls: true
-  servername: a.02o.ccwu.cc
+  servername: aaaaa.02o.ccwu.cc
   client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
+- name: 🇺🇸 United States, Orem | [BL]
   type: vless
-  server: 3.66-02.kdns.fr
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  network: httpupgrade
+  server: nl3-g6k.wcloud.su
+  port: 3019
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
+  network: grpc
   tls: true
-  servername: 3.66-02.kdns.fr
-  client-fingerprint: chrome
+  servername: nl3-g6k.wcloud.su
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
-  server: d.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: d.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: dd.044444444.xyz
+  server: 2.02o.ccwu.cc
   port: 443
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   network: xhttp
   tls: true
-  servername: dd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: dddd.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: dddd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ddddd.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ddddd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ddd.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ddd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ddddddddd.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ddddddddd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: dddddd.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: dddddd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ddddddd.044444444.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ddddddd.044444444.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: f.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: f.02o.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ee.oooo-2.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ee.oooo-2.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: fffffffff.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: fffffffff.02o.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ffffffff.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ffffffff.02o.ccwu.cc
+  servername: 2.02o.ccwu.cc
   client-fingerprint: chrome
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
@@ -2468,30 +2564,12 @@ proxies:
   client-fingerprint: chrome
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
-  server: ttttt.000000500.xyz
+  server: bb.1x7.ccwu.cc
   port: 443
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   network: xhttp
   tls: true
-  servername: ttttt.000000500.xyz
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: eeeeeeee.oooo-2.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: eeeeeeee.oooo-2.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: www.000000500.xyz
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: www.000000500.xyz
+  servername: bb.1x7.ccwu.cc
   client-fingerprint: chrome
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
@@ -2504,40 +2582,12 @@ proxies:
   client-fingerprint: chrome
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
-  server: bbbbbbbb.1x7.ccwu.cc
+  server: ffff.02o.ccwu.cc
   port: 443
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   network: xhttp
   tls: true
-  servername: bbbbbbbb.1x7.ccwu.cc
-  client-fingerprint: android
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: qqqq.3hi.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: qqqq.3hi.ccwu.cc
-  client-fingerprint: chrome
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: xxxx.bb9.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: xxxx.bb9.ccwu.cc
-  client-fingerprint: android
-- name: 🇺🇸 United States, Secaucus | [BL]
-  type: vless
-  server: ffffff.02o.ccwu.cc
-  port: 443
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  network: xhttp
-  tls: true
-  servername: ffffff.02o.ccwu.cc
-  client-fingerprint: chrome
+  servername: ffff.02o.ccwu.cc
 - name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
   server: xxxxx.bb9.ccwu.cc
@@ -2547,79 +2597,40 @@ proxies:
   tls: true
   servername: xxxxx.bb9.ccwu.cc
   client-fingerprint: chrome
-- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [BL]
+- name: 🇺🇸 United States, Secaucus | [BL]
   type: vless
-  server: www.speedtest.net
+  server: ee.oooo-2.ccwu.cc
   port: 443
-  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
-  network: ws
-  tls: true
-  servername: wallweb5.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb5.pages.dev
-- name: 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [BL]
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: ec23f217-23a1-4f62-b98d-ba56070de89c
-  network: ws
-  tls: true
-  servername: wallweb4.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb4.pages.dev
-- name: 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 🇸🇪 | [BL]
-  type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  tls: true
-  servername: vp18.1145678.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: vp18.1145678.xyz
-- name: 🇫🇮 Finland, Helsinki | [BL]
-  type: vless
-  server: hub.0000000000000.space
-  port: 443
-  uuid: 87d52d1d-8d0c-431b-9f48-822752d0c5a5
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   network: xhttp
   tls: true
-  servername: hub.0000000000000.space
-  client-fingerprint: firefox
-- name: 🇫🇷 France, Paris | 🌐 | [BL]
+  servername: ee.oooo-2.ccwu.cc
+  client-fingerprint: chrome
+- name: 🌐 Anycast-IP | 🇨🇦 🇳🇱 | [BL]
   type: vless
-  server: proxy999.alwaysdata.net
+  server: crazy.nursatkurylys.kz
   port: 443
-  uuid: 5efabea4-f6d4-91fd-b8f0-17e004c89c60
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
   network: ws
   tls: true
-  servername: proxy999.alwaysdata.net
+  servername: crazy.nursatkurylys.kz
   client-fingerprint: chrome
   ws-opts:
-    path: /node/5efabea4
+    path: /api/v4/f9853951e81cad0a
     headers:
-      Host: proxy999.alwaysdata.net
-- name: 🇩🇪 Германия
+      Host: crazy.nursatkurylys.kz
+- name: 🇺🇸 США
   type: vless
-  server: de4.cdn-assets-pro.com
+  server: us.cdn-assets-pro.com
   port: 443
   uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
   network: tcp
   tls: true
   reality-opts:
-    public-key: XkcX5Nnpf-roiEcp83bUeBmlu-srHcO40dnLJUdUZng
-    short-id: 7aee6eb780142ff6
+    public-key: 9oaLzhi64mtzrCGTpkTgyFLlZdLe1zxlC9LpMlaY03k
+    short-id: 62c70353ed4e83a0
   flow: xtls-rprx-vision
-  servername: de4.cdn-assets-pro.com
+  servername: us.cdn-assets-pro.com
   client-fingerprint: firefox
 - name: 🇳🇱 Нидерланды
   type: vless
@@ -2634,6 +2645,28 @@ proxies:
   flow: xtls-rprx-vision
   servername: nl4.cdn-assets-pro.com
   client-fingerprint: firefox
+- name: 🇺🇸 United States | [*CIDR]
+  type: vless
+  server: ntp2-ru.cdnpro.online
+  port: 443
+  uuid: ae9dc139-1208-4c31-a029-855f4c0ed296
+  network: xhttp
+  tls: true
+  servername: ntp2-ru.cdnpro.online
+  client-fingerprint: chrome
+- name: 🇩🇪 Германия
+  type: vless
+  server: de4.cdn-assets-pro.com
+  port: 443
+  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: XkcX5Nnpf-roiEcp83bUeBmlu-srHcO40dnLJUdUZng
+    short-id: 7aee6eb780142ff6
+  flow: xtls-rprx-vision
+  servername: de4.cdn-assets-pro.com
+  client-fingerprint: firefox
 - name: 🇫🇷 Франция
   type: vless
   server: fr.cdn-assets-pro.com
@@ -2646,32 +2679,6 @@ proxies:
     short-id: d83b9d74bbda4d55
   flow: xtls-rprx-vision
   servername: fr.cdn-assets-pro.com
-  client-fingerprint: firefox
-- name: 🇺🇸 США
-  type: vless
-  server: us.cdn-assets-pro.com
-  port: 443
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: 9oaLzhi64mtzrCGTpkTgyFLlZdLe1zxlC9LpMlaY03k
-    short-id: 62c70353ed4e83a0
-  flow: xtls-rprx-vision
-  servername: us.cdn-assets-pro.com
-  client-fingerprint: firefox
-- name: 🇷🇺 Россия
-  type: vless
-  server: ru.cdn-assets-pro.com
-  port: 443
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: N6RiU4XHQl31HeKmBNOFDypgfDqqshGa7zxfqe72hjk
-    short-id: e42075de64c24511
-  flow: xtls-rprx-vision
-  servername: ru.cdn-assets-pro.com
   client-fingerprint: firefox
 - name: 🇸🇪 Швеция
   type: vless
@@ -2686,61 +2693,6 @@ proxies:
   flow: xtls-rprx-vision
   servername: se.cdn-assets-pro.com
   client-fingerprint: firefox
-- name: 🇬🇧 Великобритания
-  type: vless
-  server: gb.cdn-assets-pro.com
-  port: 443
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: DoMh2CkfmWFo0t0lf1HOuZqW6VydIfI-I3mRrdjwSTU
-    short-id: fe682ad6e8765611
-  flow: xtls-rprx-vision
-  servername: gb.cdn-assets-pro.com
-  client-fingerprint: firefox
-- name: 🇳🇱 LTE Нидерланды
-  type: vless
-  server: lte-nl.cdn-assets-pro.com
-  port: 443
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: N6RiU4XHQl31HeKmBNOFDypgfDqqshGa7zxfqe72hjk
-    short-id: e42075de64c24511
-  servername: cdn.byteark.com
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ns
-- name: 🇩🇪 LTE Германия
-  type: vless
-  server: lte-de.cdn-assets-pro.com
-  port: 4443
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: bN5Pm3Aze47gy7aAkTp8E8Xwq9HgwBBbwIT_suEn2zg
-    short-id: de2951818461abcd
-  servername: id.pervye.ru
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ns
-- name: 🇸🇪 LTE Швеция
-  type: vless
-  server: lte-se-primary.cdn-assets-pro.com
-  port: 443
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: N6RiU4XHQl31HeKmBNOFDypgfDqqshGa7zxfqe72hjk
-    short-id: e42075de64c24511
-  servername: id.pervye.ru
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ns
 - name: 🇳🇱 Нидерланды · 🧲 Торренты
   type: vless
   server: nl.cdn-assets-pro.com
@@ -2754,20 +2706,6 @@ proxies:
   flow: xtls-rprx-vision
   servername: nl.cdn-assets-pro.com
   client-fingerprint: firefox
-- name: 🇷🇺 LTE Россия
-  type: vless
-  server: lte-ru.cdn-assets-pro.com
-  port: 4444
-  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: Rb4vgAdvP8Eg59fAl07OpCQxD9-hec_8fWmuqB5KmVk
-    short-id: 808e88c0591324d2
-  servername: id.pervye.ru
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ns
 - name: 🇩🇪 Германия · 🧲 Торренты
   type: vless
   server: de.cdn-assets-pro.com
@@ -2781,6 +2719,46 @@ proxies:
   flow: xtls-rprx-vision
   servername: de.cdn-assets-pro.com
   client-fingerprint: firefox
+- name: 🇷🇺 Россия
+  type: vless
+  server: ru.cdn-assets-pro.com
+  port: 443
+  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: N6RiU4XHQl31HeKmBNOFDypgfDqqshGa7zxfqe72hjk
+    short-id: e42075de64c24511
+  flow: xtls-rprx-vision
+  servername: ru.cdn-assets-pro.com
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #36'
+  type: trojan
+  server: static.24ip.me
+  port: 443
+  password: 2LveMLnhVdVZGxMknLo46bpC3JVKq47N
+  network: tcp
+  servername: static.24ip.me
+  client-fingerprint: firefox
+- name: 🇬🇧 Великобритания
+  type: vless
+  server: gb.cdn-assets-pro.com
+  port: 443
+  uuid: d7feaa8d-ee17-4e0b-b1c2-38ed432024ca
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: DoMh2CkfmWFo0t0lf1HOuZqW6VydIfI-I3mRrdjwSTU
+    short-id: fe682ad6e8765611
+  flow: xtls-rprx-vision
+  servername: gb.cdn-assets-pro.com
+  client-fingerprint: firefox
+- name: 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  type: hysteria2
+  server: ee.minonvpn.com
+  port: 443
+  password: c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  sni: ee.minonvpn.com
 - name: 🇯🇵 Япония
   type: vless
   server: jp.cdn-assets-pro.com
@@ -2794,26 +2772,66 @@ proxies:
   flow: xtls-rprx-vision
   servername: jp.cdn-assets-pro.com
   client-fingerprint: firefox
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #36'
-  type: trojan
-  server: static.24ip.me
-  port: 443
-  password: 2LveMLnhVdVZGxMknLo46bpC3JVKq47N
-  network: tcp
-  servername: static.24ip.me
-  client-fingerprint: firefox
-- name: 🇨🇭 Switzerland, Zurich | [BL]
+- name: '🌀 CYBERPORTAL | White List Lite #163'
   type: vless
-  server: e3b2d8x.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: cdn2.misagh.my.id
+  port: 2087
+  uuid: 0da4d54c-89b4-4566-b564-dcf5e5d60777
+  network: ws
+  tls: true
+  servername: cdn2.misagh.my.id
+  ws-opts:
+    path: /ws
+    headers:
+      Host: cdn2.misagh.my.id
+- name: '🌀 CYBERPORTAL | White List Lite #161'
+  type: vless
+  server: de-fra-01.theunknows.com
+  port: 8448
+  uuid: a8dffcbf-d83e-4711-8694-3a865c39704f
   network: xhttp
   tls: true
   reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
-  servername: e3b2d8x.ch1.h1clayd.click
+    public-key: VE4MNOWPuhfRqzljS_ovruvIh8-jZctUhXXHt9uSUHg
+    short-id: 1adfda90c7f2ee58
+  servername: static.theunknows.com
+  client-fingerprint: chrome
+- name: '🌀 CYBERPORTAL | White List Lite #138'
+  type: vless
+  server: z.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: z.66-02.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #130'
+  type: vless
+  server: zzzzzzzz.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: zzzzzzzz.66-02.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #167'
+  type: vless
+  server: se.moodweb.top
+  port: 443
+  uuid: c89d44e6-a870-4d43-bffe-8813999c6408
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: BGidL-XmC2KkfcZti7Yj2v7UTSJjkKEbVT1EnmtIPlQ
+    short-id: 84d5e248cb91dca0
+  servername: se.moodweb.top
   client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ws
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #20'
   type: trojan
   server: msl-fl-100.marshonet.store
@@ -2824,332 +2842,442 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: trgrpc
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #215'
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: '🌀 CYBERPORTAL | White List Lite #174'
+  type: vless
+  server: faunabali.cc
+  port: 4443
+  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: 22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo
+  servername: faunabali.cc
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #118'
+  type: vless
+  server: status.kwaratskhelia.top
+  port: 4443
+  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: 22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo
+  servername: status.kwaratskhelia.top
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #139'
+  type: vless
+  server: ru1.olympicvpn.online
+  port: 8444
+  uuid: 8bbd1025-182e-4aa5-a745-6b8911ed4394
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: gI0l4S9nB4ufHHzHGCp42TT-ZovsyphQ2U4ewZeO7Fw
+    short-id: '55590104'
+  servername: ru1.olympicvpn.online
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '🌀 CYBERPORTAL | White List Lite #190'
+  type: vless
+  server: qq.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: qq.66-02.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #143'
+  type: vless
+  server: rsy8-ru.cdnpro.online
+  port: 443
+  uuid: ae9dc139-1208-4c31-a029-855f4c0ed296
+  network: xhttp
+  tls: true
+  servername: rsy8-ru.cdnpro.online
+  client-fingerprint: ios
+- name: '🌀 CYBERPORTAL | White List Lite #128'
+  type: vless
+  server: s.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: s.55-p1.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #182'
+  type: vless
+  server: d065dex.nl6.hopnode.icu
+  port: 443
+  uuid: ed32022f-37da-4e8c-9d91-9df26fd36843
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: aNLyZk3Mo7N8ZHxtLO88lRXHbXhWED5m6lwXfaADjTI
+    short-id: 1212565c5f957998
+  servername: d065dex.nl6.hopnode.icu
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | White List Lite #90'
+  type: vless
+  server: zzz.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: zzz.55-p1.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #51'
+  type: vless
+  server: a.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: a.66-02.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #140'
+  type: vless
+  server: aaaaaaa.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: grpc
+  tls: true
+  servername: aaaaaaa.66-02.kdns.fr
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🌀 CYBERPORTAL | White List Lite #104'
+  type: vless
+  server: orbit.gaznw.my
+  port: 443
+  uuid: 5788c099-b46c-470b-b984-11a31a67ac64
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: uq4dRrdBLHDk5f003NHFb9i4jPjficp_DxzS_60xzlc
+    short-id: b50a9d1c01519af4
+  servername: orbit.gaznw.my
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: grpc
 - name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #293'
   type: ss
   server: news.bushyjenz.cyou
   port: 42878
   cipher: chacha20-ietf-poly1305
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-- name: '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #40'
-  type: trojan
-  server: de01.node.qixi.best
-  port: 443
-  password: 7e9facb8-b5e1-4a00-8295-2bf6e2e60a70
-  network: ws
-  servername: de01.node.qixi.best
-  client-fingerprint: firefox
-  ws-opts:
-    path: /download
 proxy-groups:
 - name: VPN-UNIFIER
   type: url-test
   proxies:
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #343'
-  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [BL]
-  - 🌐 Anycast-IP | 🇺🇸 | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #244'
-  - '🌀 CYBERPORTAL | White List Lite #102'
-  - '🌀 CYBERPORTAL | TCP Pack #14'
-  - 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 | [BL]
-  - 🌐 Anycast-IP | 🇬🇧 🇷🇺 | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇸🇪 | [BL]
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #22'
+  - '🌀 CYBERPORTAL | White List Lite #134'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #322'
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #343'
+  - '🌀 CYBERPORTAL | White List Lite #45'
+  - '🌀 CYBERPORTAL | White List Lite #75'
+  - '🌀 CYBERPORTAL | White List Lite #105'
+  - '🌀 CYBERPORTAL | White List Lite #164'
   - '🌀 CYBERPORTAL | TCP Pack | 🇫🇮 Финляндия #11'
+  - '🌀 CYBERPORTAL | White List Lite #34'
+  - '🌀 CYBERPORTAL | White List Lite #166'
+  - '🌀 CYBERPORTAL | TCP Pack #14'
+  - 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
+  - 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇬🇧 🇷🇺 | [BL]
+  - 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
+  - 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
+  - 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL]
   - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
-  - 🇺🇸 United States, Chicago | [BL]
   - 🇺🇸 United States, Chicago | [BL]
   - 🇺🇸 United States, Chicago | 🌐 | [BL]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
-  - 🇺🇸 United States, St Louis (Downtown) | [BL]
-  - 🇺🇸 United States, St Louis (Downtown) | [BL]
-  - 🇺🇸 United States, St Louis (Downtown) | [BL]
-  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]
   - 🇺🇸 United States, St Louis (Downtown) | [BL]
   - 🇺🇸 United States, St Louis (Downtown) | [BL]
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  - 🇨🇦 Canada, Toronto | [BL]
   - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
-  - 104.21.50.146:2087
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇨🇦 Canada, Vancouver | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #334'
-  - 🇺🇸 United States, Chicago | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #339'
-  - 🇺🇸 United States, Chicago | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
   - 🇺🇸 United States, St Louis (Downtown) | [BL]
   - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
   - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   - 🇺🇸 United States, Chicago | [BL]
-  - 🇺🇸 United States, Chicago | [BL]
-  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
   - 🇺🇸 United States, Chicago | 🌐 | [BL]
   - 🇺🇸 United States, St Louis (Downtown) | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | [BL]
-  - 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #216'
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #320'
-  - 🌐 Anycast-IP | 🇺🇸 | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #249'
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
   - 🇺🇸 United States, Chicago | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #6'
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - 🇯🇵 Japan, Inzai (Otsuka) | [BL]
+  - 🇺🇸 United States, Chicago | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - 🇩🇪 Germany, Falkenstein | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #244'
+  - 🇺🇸 United States, St Louis (Downtown) | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #216'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #249'
+  - 🌐 Anycast-IP | 🇯🇵 🇿🇿 | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #64'
+  - 🇺🇸 United States, Secaucus | [BL]
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #307'
-  - '🌀 CYBERPORTAL | White List Lite #157'
+  - '🌀 CYBERPORTAL | White List Lite #160'
+  - 🇺🇸 United States, Los Angeles | [BL]
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #232'
-  - 🇺🇸 United States, Santa Clara | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #30'
+  - 🇺🇸 United States | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #22'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #300'
+  - '🌀 CYBERPORTAL | White List Lite #42'
+  - 15.204.246.107:8888
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #304'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #325'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
-  - '🌀 CYBERPORTAL | White List Lite #53'
-  - '🌀 CYBERPORTAL | White List Lite #81'
-  - '🌀 CYBERPORTAL | White List Lite #99'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #279'
-  - 185.230.230.18:19999
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #306'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #321'
-  - 15.204.246.132:7307
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #323'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #325'
+  - '🌀 CYBERPORTAL | White List Lite #2'
+  - '🌀 CYBERPORTAL | White List Lite #31'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #279'
+  - 185.230.230.18:19999
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #302'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #324'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #326'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #332'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #335'
+  - 15.204.246.132:7307
+  - '🌀 CYBERPORTAL | White List Lite #38'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #359'
-  - '🌀 CYBERPORTAL | White List Lite #18'
-  - '🌀 CYBERPORTAL | White List Lite #51'
-  - '🌀 CYBERPORTAL | White List Lite #182'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #302'
+  - '🌀 CYBERPORTAL | White List Lite #108'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #230'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #331'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #341'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #363'
   - 193.151.163.18:19999
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #315'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #310'
-  - 193.151.160.9:19999
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #314'
-  - 193.151.160.18:19999
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #319'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #331'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #237'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #341'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #231'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #316'
-  - 🇺🇸 United States, New York | [BL]
-  - 15.204.246.107:8888
+  - 193.151.160.18:19999
+  - 193.151.160.9:19999
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #310'
+  - 🇺🇸 United States, Chicago | [BL]
+  - 🇺🇸 United States, Northbrook | [BL]
+  - 🌐 Anycast-IP | 🇺🇸 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #314'
+  - '🌀 CYBERPORTAL | White List Lite #56'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #297'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #237'
-  - '🌀 CYBERPORTAL | White List Lite #140'
+  - 🇺🇸 United States, New York | [BL]
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #333'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #340'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #347'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #349'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #361'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #362'
-  - '🌀 CYBERPORTAL | White List Lite #64'
-  - '🌀 CYBERPORTAL | White List Lite #44'
-  - '🌀 CYBERPORTAL | White List Lite #46'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #336'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #340'
-  - '🌀 CYBERPORTAL | White List Lite #45'
-  - '🌀 CYBERPORTAL | White List Lite #110'
-  - '🌀 CYBERPORTAL | White List Lite #186'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #319'
-  - '🌀 CYBERPORTAL | White List Lite #118'
-  - 185.176.206.9:19999
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #226'
-  - '🌀 CYBERPORTAL | White List Lite #169'
-  - '🌀 CYBERPORTAL | White List Lite #147'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #225'
-  - '🌀 CYBERPORTAL | White List Lite #97'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #273'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #288'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #338'
-  - '🌀 CYBERPORTAL | White List Lite #85'
-  - 🇬🇧 United Kingdom, Fareham | [BL]
-  - 🇫🇷 France, Paris | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #124'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #220'
-  - '🌀 CYBERPORTAL | White List Lite #90'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #223'
-  - '🌀 CYBERPORTAL | White List Lite #111'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #218'
-  - '🌀 CYBERPORTAL | White List Lite #71'
-  - '🌀 CYBERPORTAL | White List Lite #101'
-  - '🌀 CYBERPORTAL | White List Lite #21'
-  - '🌀 CYBERPORTAL | White List Lite #1'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #219'
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #290'
-  - '🌀 CYBERPORTAL | White List Lite #10'
-  - 🇨🇿 Czechia, Prague | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #287'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #327'
-  - '🌀 CYBERPORTAL | White List Lite #105'
-  - '🌀 CYBERPORTAL | White List Lite #109'
-  - '🌀 CYBERPORTAL | White List Lite #166'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #285'
-  - '🌀 CYBERPORTAL | White List Lite #9'
-  - '🌀 CYBERPORTAL | White List Lite #138'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #217'
-  - '🌀 CYBERPORTAL | White List Lite #145'
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - 🇮🇹 Italy | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #227'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #286'
-  - '🌀 CYBERPORTAL | White List Lite #55'
-  - 🇰🇷 South Korea, Geumcheon-gu | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #242'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #243'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #282'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #289'
-  - '🌀 CYBERPORTAL | White List Lite #52'
-  - '🌀 CYBERPORTAL | White List Lite #114'
-  - '🌀 CYBERPORTAL | White List Lite #163'
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #212'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #221'
-  - 🇳🇱 The Netherlands, Amsterdam (Amsterdam-Zuidoost) | 🌐 | [BL]
-  - 🇬🇧 United Kingdom, Bolton | [BL]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #133'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #32'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #213'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #283'
-  - '🌀 CYBERPORTAL | White List Lite #88'
-  - '🌀 CYBERPORTAL | White List Lite #120'
-  - '🌀 CYBERPORTAL | White List Lite #154'
-  - 🇸🇪 Sweden, Stockholm | [BL]
   - '🌀 CYBERPORTAL | White List Lite #126'
-  - '🌀 CYBERPORTAL | White List Lite #142'
+  - '🌀 CYBERPORTAL | White List Lite #188'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #336'
+  - '🌀 CYBERPORTAL | White List Lite #155'
+  - 185.176.206.9:19999
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #290'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #226'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #223'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #287'
+  - '🌀 CYBERPORTAL | White List Lite #3'
+  - 🇳🇱 The Netherlands, Halfweg | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #220'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #288'
+  - '🌀 CYBERPORTAL | White List Lite #8'
+  - '🌀 CYBERPORTAL | White List Lite #98'
+  - '🌀 CYBERPORTAL | White List Lite #99'
+  - '🌀 CYBERPORTAL | White List Lite #103'
+  - 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #151'
+  - 🌐 Anycast-IP | 🇦🇪 🇩🇪 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #327'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #217'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #219'
+  - '🌀 CYBERPORTAL | White List Lite #6'
+  - '🌀 CYBERPORTAL | White List Lite #136'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #273'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #338'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #289'
+  - 🇳🇱 The Netherlands, Halfweg | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #295'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #213'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #242'
+  - '🌀 CYBERPORTAL | White List Lite #106'
+  - '🌀 CYBERPORTAL | White List Lite #113'
+  - 🇬🇧 United Kingdom, London | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #212'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #282'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #285'
+  - '🌀 CYBERPORTAL | White List Lite #52'
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #243'
+  - 🇱🇹 Lithuania, Šiauliai | [BL]
+  - 🇵🇱 Poland, Warsaw | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #221'
+  - '🌀 CYBERPORTAL | White List Lite #84'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #227'
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #32'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #214'
+  - '🌀 CYBERPORTAL | White List Lite #127'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #283'
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #286'
+  - '🌀 CYBERPORTAL | White List Lite #49'
+  - 🇵🇱 Poland, Warsaw (Mokotów) | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #93'
+  - '🌀 CYBERPORTAL | White List Lite #153'
+  - 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
   - '🌀 CYBERPORTAL | TCP Pack | 🇷🇺 Россия #20'
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
   - 🇸🇪 Sweden, Stockholm | [BL]
-  - 🇸🇬 Singapore, Eunos | [BL]
-  - 🇵🇱 Poland, Warsaw | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #4'
-  - 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #167'
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #78'
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #33'
+  - '🌀 CYBERPORTAL | White List Lite #36'
+  - '🌀 CYBERPORTAL | White List Lite #7'
+  - '🌀 CYBERPORTAL | White List Lite #9'
+  - '🌀 CYBERPORTAL | White List Lite #28'
+  - '🌀 CYBERPORTAL | White List Lite #16'
+  - 🇿🇦 South Africa | 🌐 [*CIDR]
+  - '🌀 CYBERPORTAL | White List Lite #162'
   - '🌀 CYBERPORTAL | TCP Pack | 🇵🇱 Польша #19'
-  - 🇸🇪 Sweden, Stockholm | [BL]
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #8'
-  - 🇨🇭 Switzerland, Zurich | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #132'
-  - 🇱🇻 Latvia, Riga | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #69'
-  - '🌀 CYBERPORTAL | White List Lite #35'
+  - 🇸🇨 Seychelles, Victoria | [BL]
+  - 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #87'
+  - '🌀 CYBERPORTAL | White List Lite #135'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #222'
-  - 🇳🇱 The Netherlands, Rotterdam | [BL]
-  - 🇱🇻 Latvia, Riga | 🌐 | [BL]
-  - '🌀 CYBERPORTAL | White List Lite #75'
-  - 🇫🇮 Finland, Helsinki | [BL]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] Beeline
-  - 🇳🇱 The Netherlands | [*CIDR] Beeline
-  - 🌐 Anycast-IP | 🇳🇱 [*CIDR] Beeline
-  - '🌀 CYBERPORTAL | White List Lite #19'
+  - '🌀 CYBERPORTAL | White List Lite #158'
+  - '🌀 CYBERPORTAL | White List Lite #10'
+  - '🌀 CYBERPORTAL | White List Lite #82'
+  - '🌀 CYBERPORTAL | White List Lite #168'
+  - '🌀 CYBERPORTAL | White List Lite #55'
+  - '🌀 CYBERPORTAL | White List Lite #79'
+  - '🌀 CYBERPORTAL | White List Lite #170'
+  - '🌀 CYBERPORTAL | White List Lite #124'
+  - 🇺🇸 United States | [*CIDR]
+  - '🌀 CYBERPORTAL | White List Lite #50'
+  - '🌀 CYBERPORTAL | White List Lite #61'
+  - '🌀 CYBERPORTAL | White List Lite #157'
+  - 🇺🇸 United States | [*CIDR] VK
+  - '🌀 CYBERPORTAL | White List Lite #132'
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #8'
+  - 🇺🇸 United States, Los Angeles | [BL]
   - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
   - 🇺🇸 United States, St Louis (Downtown) | [BL]
-  - 🇨🇦 Canada, Vancouver | [BL]
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]
-  - 🇺🇸 United States, Chicago | [BL]
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]
-  - 🇺🇸 United States, Chicago | [BL]
+  - '🌀 CYBERPORTAL | White List Lite #148'
+  - '🌀 CYBERPORTAL | White List Lite #145'
+  - '🌀 CYBERPORTAL | White List Lite #39'
+  - 🌐 Anycast-IP | 🇨🇦 | [BL]
+  - 🇺🇸 United States, Hillsboro | [BL]
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  - 🇫🇷 France, Paris | 🌐 | [BL]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]
+  - 🇫🇷 France, Gravelines | [BL]
+  - 🇫🇷 France, Paris | [BL]
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]
+  - 🇫🇷 France, Paris | [BL]
+  - 🇫🇷 France, Paris | [BL]
   - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  - 🇱🇰 Sri Lanka, Battaramulla | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam (Amsterdam-Zuidoost) | 🌐 | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL]
+  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #334'
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇱🇹 Lithuania, Šiauliai | [BL]
+  - 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  - 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
+  - 🇪🇸 Spain, San Sebastián de los Reyes | [BL]
   - 🇳🇱 The Netherlands, Amsterdam | [BL]
   - 🇺🇸 United States, Atlanta | [BL]
+  - 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
+  - 🇹🇷 Turkey, Ümraniye | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 🇺🇸 United States | 🌐 | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
+  - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Orem | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
   - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🇺🇸 United States, Secaucus | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇸🇪 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇨🇦 🇬🇧 🇷🇺 🇸🇪 | [BL]
-  - 🇫🇮 Finland, Helsinki | [BL]
-  - 🇫🇷 France, Paris | 🌐 | [BL]
-  - 🇩🇪 Германия
-  - 🇳🇱 Нидерланды
-  - 🇫🇷 Франция
+  - 🌐 Anycast-IP | 🇨🇦 🇳🇱 | [BL]
   - 🇺🇸 США
-  - 🇷🇺 Россия
+  - 🇳🇱 Нидерланды
+  - 🇺🇸 United States | [*CIDR]
+  - 🇩🇪 Германия
+  - 🇫🇷 Франция
   - 🇸🇪 Швеция
-  - 🇬🇧 Великобритания
-  - 🇳🇱 LTE Нидерланды
-  - 🇩🇪 LTE Германия
-  - 🇸🇪 LTE Швеция
   - 🇳🇱 Нидерланды · 🧲 Торренты
-  - 🇷🇺 LTE Россия
   - 🇩🇪 Германия · 🧲 Торренты
-  - 🇯🇵 Япония
+  - 🇷🇺 Россия
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #36'
-  - 🇨🇭 Switzerland, Zurich | [BL]
+  - 🇬🇧 Великобритания
+  - 🇪🇪 Estonia, Tallinn | 🌐 | [BL]
+  - 🇯🇵 Япония
+  - '🌀 CYBERPORTAL | White List Lite #163'
+  - '🌀 CYBERPORTAL | White List Lite #161'
+  - '🌀 CYBERPORTAL | White List Lite #138'
+  - '🌀 CYBERPORTAL | White List Lite #130'
+  - '🌀 CYBERPORTAL | White List Lite #167'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #20'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #215'
+  - '🌀 CYBERPORTAL | White List Lite #174'
+  - '🌀 CYBERPORTAL | White List Lite #118'
+  - '🌀 CYBERPORTAL | White List Lite #139'
+  - '🌀 CYBERPORTAL | White List Lite #190'
+  - '🌀 CYBERPORTAL | White List Lite #143'
+  - '🌀 CYBERPORTAL | White List Lite #128'
+  - '🌀 CYBERPORTAL | White List Lite #182'
+  - '🌀 CYBERPORTAL | White List Lite #90'
+  - '🌀 CYBERPORTAL | White List Lite #51'
+  - '🌀 CYBERPORTAL | White List Lite #140'
+  - '🌀 CYBERPORTAL | White List Lite #104'
   - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #293'
-  - '🌀 CYBERPORTAL | Black List · LTE | 🇷🇺 Россия #40'
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
